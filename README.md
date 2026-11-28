@@ -29,12 +29,11 @@
 | Versión | Fecha    | Autor                                | Descripción de modificación |
 |---------|----------|--------------------------------------|-----------------------------|
 | AV1     | 4/20/26  | Felipe Marcelo Huamanchumo Chicchon  |                             |
+| AV2 | 27/11/2026 | Equipo NeuroSync (revisión documental) | Actualización del capítulo IV, trazabilidad del informe y repositorio del backend. |
 
 ## Project Report Collaboration Insights
 
-Repositorio del Project Report: 
-
-> _Pendiente — a partir de TB1, agregar explicación del proceso de elaboración del informe y capturas de los analíticos de colaboración/commits de GitHub._
+El equipo conserva el informe y sus figuras en [Open-SourceHelper/Report](https://github.com/Open-SourceHelper/Report). Las ramas de introducción, requisitos, diseño e implementación reflejan la división por capítulos. El [historial de main](https://github.com/Open-SourceHelper/Report/commits/main/) permite consultar cada modificación y su autor. La [vista de contribuciones](https://github.com/Open-SourceHelper/Report/graphs/contributors) reúne las estadísticas del repositorio.
 
 ## Contenido
 
@@ -1227,39 +1226,54 @@ Iconografía:
 
 #### 4.2.1 Organization Systems
 
-> _Pendiente — completar en `feature/information-architecture`._
+La landing organiza el contenido por necesidad y público. Primero presenta guías, rutinas y alertas. Después explica el recorrido de seguimiento, distingue a familias, cuidadores y psicólogos, y presenta los planes y las preguntas frecuentes.
 
 #### 4.2.2 Labeling Systems
 
-> _Pendiente — completar en `feature/information-architecture`._
+«Para quién» permite identificar el segmento de usuario, «Cómo funciona» explica el proceso y «Probar Kinemo» abre la aplicación. En el recorrido de una crisis, los verbos «avisa», «registra» y «consulta» indican qué acción corresponde en cada paso.
 
 #### 4.2.3 SEO Tags and Meta Tags
 
-> _Pendiente — completar en `feature/information-architecture`._
+La página declara español como idioma inicial, el título «Kinemo · Coordina el cuidado y el seguimiento» y una descripción centrada en registrar episodios y consultar qué ayudó. También incluye autor, palabras clave, codificación UTF-8 y viewport adaptable. [HTML de la landing](https://github.com/Open-SourceHelper/Landing-Page/blob/main/index.html).
 
 #### 4.2.4 Searching Systems
 
-> _Pendiente — completar en `feature/information-architecture`._
+En la landing, las personas localizan información mediante los enlaces de sección y las preguntas frecuentes. En la API, el historial se consulta por identificador del niño y admite paginación mediante `page` y `size`. [Contrato del historial](https://github.com/Open-SourceHelper/Backend-Application#rutas-principales).
 
 #### 4.2.5 Navigation Systems
 
-> _Pendiente — completar en `feature/information-architecture`._
+El menú principal enlaza con solución, público, funcionamiento y preguntas frecuentes dentro de la página. En móvil existe un botón para abrir el menú. El acceso «Probar Kinemo» dirige al inicio de sesión con el historial de observaciones como destino de retorno.
 
 ### 4.3 Landing Page UI Design
 
 #### 4.3.1 Landing Page Wireframe
 
-> _Pendiente — completar en `feature/landing-page-ui`._
+Esquema de la landing reconstruido a partir del HTML implementado.
+
+| Zona | Contenido y acción |
+|---|---|
+| Cabecera | Marca, menú, idioma y acceso a la demo |
+| Portada | Propuesta para la red de cuidado y llamada a la acción |
+| Cuerpo | Solución, pasos de seguimiento, públicos, planes y dudas frecuentes |
+| Cierre | Acceso a Kinemo y enlaces del pie |
 
 #### 4.3.2 Landing Page Mock-up
 
-> _Pendiente — completar en `feature/landing-page-ui`._
+Referencia visual de la versión implementada. El historial de ejemplo ilustra cómo se presenta el seguimiento en la landing.
+
+![Vista del historial utilizada en la landing](https://raw.githubusercontent.com/Open-SourceHelper/Landing-Page/06d049f995bdbab3de294a570cab5a6d92e0ce14/historial-kinemo.png)
 
 ### 4.4 Web Applications UX/UI Design
 
 #### 4.4.1 Web Applications Wireframes
 
-> _Pendiente — completar en `feature/web-app-ux`._
+Esquema funcional del recorrido de observaciones descrito en el Sprint 2.
+
+| Vista | Información principal | Acción |
+|---|---|---|
+| Historial | Observaciones del niño e intensidad | Filtrar o iniciar un registro |
+| Registro | Datos de la observación e intensidad de la crisis | Guardar la observación |
+| Seguimiento | Observación y comentarios asociados | Consultar el detalle o incorporar un comentario según el rol |
 
 #### 4.4.2. Web Applications Wireflow Diagrams
 
@@ -1269,33 +1283,66 @@ Desde el Dashboard, el usuario puede acceder a las funcionalidades correspondien
 
 #### 4.4.3 Web Applications Mock-ups
 
-> _Pendiente — completar en `feature/web-app-ux`._
+El recurso visual del historial en [4.3.2](#432-landing-page-mock-up) permite revisar la presentación de episodios con datos ficticios. Falta enlazar los mock-ups originales de la aplicación para comparar el diseño con la implementación.
 
 #### 4.4.4 Web Applications User Flow Diagrams
 
-> _Pendiente — completar en `feature/web-app-ux`._
+```mermaid
+flowchart TD
+A["Abrir Kinemo"] --> B["Ingresar al historial"]
+B --> C{"Objetivo"}
+C -->|Consultar| D["Localizar un episodio"]
+C -->|Registrar| E["Completar la observación"]
+E --> F["Guardar y consultar el historial"]
+```
 
 ### 4.5 Web Applications Prototyping
 
-> _Pendiente — completar en `feature/web-app-prototyping`._
+El prototipo funcional se explora desde la [landing de Kinemo](https://open-sourcehelper.github.io/Landing-Page/). El recorrido de validación consiste en seleccionar «Probar Kinemo», acceder a la demo y localizar un episodio ficticio. La entrevista de validación se registra en el apartado 5.3.2.
 
 ### 4.6 Domain-Driven Software Architecture
 
 #### 4.6.1 Design-Level EventStorming
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+El siguiente modelo deriva de las operaciones del contrato REST. Los eventos describen resultados del dominio.
+
+| Actor | Comando | Resultado de dominio | Regla |
+|---|---|---|---|
+| Miembro autorizado | Registrar episodio | Episodio registrado | Al vincular una alerta, debe estar cerrada y corresponder al mismo niño |
+| Psicólogo asignado | Comentar episodio | Comentario incorporado | Se comprueba la asignación vigente |
+| Psicólogo asignado | Revisar episodio | Primera revisión registrada | La revisión corresponde al episodio seleccionado |
 
 #### 4.6.2 Software Architecture Context Diagram
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+```mermaid
+flowchart TD
+F["Familia"] -->|Consulta seguimiento| K["Kinemo"]
+C["Cuidador"] -->|Registra episodios| K
+P["Psicólogo asignado"] -->|Revisa y comenta| K
+```
 
 #### 4.6.3 Software Architecture Container Diagrams
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+Vista lógica del diseño. La conexión con la API representa el contrato previsto. El Sprint 2 documenta por separado la ejecución con JSON Server.
+
+```mermaid
+flowchart TD
+L["Landing HTML"] -->|Acceso a la demo| A["Aplicación Angular"]
+A -->|Contrato REST| B["API Java con Spring Boot"]
+B -->|Spring Data JPA| D["H2 en el perfil local"]
+```
 
 #### 4.6.4 Software Architecture Component Diagrams
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+Dependencias de dominio documentadas en el [backend](https://github.com/Open-SourceHelper/Backend-Application#rutas-principales).
+
+```mermaid
+flowchart TD
+A["BC03 Alertas"] -->|Consulta permisos| R["BC02 Red de cuidado"]
+G["BC04 Orientaciones y rutinas"] -->|Consulta permisos| R
+H["BC05 Historial"] -->|Consulta permisos| R
+H -->|Valida la alerta vinculada| A
+```
 
 ### 4.7 Software Object-Oriented Design
 
@@ -2296,6 +2343,7 @@ Asimismo, se recomienda completar la documentación técnica de los servicios de
 | Reporte del proyecto   | [https://github.com/Open-SourceHelper/Report](https://github.com/Open-SourceHelper/Report)                             |
 | Aplicación web Angular | [https://github.com/Open-SourceHelper/Frontend-Application](https://github.com/Open-SourceHelper/Frontend-Application) |
 | Landing Page           | [https://github.com/Open-SourceHelper/Landing-Page](https://github.com/Open-SourceHelper/Landing-Page)                 |
+| API Java | [Backend de Kinemo](https://github.com/Open-SourceHelper/Backend-Application) |
 
 ### Anexo C. Evidencias de desarrollo y colaboración
 

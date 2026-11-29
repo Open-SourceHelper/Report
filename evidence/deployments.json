@@ -8,10 +8,10 @@
   },
   {
     "service": "frontend",
-    "deploymentId": "dep-dc66ngjbc2fs73bjsntg",
-    "commit": "65d39a3127f69601e8555644d46af3ea52d56ac7",
+    "deploymentId": "dep-dc6821i9lscs7386dibg",
+    "commit": "2ef216173475fcba60ea33f2c65747ece6ed2e98",
     "status": "live",
-    "finishedAt": "2026-11-29T18:16:24.547599Z"
+    "finishedAt": "2026-11-29T19:46:47.140271Z"
   },
   {
     "service": "landing",

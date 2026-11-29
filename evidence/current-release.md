@@ -5,7 +5,7 @@ Fecha: **29 de noviembre de 2026, America/Lima**. Los archivos JSON conservan el
 ## Versión publicada y comprobada
 
 - Backend: [d555367](https://github.com/Open-SourceHelper/Backend-Application/commit/d5553670e23ebe1d60aed9d0777228f11e9f0f92), en `main` y `develop`. Render confirmó **live**, despliegue `dep-dc66ngjbc2fs73bjso0g`. La fuente probada es [5933f4c](https://github.com/Open-SourceHelper/Backend-Application/commit/5933f4c92c9a8b282e6860afaeed47efdfd7547a); el commit posterior solo incorpora evidencias.
-- Frontend: [65d39a3](https://github.com/Open-SourceHelper/Frontend-Application/commit/65d39a3127f69601e8555644d46af3ea52d56ac7), en `master` y `develop`. Render confirmó **live**, despliegue `dep-dc66ngjbc2fs73bjsntg`.
+- Frontend: [2ef2161](https://github.com/Open-SourceHelper/Frontend-Application/commit/2ef216173475fcba60ea33f2c65747ece6ed2e98), en `master` y `develop`. Render confirmó **live**, despliegue `dep-dc6821i9lscs7386dibg`.
 - Landing: [77c3475](https://github.com/Open-SourceHelper/Landing-Page/commit/77c3475e69903afd0d859ea2629fe2aa99184b19), en `main` y `develop`. [GitHub Pages terminó correctamente](https://github.com/Open-SourceHelper/Landing-Page/actions/runs/46287218911). Se actualizó privacidad en ES/EN para describir la edición del perfil personal.
 
 [Registro estructurado de despliegues](deployments.json). Se comprobaron estados terminales y respuestas del servicio; no se considera suficiente el push o la compilación.
@@ -25,8 +25,8 @@ Son consultas públicas de lectura: no se crearon ni modificaron cuentas en Post
 ## Pruebas locales de la versión entregada
 
 - Backend: `mvn -B verify`, **41 pruebas; 0 fallos, errores u omitidas; BUILD SUCCESS**. JDK 27, objetivo Java 21; Docker declara JRE 21.
-- Frontend: `npm test -- --watch=false --browsers=ChromeHeadless`, **57 pruebas correctas**, y `npm run build` correcto. Persisten avisos CSS BC03 (4.32 kB) y BC05 (7.54 kB), ambos bajo el límite bloqueante de 8 kB.
-- [Resumen por suite y versiones](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/docs/evidence/test-results.json).
+- Frontend: `npm test -- --watch=false --browsers=ChromeHeadless`, **64 pruebas correctas**, y `npm run build` correcto. Persisten avisos CSS BC03 (4.32 kB) y BC05 (7.54 kB), ambos bajo el límite bloqueante de 8 kB.
+- [Resumen backend y ejecución frontend anterior](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/docs/evidence/test-results.json).
 - [Explicación y reproducción técnica](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/docs/release-verification.md).
 - [57 solicitudes HTTP reales saneadas](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/docs/evidence/local-http.json), sobre el JAR con H2 aislada en memoria; [reproductor restringido a localhost](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/scripts/verify-http.mjs).
 
@@ -49,6 +49,16 @@ La inicialización del catálogo no crea cuentas, pacientes ni asignaciones. Se 
 - **US31 / BC04:** aviso visual o sonido suave del temporizador. Requiere mantener la página abierta y habilitar el sonido en el navegador; conserva aviso visual si no puede emitir audio. No es una alarma del sistema con la aplicación cerrada.
 
 Los cinco contextos IAM, perfiles/red, alertas, orientaciones/rutinas e historial permanecen integrados. El calendario muestra episodios, no citas. La pulsera sigue siendo simulada y los avisos de crisis son internos. Los módulos previos de pagos/reportes con JSON Server son antecedentes, fuera del flujo IAM publicado.
+
+## Acciones del autor y rendimiento de entrada
+
+La interfaz solo muestra Editar, Publicar y Archivar al profesional autor de la pauta; el servidor conserva su autorización independiente. Se verificó el caso de dos profesionales vinculados al mismo niño.
+
+El ingreso normal deja de consultar los perfiles antes de abrir una pantalla que ya los consulta; la pantalla inicial obtiene y selecciona los perfiles autorizados. El historial IAM evita consultas previas repetidas y sigue rechazando los datos si el servidor devuelve 401/403. Al abrir el formulario de ingreso se envía una sola solicitud de salud para iniciar antes un servicio suspendido; se cancela al abandonar la pantalla. No es un proceso periódico.
+
+[Resultados de las 64 pruebas y mediciones](https://github.com/Open-SourceHelper/Frontend-Application/blob/2ef216173475fcba60ea33f2c65747ece6ed2e98/docs/evidence/entry-performance.json). La compilación de producción pasó. El backend no se modificó: continúa en d555367. Los resultados anteriores de 41 pruebas backend y 57 solicitudes HTTP siguen vinculados a esa versión.
+
+Con el backend activo, una consulta de salud respondió en 383 ms y tres solicitudes de autenticación rechazadas con datos de prueba tardaron 3993, 2294 y 2002 ms. No son mediciones de inicio de sesión válido de extremo a extremo ni garantías. Render Free suspende el servicio por inactividad; eliminar esa suspensión requiere una instancia siempre activa. No se ha activado un plan de pago ni se ha reducido la protección de contraseñas. Referencias: [Render Free](https://render.com/docs/free) y [cómputo Java](https://render.com/hosting/java).
 
 ## Pendientes aplazados y entregables del equipo
 

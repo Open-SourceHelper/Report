@@ -24,12 +24,26 @@
 | u202419311  | Matthew Shinko Okuhama Diaz          |
 | u202318865  | Trigoso Garrido, Cristian Joseph     |
 
+## Estado técnico de la versión entregada — 28 de noviembre de 2026
+
+La versión actual integra cinco bounded contexts con cuentas IAM: BC01 Identidad y acceso, BC02 Perfil infantil y red de cuidado, BC03 Alertas de crisis, BC04 Orientaciones y rutinas, BC05 Historial de episodios. Angular consume Spring Boot y el despliegue guarda los registros en PostgreSQL. Localmente se utiliza H2 en disco. El prototipo anterior con JSON Server se conserva como antecedente y no constituye el backend de los flujos IAM actuales.
+
+- [Aplicación con registro e inicio de sesión](https://frontend-application-1.onrender.com/login).
+- [Landing publicada](https://open-sourcehelper.github.io/Landing-Page/).
+- [Swagger público](https://backend-application-csvx.onrender.com/swagger-ui/index.html), [OpenAPI](https://backend-application-csvx.onrender.com/v3/api-docs) y [salud de API y base](https://backend-application-csvx.onrender.com/health).
+- [Evidencia verificable de la entrega](evidence/current-release.md): commits, entorno de ejecución, resultados de pruebas y respuestas HTTP, sin credenciales publicadas.
+
+Las cuentas nuevas empiezan sin pacientes. La familia crea el perfil e invita al cuidador o autoriza al psicólogo. El calendario representa episodios, no citas. Las notificaciones son internas y la pulsera es simulada; no hay sensores físicos ni proveedor externo de mensajes.
+
+El alcance pendiente se conserva explícito: recuperación de contraseña (US20), edición del perfil personal (US21), evidencia visual de episodios (US33), exportación del historial a PDF (US36) y proveedor externo de notificaciones (US49). Aviso sonoro del temporizador (US31) y filtros completos del historial/contrato REST (US35/US45) están parciales. No se consideran implementados por aparecer en los diagramas de diseño.
+
 ## Registro de Versiones del Informe
 
 | Versión | Fecha    | Autor                                | Descripción de modificación |
 |---------|----------|--------------------------------------|-----------------------------|
 | AV1     | 4/20/26  | Felipe Marcelo Huamanchumo Chicchon  |                             |
 | AV2 | 27/11/2026 | Equipo NeuroSync (revisión documental) | Actualización del capítulo IV, trazabilidad del informe y repositorio del backend. |
+| AV2 — actualización técnica | 28/11/2026 | Integración técnica NeuroSync | Versión IAM, cinco contextos, alcance real y evidencias ejecutadas enlazadas a los commits entregados. |
 
 ## Project Report Collaboration Insights
 
@@ -119,6 +133,10 @@ El equipo conserva el informe y sus figuras en [Open-SourceHelper/Report](https:
             - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
             - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
             - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
+    - [5.2.3. Sprint 3 — versión actual](#523-sprint-3-av2)
+    - [5.3. Validation Interviews](#53-validation-interviews)
+    - [5.4. Video About-the-Product](#54-video-about-the-product)
+- [Evidencia técnica de la entrega](evidence/current-release.md)
 - [Conclusiones](#conclusiones)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -133,8 +151,9 @@ En el siguiente cuadro se describen las acciones realizadas y las conclusiones o
 
 | Criterio específico                                                         | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Comunica oralmente con efectividad a diferentes rangos de audiencia.**    | **Huamanchumo Chicchon, Felipe Marcelo**<br><br>**AV1:** Participé en la comunicación y coordinación con los integrantes del equipo durante el desarrollo del Capítulo I y las secciones de entrevistas del Capítulo II. Compartí información sobre la problemática, los segmentos objetivo y los resultados de las entrevistas para contribuir a una comprensión común de las necesidades de los usuarios de Kinemo.<br><br>**TB1:** Participé en la coordinación de las actividades relacionadas con la implementación frontend de los Bounded Contexts 3 (Care Network) y 7, comunicando los avances y las correcciones realizadas en las funcionalidades y en el reporte del proyecto.<br><br>**Vilchez Vite, Gabriel Alejandro**<br><br>**AV1:** Colabore en la comunicación y coordinación con mis compañeros de equipo durante el desarrollo del Capítulo I y II. Al mismo tiempo, compartí la información que recopile con mis compañeros.<br><br>**TB1:** Colaboré con el desarrollo del Frontend, especificamente con el BC "Child Profile & Care Network Managment", y me comunique con mi equipo durante cada avance.<br><br>**AV2:** Colaboré con el desarrollo del backend, especificamente con el BC "Child Profile & Care Network Managment", y me comunique con mi equipo durante cada avance, al mismo tiempo, mi grupo y yo nos comunicamos acerca de las actualizaciones del reporte y del frontend.<br><br>**Trigoso Garrido, Cristian Joseph**<br><br>**AV1:** Participé en la coordinación del  desarrollo del Capítulo II y las secciones de entrevistas. Compartí información sobre la problemática, los segmentos objetivo y los resultados de las entrevistas para contribuir al proycto de Kinemo.<br><br>**TB1:** Realice la implementación frontend de los Bounded Contexts 5 y 6, comunicando los avances y las correcciones realizadas en las funcionalidades y en el reporte del proyecto.<br><br>**AV2:** Realice las lecciones de java, colaboré con el desarrollo del backend 4 y aporte en el mejoramiento del fronted, y relice entrevistas.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | **AV1:** Fortalecí mis habilidades de comunicación oral al compartir ideas y resultados de investigación con los integrantes del equipo, facilitando la coordinación y comprensión de los objetivos del proyecto.<br><br>**TB1:** Mejoré mi capacidad para comunicar avances técnicos y explicar las funcionalidades desarrolladas, contribuyendo a una mejor organización y coordinación del trabajo en equipo.                                                                                                                                                                        |
-| **Comunica por escrito con efectividad a diferentes rangos de audiencia.**  | **Huamanchumo Chicchon, Felipe Marcelo**<br><br>**AV1:** Desarrollé el Capítulo I del informe, incluyendo la descripción de la startup, los perfiles del equipo, los antecedentes y la problemática, el proceso Lean UX y los segmentos objetivo. Asimismo, elaboré las secciones correspondientes al diseño, registro y análisis de entrevistas del Capítulo II. También participé en la elaboración del diagrama de base de datos, representando las entidades y relaciones necesarias para la solución propuesta.<br><br>**TB1:** Desarrollé funcionalidades frontend de los Bounded Contexts 3 (Care Network) y 7, siguiendo la estructura y arquitectura establecida para el proyecto. Además, realicé correcciones y actualizaciones en el reporte, incorporando y organizando información en formato Markdown, mejorando la redacción y manteniendo la coherencia de la documentación con el desarrollo de la aplicación.<br><br>**Vilchez Vite, Gabriel Alejandro**<br><br>**AV1:** Desarrollé el Capítulo I del informe, colaboré con el desarrollo del Lean UX Canvas. Asimismo, ayude durante el registro de entrevistas.<br><br>**TB1:** Desarrollé funcionalidades frontend del Bounded Context "Child Profile & Care Network Managment", siguiendo la estructura y arquitectura establecida para el proyecto. Además, realicé correcciones y actualizaciones en el reporte.<br><br>**AV2:** Colaboré con el desarrollo del backend del Bounded Context "Child Profile & Care Network Managment", siguiendo la estructura y arquitectura establecida para el proyecto. Además, realicé correcciones y actualizaciones en el reporte.<br><br>**Trigoso Garrido, Cristian Joseph**<br><br>**AV1:** Participé en la redacción del Capítulo II y las secciones de entrevistas, comunicando de forma clara la problemática, los segmentos objetivo y los resultados obtenidos. Adapté la información para facilitar su comprensión por parte del equipo y los lectores del informe de Kinemo.<br><br>**TB1:** Documenté los avances y las correcciones de la implementación frontend de los Bounded Contexts 5 y 6. Comuniqué por escrito los aspectos técnicos al equipo y expliqué las funcionalidades en el reporte con un lenguaje comprensible para los evaluadores.<br><br>**AV2:** Elaboré material escrito para las lecciones de Java y documenté mis aportes al backend del Bounded Context 4 y las mejoras del frontend. También redacté preguntas y registré respuestas de entrevistas, utilizando un lenguaje adecuado para los participantes y organizando los resultados para el equipo y los evaluadores.<br><br>**Flores Chavez, Fabricio:**<br><br>**AV1:** Se realizo mejoras en el even storming y tambien diagramas de contexto, contendores y componentes, tambien modifico ciertos puntos en en el informe.<br><br>**TB1:** Realizó los even storming, todo los de diagramas hasta contenedores, realizó bounded context 4 y 8 y delplego el frontend en la web.<br><br>**AV2:** Realizo el backend y front, las conecciones entre si, desplegue el front y backen render, tambien verificaion de los end points. | **AV1:** Fortalecí mis habilidades de comunicación escrita mediante la elaboración de documentación técnica y de investigación, organizando de manera clara la información de la startup, la problemática, las entrevistas y el diseño de la base de datos.<br><br>**TB1:** Mejoré mi capacidad para estructurar y documentar información técnica, relacionando las funcionalidades implementadas con la arquitectura del sistema. Asimismo, las correcciones del reporte me permitieron desarrollar mayor precisión y claridad en la presentación escrita de los avances del proyecto. |
+| **Comunica oralmente con efectividad a diferentes rangos de audiencia.**    | **Huamanchumo Chicchon, Felipe Marcelo**<br><br>**AV1:** Participé en la comunicación y coordinación con los integrantes del equipo durante el desarrollo del Capítulo I y las secciones de entrevistas del Capítulo II. Compartí información sobre la problemática, los segmentos objetivo y los resultados de las entrevistas para contribuir a una comprensión común de las necesidades de los usuarios de Kinemo.<br><br>**TB1:** Participé en la coordinación de las actividades relacionadas con la implementación frontend de los Bounded Contexts 3 (Care Network) y 7, comunicando los avances y las correcciones realizadas en las funcionalidades y en el reporte del proyecto.<br><br>**Vilchez Vite, Gabriel Alejandro**<br><br>**AV1:** Colabore en la comunicación y coordinación con mis compañeros de equipo durante el desarrollo del Capítulo I y II. Al mismo tiempo, compartí la información que recopile con mis compañeros.<br><br>**TB1:** Colaboré con el desarrollo del Frontend, especificamente con el BC "Child Profile & Care Network Managment", y me comunique con mi equipo durante cada avance.<br><br>**AV2:** Colaboré con el desarrollo del backend, especificamente con el BC "Child Profile & Care Network Managment", y me comunique con mi equipo durante cada avance, al mismo tiempo, mi grupo y yo nos comunicamos acerca de las actualizaciones del reporte y del frontend.<br><br>**Trigoso Garrido, Cristian Joseph**<br><br>**AV1:** Participé en la coordinación del  desarrollo del Capítulo II y las secciones de entrevistas. Compartí información sobre la problemática, los segmentos objetivo y los resultados de las entrevistas para contribuir al proycto de Kinemo.<br><br>**TB1:** Realice la implementación frontend de los Bounded Contexts 5 y 6, comunicando los avances y las correcciones realizadas en las funcionalidades y en el reporte del proyecto.<br><br>**AV2:** Realice las lecciones de java, colaboré con el desarrollo del backend 4 y aporte en el mejoramiento del fronted, y relice entrevistas.<br><br>**Okuhama Diaz, Matthew Shinko**<br><br>**Trabajo complementario de Open Source (NRC 7793):** Grabé y publiqué las lecciones [1: ¿Qué es Java y la Programación?](https://youtu.be/Y8xFMt5QvDI) y [6: Consejos y próximos pasos](https://youtu.be/YZpjWOAo50Y) del curso de Java de NeuroSync. En la primera expliqué los conceptos iniciales a una audiencia sin experiencia; en la última cerré el curso con recomendaciones para seguir practicando. Adapté el lenguaje y el ritmo para estudiantes de 12 a 17 años. | **AV1:** Fortalecí mis habilidades de comunicación oral al compartir ideas y resultados de investigación con los integrantes del equipo, facilitando la coordinación y comprensión de los objetivos del proyecto.<br><br>**TB1:** Mejoré mi capacidad para comunicar avances técnicos y explicar las funcionalidades desarrolladas, contribuyendo a una mejor organización y coordinación del trabajo en equipo.<br><br>**Okuhama Diaz, Matthew Shinko**: Adapté la explicación oral al nivel de quienes están empezando: presenté Java con un ejemplo breve y cerré con pasos concretos para practicar de forma autónoma. |
+| **Comunica por escrito con efectividad a diferentes rangos de audiencia.**  | **Huamanchumo Chicchon, Felipe Marcelo**<br><br>**AV1:** Desarrollé el Capítulo I del informe, incluyendo la descripción de la startup, los perfiles del equipo, los antecedentes y la problemática, el proceso Lean UX y los segmentos objetivo. Asimismo, elaboré las secciones correspondientes al diseño, registro y análisis de entrevistas del Capítulo II. También participé en la elaboración del diagrama de base de datos, representando las entidades y relaciones necesarias para la solución propuesta.<br><br>**TB1:** Desarrollé funcionalidades frontend de los Bounded Contexts 3 (Care Network) y 7, siguiendo la estructura y arquitectura establecida para el proyecto. Además, realicé correcciones y actualizaciones en el reporte, incorporando y organizando información en formato Markdown, mejorando la redacción y manteniendo la coherencia de la documentación con el desarrollo de la aplicación.<br><br>**Vilchez Vite, Gabriel Alejandro**<br><br>**AV1:** Desarrollé el Capítulo I del informe, colaboré con el desarrollo del Lean UX Canvas. Asimismo, ayude durante el registro de entrevistas.<br><br>**TB1:** Desarrollé funcionalidades frontend del Bounded Context "Child Profile & Care Network Managment", siguiendo la estructura y arquitectura establecida para el proyecto. Además, realicé correcciones y actualizaciones en el reporte.<br><br>**AV2:** Colaboré con el desarrollo del backend del Bounded Context "Child Profile & Care Network Managment", siguiendo la estructura y arquitectura establecida para el proyecto. Además, realicé correcciones y actualizaciones en el reporte.<br><br>**Trigoso Garrido, Cristian Joseph**<br><br>**AV1:** Participé en la redacción del Capítulo II y las secciones de entrevistas, comunicando de forma clara la problemática, los segmentos objetivo y los resultados obtenidos. Adapté la información para facilitar su comprensión por parte del equipo y los lectores del informe de Kinemo.<br><br>**TB1:** Documenté los avances y las correcciones de la implementación frontend de los Bounded Contexts 5 y 6. Comuniqué por escrito los aspectos técnicos al equipo y expliqué las funcionalidades en el reporte con un lenguaje comprensible para los evaluadores.<br><br>**AV2:** Elaboré material escrito para las lecciones de Java y documenté mis aportes al backend del Bounded Context 4 y las mejoras del frontend. También redacté preguntas y registré respuestas de entrevistas, utilizando un lenguaje adecuado para los participantes y organizando los resultados para el equipo y los evaluadores.<br><br>**Flores Chavez, Fabricio:**<br><br>**AV1:** Se realizo mejoras en el even storming y tambien diagramas de contexto, contendores y componentes, tambien modifico ciertos puntos en en el informe.<br><br>**TB1:** Realizó los even storming, todo los de diagramas hasta contenedores, realizó bounded context 4 y 8 y delplego el frontend en la web.<br><br>**AV2:** Realizo el backend y front, las conecciones entre si, desplegue el front y backen render, tambien verificaion de los end points.<br><br>**Okuhama Diaz, Matthew Shinko**<br><br>**Landing de Kinemo:** Implementé la [página inicial en HTML, CSS y JavaScript](https://github.com/Open-SourceHelper/Landing-Page/commit/29a44a59dd8384667548234231fa3e43510f268f) para presentar la propuesta de valor a familias, cuidadores y profesionales.<br><br>**TB1 — Frontend y documentación:** Implementé el [módulo Angular de observaciones y crisis](https://github.com/Open-SourceHelper/Frontend-Application/commit/e15dac185ee8356fb571990e063a7e81c12c54a2) con registro, filtros de historial, comentarios y enlaces de evidencia. El prototipo lo identificaba como BC06; es antecedente del BC05 vigente, Observation & Crisis History Management. Documenté en [5.2.2.6](https://github.com/Open-SourceHelper/Report/commit/c2efe7e7) las rutas de JSON Server y sus evidencias de uso.<br><br>**AV2 — BC03 y backend:** Trabajé en Crisis Alert Management. Implementé el dominio y los casos de uso de alertas, [la persistencia JPA y el adaptador de autorización de cuidadores](https://github.com/Open-SourceHelper/Backend-Application/commit/365da2b2d1b9c6e0cdd5c1431586fbdf6799d09a) y [la API REST con Spring Boot, configuración de seguridad y código de pruebas](https://github.com/Open-SourceHelper/Backend-Application/commit/226279b3bab5af028f091f3b3ad501b3d9a7473f). También ajusté [la interfaz de alertas](https://github.com/Open-SourceHelper/Frontend-Application/commit/84b8feabfebdedba1e0cbef13a92097ea753a091) y actualicé el [capítulo 5](https://github.com/Open-SourceHelper/Report/pull/10) para documentar los avances, el despliegue de la landing y la [arquitectura vigente de cinco contextos](https://github.com/Open-SourceHelper/Report/pull/13).<br><br>**Trabajo complementario de Open Source:** Preparé los guiones, ejemplos y prácticas de mis lecciones 1 y 6. Organicé el [repositorio independiente del curso de Java](https://github.com/Open-SourceHelper/java-fundamentals-course-neurosync) y documenté cómo ejecutar los ejemplos en el navegador. | **AV1:** Fortalecí mis habilidades de comunicación escrita mediante la elaboración de documentación técnica y de investigación, organizando de manera clara la información de la startup, la problemática, las entrevistas y el diseño de la base de datos.<br><br>**TB1:** Mejoré mi capacidad para estructurar y documentar información técnica, relacionando las funcionalidades implementadas con la arquitectura del sistema. Asimismo, las correcciones del reporte me permitieron desarrollar mayor precisión y claridad en la presentación escrita de los avances del proyecto.<br><br>**Okuhama Diaz, Matthew Shinko**: Aprendí a presentar la misma solución con distinto nivel de detalle: beneficios para los usuarios en la landing, contratos y evidencias para el equipo técnico, e instrucciones paso a paso para principiantes en el curso de Java. |
+
 
 ## Capítulo I: Introducción
 
@@ -1298,7 +1317,7 @@ E --> F["Guardar y consultar el historial"]
 
 ### 4.5 Web Applications Prototyping
 
-El prototipo funcional se explora desde la [landing de Kinemo](https://open-sourcehelper.github.io/Landing-Page/). El recorrido de validación consiste en seleccionar «Probar Kinemo», acceder a la demo y localizar un episodio ficticio. La entrevista de validación se registra en el apartado 5.3.2.
+La aplicación se abre desde la [landing de Kinemo](https://open-sourcehelper.github.io/Landing-Page/). La versión actual utiliza registro e inicio de sesión IAM; las cuentas nuevas no reciben pacientes de ejemplo. Para validar, la familia registra un perfil ficticio e invita o autoriza las cuentas que participarán. El recorrido técnico está documentado en [las evidencias actuales](evidence/current-release.md); las entrevistas se registran por separado en 5.3.2.
 
 ### 4.6 Domain-Driven Software Architecture
 
@@ -1323,18 +1342,19 @@ P["Psicólogo asignado"] -->|Revisa y comenta| K
 
 #### 4.6.3 Software Architecture Container Diagrams
 
-Vista lógica del diseño. La conexión con la API representa el contrato previsto. El Sprint 2 documenta por separado la ejecución con JSON Server.
+Vista de la integración actual. El Sprint 2 documenta por separado el antecedente con JSON Server; los flujos vigentes usan IAM y la API Spring Boot.
 
 ```mermaid
 flowchart TD
-L["Landing HTML"] -->|Acceso a la demo| A["Aplicación Angular"]
-A -->|Contrato REST| B["API Java con Spring Boot"]
-B -->|Spring Data JPA| D["H2 en el perfil local"]
+L["Landing HTML"] -->|Registro e inicio de sesión| A["Aplicación Angular"]
+A -->|REST con JWT| B["API Java con Spring Boot"]
+B -->|Spring Data JPA en Render| D["PostgreSQL"]
+B -->|Perfil local| E["H2 en disco"]
 ```
 
 #### 4.6.4 Software Architecture Component Diagrams
 
-Dependencias de dominio documentadas en el [backend](https://github.com/Open-SourceHelper/Backend-Application#rutas-principales).
+Dependencias de dominio documentadas en el [backend](https://github.com/Open-SourceHelper/Backend-Application#readme). BC01 valida la identidad y BC02/BC04 comprueban propiedad, permisos y asignaciones vigentes.
 
 ```mermaid
 flowchart TD
@@ -1348,7 +1368,7 @@ H -->|Valida la alerta vinculada| A
 
 #### 4.7.1. Class Diagrams
 
-Los diagramas de clases UML de Kinemo se organizan en cinco bounded contexts. Se elaboraron en PlantUML tomando como referencia los Database Diagrams y las historias de usuario. Cada diagrama presenta las clases del dominio, sus atributos y métodos, las interfaces, las enumeraciones y las relaciones correspondientes.
+Los diagramas de clases UML de Kinemo se organizan en cinco bounded contexts. Representan el diseño objetivo; su presencia no acredita implementación. La evidencia y el alcance efectivo se separan en [la verificación de entrega](evidence/current-release.md). Se elaboraron en PlantUML tomando como referencia los Database Diagrams y las historias de usuario. Cada diagrama presenta las clases del dominio, sus atributos y métodos, las interfaces, las enumeraciones y las relaciones correspondientes.
 
 La visibilidad se indica con `-` para private, `+` para public y `#` para protected. Las asociaciones y composiciones incluyen nombre, dirección y multiplicidad. Los identificadores que apuntan a otros bounded contexts se conservan como referencias para respetar los límites de cada dominio. Los métodos e interfaces representan el diseño de responsabilidades y contratos, además de la estructura persistente de las tablas.
 
@@ -1374,6 +1394,8 @@ El agregado `User` concentra la identidad y protege sus credenciales mediante `p
 
 `CrisisAlert` es la raíz del agregado operativo de alertas. Compone cero o muchas notificaciones y transiciones de estado; cada componente pertenece a una sola alerta. `AlertStatusTransition` registra estado anterior, estado nuevo, actor y fecha, manteniendo la trazabilidad de la atención y del cierre.
 
+**Estado actual:** se consulta la autorización de BC02 y se guardan avisos internos `IN_APP/QUEUED`; el gateway externo descrito a continuación sigue pendiente (US49).
+
 `ICareAccessGateway` permite consultar en BC02 quién puede activar, atender o recibir una alerta. `INotificationGateway` devuelve un `ProviderResult` que distingue aceptación y fallo. El estado ACCEPTED representa únicamente aceptación por el proveedor: no equivale a entrega al dispositivo o a lectura por el destinatario. Las notificaciones pueden ser cero si no hay destinatarios o el procesamiento aún no empezó.
 
 ##### BC04 — Clinical Guidance & Routine Management
@@ -1387,6 +1409,8 @@ El agregado `User` concentra la identidad y protege sus credenciales mediante `p
 ##### BC05 — Observation & Crisis History Management
 
 ![Class Diagram BC05](NeuroSync/assets/img/4_7_1-class-diagrams/BC05.png)
+
+**Estado actual:** el servidor conserva episodios, comentarios y revisión; evidencia visual y exportación PDF son diseño pendiente (US33 y US36).
 
 `Observation` concentra el registro histórico y compone cero o muchas evidencias y comentarios profesionales; cada evidencia y comentario pertenece a una sola observación. La referencia opcional crisisAlertId vincula con BC03 sin obligar a que todo episodio histórico haya generado una alerta operativa.
 
@@ -1993,25 +2017,25 @@ Evidencia 1. Organización del código fuente
 
 Los directorios del prototipo muestran cómo se organizó el frontend durante el Sprint 2. La arquitectura vigente se organiza en cinco contextos; los módulos históricos de dashboard y suscripciones no cuentan como contextos vigentes.
 
-Figura pendiente de incorporación: estructura de carpetas de la aplicación Angular.
+Evidencia histórica no incorporada a este apartado: estructura de carpetas de la aplicación Angular.
 
 Evidencia 2. Arquitectura y componentes implementados
 
 Los módulos contienen modelos de dominio y, según su alcance, servicios, stores, recursos y componentes de presentación. Esta organización permite separar la interfaz de usuario de las responsabilidades de aplicación e infraestructura.
 
-Figura pendiente de incorporación: ejemplo de la estructura interna de un Bounded Context.
+Evidencia histórica no incorporada a este apartado: ejemplo de la estructura interna de un Bounded Context.
 
 Evidencia 3. Integración de rutas de la aplicación
 
 En el prototipo del Sprint 2, el archivo src/app/app.routes.ts registraba rutas de módulos, incluyendo autenticación, perfiles de niños, redes de cuidado, rutinas, pautas clínicas, observaciones, dashboard y suscripciones.
 
-Figura pendiente de incorporación: configuración de rutas de Kinemo.
+Evidencia histórica no incorporada a este apartado: configuración de rutas de Kinemo.
 
 Evidencia 4. Integración de ramas de desarrollo
 
 El historial de commits muestra los procesos de incorporación de funcionalidades en develop, incluyendo las integraciones de Observation & Crisis Management, Routine & Activity Management, Clinical Guidance Management y otros módulos.
 
-Figura pendiente de incorporación: historial de commits de develop.
+Evidencia histórica no incorporada a este apartado: historial de commits de develop.
 
 Repositorio de referencia:
 [https://github.com/Open-SourceHelper/Frontend-Application/tree/develop](https://github.com/Open-SourceHelper/Frontend-Application/tree/develop)
@@ -2026,25 +2050,25 @@ Evidencia 1. Ejecución de la aplicación Kinemo
 
 La aplicación web se ejecuta mediante el servidor de desarrollo de Angular. La interfaz permite acceder a las funcionalidades registradas en el sistema de rutas.
 
-Figura pendiente de incorporación: pantalla principal de Kinemo ejecutándose localmente.
+Evidencia histórica no incorporada a este apartado: pantalla principal de Kinemo ejecutándose localmente.
 
 Evidencia 2. Gestión de perfiles de niños
 
 El módulo Child Profile Management contempla la consulta y gestión de información relacionada con el perfil del niño y sus datos clínicos.
 
-Figura pendiente de incorporación: ejecución del módulo Child Profile Management.
+Evidencia histórica no incorporada a este apartado: ejecución del módulo Child Profile Management.
 
 Evidencia 3. Gestión de observaciones y crisis
 
 El módulo Observation & Crisis Management permite consultar el historial de observaciones, registrar nuevos eventos y clasificar episodios de crisis de acuerdo con su intensidad.
 
-Figura pendiente de incorporación: historial de observaciones y crisis.
+Evidencia histórica no incorporada a este apartado: historial de observaciones y crisis.
 
 Evidencia 4. Registro de observaciones
 
 La interfaz de registro permite ingresar una descripción, fecha de ocurrencia y nivel de crisis. Los datos son procesados por los servicios de aplicación y enviados a la API REST simulada.
 
-Figura pendiente de incorporación: formulario de registro de observaciones.
+Evidencia histórica no incorporada a este apartado: formulario de registro de observaciones.
 
 Evidencia 5. Ejecución de otros módulos
 
@@ -2188,9 +2212,9 @@ Estos conflictos fueron resueltos conservando las funcionalidades involucradas, 
 
 Evidencias de colaboración
 
-Figura pendiente de incorporación: historial de commits de los colaboradores.
+Evidencia histórica no incorporada a este apartado: historial de commits de los colaboradores.
 
-Figura pendiente de incorporación: ramas utilizadas durante el Sprint 2.
+Evidencia histórica no incorporada a este apartado: ramas utilizadas durante el Sprint 2.
 
 Análisis de colaboración
 
@@ -2206,49 +2230,48 @@ La evaluación cuantitativa de las contribuciones, como número de commits por i
 
 ##### 5.2.3.1 Sprint Planning 3
 
-El objetivo técnico documentado para este avance es conectar la aplicación Angular con los servicios Java y presentar una demostración pública con datos ficticios. El registro de la reunión, la capacidad y las estimaciones requieren contraste con el tablero o acta del equipo.
+El avance actual conecta Angular con Spring Boot y PostgreSQL mediante IAM. La planificación original del Sprint 3 no se reconstruye a partir de commits: el acta, capacidad, estimaciones y aceptación por responsable siguen sin evidencia incorporada. Esta actualización técnica no los da por cerrados.
 
 ##### 5.2.3.2 Aspect Leaders and Collaborators
 
-Se distinguen cuatro aspectos: integración de servicios REST, interfaz y entrada a la demo, actualización de la landing, y despliegue y documentación. Los historiales de cada repositorio identifican las contribuciones técnicas. Confirmar la asignación formal de líderes y colaboradores con el equipo.
+Los historiales identifican contribuciones en API, interfaz, landing y documentación. La asignación formal de Aspect Leaders debe respaldarse con el registro del equipo; no se inventan responsables ni aprobaciones. Véanse los [commits y versiones comprobadas](evidence/current-release.md).
 
 ##### 5.2.3.3 Sprint Backlog 3
 
-- Integrar perfiles infantiles y red de cuidado, alertas de crisis, orientaciones clínicas y rutinas e historial de episodios. Evidencia: [backend integrado](https://github.com/Open-SourceHelper/Backend-Application/commit/c261f4032f4c724c9667ae04cbbf2eba87137e5c).
-- Incorporar acceso a la demo Angular y episodios ficticios. Evidencia: [acceso a demo](https://github.com/Open-SourceHelper/Frontend-Application/commit/6967e209f5565f569291507611f8d20f9f023d43) e [historial de demostración](https://github.com/Open-SourceHelper/Frontend-Application/commit/8b43494afa9cef11595dcc62e852f5549e41053d).
-- Actualizar la landing con accesos a la demo según el segmento. Evidencia: [rediseño](https://github.com/Open-SourceHelper/Landing-Page/commit/06d049f995bdbab3de294a570cab5a6d92e0ce14).
-- Publicar la nueva landing. Evidencia: [ejecución de GitHub Pages](https://github.com/Open-SourceHelper/Landing-Page/actions/runs/43684776984).
+Alcance técnico incorporado: IAM y cuentas propias, perfiles y red autorizada, alertas, orientaciones y rutinas, historial guiado, revisión profesional y calendario de episodios. Los cambios están integrados en `develop` y en las ramas principales (`main` del backend y `master` del frontend).
 
-Los puntos describen entregables rastreables por código; la identificación de User Stories y sus estimaciones se completa con el backlog original del equipo.
+La identificación completa de historias, estimaciones, tareas, responsables y criterios de aceptación continúa pendiente del tablero del equipo. Los pendientes funcionales se distinguen en el estado técnico al inicio del informe; no se atribuye cierre a todo el Product Backlog.
 
 ##### 5.2.3.4 Development Evidence for Sprint Review
 
-La landing actualiza la portada y el mensaje de coordinación del cuidado. Incluye una vista previa del historial de episodios con datos ficticios y enlaces para familias, cuidadores y profesionales. Los cambios abarcan index.html, styles.css, translations.js y la imagen historial-kinemo.png. [Ver cambios](https://github.com/Open-SourceHelper/Landing-Page/commit/06d049f995bdbab3de294a570cab5a6d92e0ce14).
+La landing y sus textos ES/EN describen cuentas reales de la aplicación académica; sus botones enlazan al registro o al inicio de sesión. No ofrecen una demo de solo lectura ni acceso a planes del prototipo. Backend y frontend conservan referencias históricas de compatibilidad claramente separadas del flujo IAM.
 
-En Angular se incorporó acceso a la demo pública y una vista con episodios ficticios; también se documenta el selector persistente ES/EN en el [commit de navegación](https://github.com/Open-SourceHelper/Frontend-Application/commit/be1b86f40072d85322279b5260b2ebc71bbeac4c). En Java, la versión integrada contiene controladores para perfiles y red de cuidado, alertas, rutinas, pautas clínicas e historial. [Código del backend](https://github.com/Open-SourceHelper/Backend-Application/commit/c261f4032f4c724c9667ae04cbbf2eba87137e5c).
+La [evidencia de versión](evidence/current-release.md) enlaza cada repositorio y el commit evaluado. La implementación comprende los cinco contextos vigentes; los antiguos nombres BC06/BC07/BC08 se conservan únicamente al explicar el prototipo del Sprint 2.
 
 ##### 5.2.3.5 Execution Evidence for Sprint Review
 
-[Vista previa del historial incluida en la landing](https://github.com/Open-SourceHelper/Landing-Page/blob/06d049f995bdbab3de294a570cab5a6d92e0ce14/historial-kinemo.png). Esta imagen muestra datos ficticios; es un recurso de la landing. La prueba de ejecución debe abrir la página publicada en escritorio y móvil, seguir «Probar Kinemo», entrar a la demo y comprobar el historial sin editar datos. Adjuntar las capturas de ese recorrido y el resultado de cada paso; el recurso visual no sustituye una prueba del sitio en vivo.
+Se ejecutó nuevamente la verificación automatizada de backend y frontend. También se capturó un recorrido HTTP local, con una base H2 aislada en memoria y cuentas ficticias, que cubre registro, autenticación, invitación, autorización profesional, rutina, alerta, episodio, comentario, revisión y revocación. Las respuestas están publicadas sin contraseñas ni tokens en [el registro de ejecución](evidence/current-release.md).
+
+Las consultas públicas del despliegue se documentan separadamente. Las pruebas locales no se presentan como pruebas de escritura en PostgreSQL de Render ni como entrevistas con usuarios.
 
 ##### 5.2.3.6 Services Documentation Evidence for Sprint Review
 
-La API Java documenta los servicios en [el README del backend](https://github.com/Open-SourceHelper/Backend-Application/blob/main/README.md). Con el perfil local levantado, el contrato OpenAPI se consulta en http://localhost:8080/v3/api-docs y Swagger UI en http://localhost:8080/swagger-ui/index.html.
+- [Swagger UI público](https://backend-application-csvx.onrender.com/swagger-ui/index.html).
+- [Contrato OpenAPI JSON](https://backend-application-csvx.onrender.com/v3/api-docs).
+- [Salud de API y base de datos](https://backend-application-csvx.onrender.com/health).
+- [Resultados de pruebas y respuestas HTTP reales](evidence/current-release.md).
 
-- BC02: GET/POST /api/v1/children para consultar y registrar perfiles.
-- BC03: GET/POST /api/v1/crisis-alerts para consultar y registrar alertas; las transiciones se gestionan con rutas de atención y cierre.
-- BC04: /api/v1/routines, /api/v1/clinical-guidelines y /api/v1/practical-guides para rutinas, pautas y guías.
-- BC05 — Observation & Crisis History Management: GET/POST /api/v1/children/{childId}/episodes para consultar y registrar episodios; POST /api/v1/children/{childId}/episodes/{id}/comments y PUT /api/v1/children/{childId}/episodes/{id}/review para comentarios y revisión. Este contrato Java corresponde al BC05 vigente y reemplaza, para el historial, al servicio simulado que documenta el Sprint 2.
+Swagger es visible sin cuenta. Para ejecutar operaciones protegidas, se registra una cuenta en `POST /api/v1/users`, se obtiene un token con `POST /api/v1/tokens` y se pega en **Authorize → bearerAuth**. Consultar la documentación no concede acceso a datos: la API exige sesión y autorización sobre el niño.
 
-El código incluye pruebas de historial y de permisos entre contextos. La ejecución local se reproduce con mvn clean verify; adjuntar el resultado real y una captura de Swagger cuando el equipo los genere.
+BC02 expone perfiles y red; BC03 alertas y sus transiciones; BC04 rutinas, actividades, apoyos y pautas; BC05 episodios, comentarios y revisión. Los contratos actuales están en OpenAPI; las rutas y ejemplos JSON Server de 5.2.2.6 son históricos.
 
 ##### 5.2.3.7 Software Deployment Evidence for Sprint Review
 
-La última publicación comprobada de la landing corresponde a la [ejecución exitosa de GitHub Pages](https://github.com/Open-SourceHelper/Landing-Page/actions/runs/43684776984), asociada al [commit de actualización del enlace público](https://github.com/Open-SourceHelper/Landing-Page/commit/353bb86564ed599c46a2b69761b50586a800bb5e). Landing: https://open-sourcehelper.github.io/Landing-Page/. Destino de la demo: https://frontend-application-1.onrender.com. El resultado de GitHub Pages acredita la publicación de la landing; para la aplicación y la API se requiere evidencia independiente de disponibilidad y funcionalidad.
+La [evidencia de entrega](evidence/current-release.md) registra los commits publicados, el estado de despliegue y consultas HTTP realizadas. Landing: https://open-sourcehelper.github.io/Landing-Page/. Frontend: https://frontend-application-1.onrender.com/login. Backend: https://backend-application-csvx.onrender.com. Render utiliza PostgreSQL y el perfil `evaluation` con IAM; ese nombre de perfil no habilita cuentas predeterminadas.
 
 ##### 5.2.3.8 Team Collaboration Insights during Sprint
 
-La integración es rastreable en el [historial de Angular](https://github.com/Open-SourceHelper/Frontend-Application/commits), el [historial de Spring Boot](https://github.com/Open-SourceHelper/Backend-Application/commits) y el [historial de la landing](https://github.com/Open-SourceHelper/Landing-Page/commits/main/). Registrar los responsables acordados y adjuntar capturas de pull requests o de Insights si la entrega exige esa evidencia.
+Los historiales de [frontend](https://github.com/Open-SourceHelper/Frontend-Application/commits/master/), [backend](https://github.com/Open-SourceHelper/Backend-Application/commits/main/) y [landing](https://github.com/Open-SourceHelper/Landing-Page/commits/main/) conservan la trazabilidad. La evidencia técnica no sustituye PR, revisiones o asignaciones por integrante: esas evidencias de colaboración deben completarse con registros reales del equipo.
 
 #### 5.2.4 Sprint 4 (TB2)
 
@@ -2258,7 +2281,7 @@ La versión compartida está identificada como AV2. Si el equipo presenta TB2, e
 
 #### 5.3.1 Diseño de Entrevistas
 
-Validación propuesta por segmento: una persona de familia, una cuidadora y una profesional. Pedir que abran la landing, identifiquen para quién es Kinemo, entren en la demo y localicen el historial ficticio. Luego asignar una tarea por rol: localizar el perfil del niño, identificar una rutina o interpretar el seguimiento de un episodio. Preguntar: ¿Qué esperaba encontrar?, ¿en qué paso dudó?, ¿qué cambiaría? Registrar éxito sin ayuda, con ayuda o no completado, y la razón. Usar únicamente datos ficticios.
+Validación propuesta por segmento: una persona de familia, una cuidadora y una profesional. Pedir que abran la landing, identifiquen para quién es Kinemo, creen una cuenta, inicien sesión y localicen el historial de un perfil ficticio autorizado. Luego asignar una tarea por rol: localizar el perfil del niño, identificar una rutina o interpretar el seguimiento de un episodio. Preguntar: ¿Qué esperaba encontrar?, ¿en qué paso dudó?, ¿qué cambiaría? Registrar éxito sin ayuda, con ayuda o no completado, y la razón. Usar únicamente datos ficticios.
 
 #### 5.3.2 Registro de Entrevistas
 
@@ -2272,11 +2295,11 @@ Para cada sesión registrar código de participante, segmento, fecha, tareas rea
 
 #### 5.3.3 Evaluaciones según heurísticas
 
-Pauta de revisión para la demo: comprobar la visibilidad del estado al cargar o fallar una consulta, la consistencia de nombres y botones entre landing y aplicación, la claridad de los mensajes de acceso y la recuperación al volver al menú. Para cada hallazgo documentar pantalla, paso para reproducirlo, heurística, severidad y recomendación. Los hallazgos y su severidad deben proceder de una revisión real.
+Pauta de revisión para la aplicación con IAM: comprobar la visibilidad del estado al cargar o fallar una consulta, la consistencia de nombres y botones entre landing y aplicación, la claridad de los mensajes de acceso y la recuperación al volver al menú. Para cada hallazgo documentar pantalla, paso para reproducirlo, heurística, severidad y recomendación. Los hallazgos y su severidad deben proceder de una revisión real.
 
 ### 5.4 Video About-the-Product
 
-El video debe presentar el problema, los segmentos a los que ayuda Kinemo y el recorrido landing → demo → historial de episodios, utilizando datos ficticios. Mostrar también una rutina o el perfil infantil si la aplicación está disponible. Incorporar el enlace del video final con permisos de visualización comprobados. El enlace de la demo no reemplaza el del video.
+El video debe presentar el problema, los segmentos a los que ayuda Kinemo y el recorrido landing → registro/inicio de sesión → perfil autorizado → historial de episodios, utilizando datos ficticios. Mostrar también una rutina o el perfil infantil si la aplicación está disponible. Incorporar el enlace del video final con permisos de visualización comprobados. El enlace de la aplicación no reemplaza el del video.
 
 ## Conclusiones
 
@@ -2284,7 +2307,7 @@ El video debe presentar el problema, los segmentos a los que ayuda Kinemo y el r
 
 #### Conclusión 1
 
-Durante el Sprint 2 se logró avanzar en la implementación de los ocho Bounded Contexts de Kinemo, estableciendo una estructura modular que facilita la separación de responsabilidades y la evolución progresiva del sistema.
+La versión vigente se organiza en cinco bounded contexts. El Sprint 2 conserva la distribución histórica del prototipo; no se presenta como una arquitectura actual de ocho contextos.
 
 #### Conclusión 2
 
@@ -2292,7 +2315,7 @@ La implementación mediante Angular y TypeScript permitió desarrollar component
 
 #### Conclusión 3
 
-La utilización de JSON Server permitió verificar operaciones HTTP de consulta y registro durante el desarrollo, aunque la aplicación todavía requiere validación con los servicios definitivos y una infraestructura de backend integrada.
+JSON Server fue el soporte del prototipo anterior. La versión actual integra Angular, Spring Boot, IAM y PostgreSQL en Render; las verificaciones locales y públicas se documentan por separado con sus resultados y límites.
 
 #### Conclusión 4
 
@@ -2300,11 +2323,11 @@ El uso de GitHub, ramas independientes y commits facilitó el trabajo colaborati
 
 #### Conclusión 5
 
-Los avances del Sprint 2 permitieron consolidar una primera versión integrada a nivel de código. Para las siguientes iteraciones será necesario profundizar en las pruebas funcionales, la comunicación entre Bounded Contexts, la autenticación y el despliegue verificable de la aplicación.
+La autenticación y la integración de los cinco contextos ya están incorporadas. Permanecen funciones del backlog pendientes y falta completar evidencia académica de planificación, validación con usuarios, colaboración y videos. La verificación técnica no sustituye esos entregables.
 
 #### Recomendaciones
 
-Se recomienda implementar pruebas automatizadas, mejorar la coordinación de los contratos de datos entre módulos y mantener una estrategia de integración continua que permita detectar problemas antes de incorporar cambios a la rama principal.
+Se recomienda conservar y ejecutar las pruebas automatizadas existentes, completar los criterios pendientes y mantener trazabilidad entre historia, contrato, resultado de prueba y commit publicado.
 
 Asimismo, se recomienda completar la documentación técnica de los servicios definitivos y verificar los criterios de aceptación de cada User Story.
 

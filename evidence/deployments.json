@@ -1,0 +1,22 @@
+[
+  {
+    "service": "backend",
+    "deploymentId": "dep-dc5pu860tbcc73eh8urg",
+    "commit": "d69ea7eed620c26b2c2cf7437f8d0cd1f9e8196f",
+    "status": "live",
+    "finishedAt": "2026-11-29T03:45:35.495691Z"
+  },
+  {
+    "service": "frontend",
+    "deploymentId": "dep-dc5pu8bbc2fs73b78nrg",
+    "commit": "9fd595d8aa59f72a22594edd5448c1fdc867212f",
+    "status": "live",
+    "finishedAt": "2026-11-29T03:43:10.540354Z"
+  },
+  {
+    "service": "landing",
+    "commit": "7f16ad2bd6a6d8b2babb398c2d2f4c3ad5c9e776",
+    "status": "success",
+    "workflowUrl": "https://github.com/Open-SourceHelper/Landing-Page/actions/runs/46221573253"
+  }
+]

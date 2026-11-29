@@ -1,0 +1,68 @@
+{
+  "verifiedAt": "2026-11-28T22:46:16.1712922-05:00",
+  "environment": "public deployed services; no accounts created or changed",
+  "requests": [
+    {
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children",
+      "kind": "protected",
+      "status": 401,
+      "elapsedMs": 29224
+    },
+    {
+      "url": "https://frontend-application-1.onrender.com/login",
+      "kind": "frontend",
+      "status": 200,
+      "elapsedMs": 393
+    },
+    {
+      "url": "https://frontend-application-1.onrender.com/kinemo-runtime.json",
+      "kind": "runtime",
+      "status": 200,
+      "elapsedMs": 325,
+      "body": {
+        "springDemoApi": "https://backend-application-csvx.onrender.com",
+        "evaluationApi": "https://backend-application-csvx.onrender.com"
+      }
+    },
+    {
+      "url": "https://open-sourcehelper.github.io/Landing-Page/",
+      "kind": "landing",
+      "status": 200,
+      "elapsedMs": 161,
+      "currentAccountsCopy": true,
+      "obsoleteDemoCopy": false,
+      "obsoletePlansLink": false
+    },
+    {
+      "kind": "health",
+      "url": "https://backend-application-csvx.onrender.com/health",
+      "status": 200,
+      "elapsedMs": 389,
+      "body": {
+        "status": "ok"
+      }
+    },
+    {
+      "kind": "openapi",
+      "url": "https://backend-application-csvx.onrender.com/v3/api-docs",
+      "status": 200,
+      "elapsedMs": 14638,
+      "title": "Kinemo API",
+      "description": "BC01 Identidad y acceso; BC02 Perfil infantil y red de cuidado; BC03 Alertas de crisis; BC04 Orientaciones clínicas y rutinas; BC05 Historial de episodios. Swagger y OpenAPI son públicos. Las cuentas nuevas empiezan sin pacientes. Las alertas de pulsera son simuladas y las notificaciones son internas a la aplicación.",
+      "servers": [
+        {
+          "url": "/",
+          "description": "API del mismo entorno que Swagger"
+        }
+      ],
+      "license": "MIT",
+      "pathCount": 50
+    },
+    {
+      "kind": "swagger",
+      "url": "https://backend-application-csvx.onrender.com/swagger-ui/index.html",
+      "status": 200,
+      "elapsedMs": 613
+    }
+  ]
+}

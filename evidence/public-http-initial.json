@@ -1,0 +1,52 @@
+{
+  "verifiedAt": "2026-11-28T22:45:37.0082575-05:00",
+  "environment": "public deployed services; no accounts created or changed",
+  "requests": [
+    {
+      "url": "https://backend-application-csvx.onrender.com/health",
+      "kind": "health",
+      "error": "TaskCanceledException"
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/v3/api-docs",
+      "kind": "openapi",
+      "error": "TaskCanceledException"
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/swagger-ui/index.html",
+      "kind": "swagger",
+      "error": "TaskCanceledException"
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children",
+      "kind": "protected",
+      "status": 401,
+      "elapsedMs": 29224
+    },
+    {
+      "url": "https://frontend-application-1.onrender.com/login",
+      "kind": "frontend",
+      "status": 200,
+      "elapsedMs": 393
+    },
+    {
+      "url": "https://frontend-application-1.onrender.com/kinemo-runtime.json",
+      "kind": "runtime",
+      "status": 200,
+      "elapsedMs": 325,
+      "body": {
+        "springDemoApi": "https://backend-application-csvx.onrender.com",
+        "evaluationApi": "https://backend-application-csvx.onrender.com"
+      }
+    },
+    {
+      "url": "https://open-sourcehelper.github.io/Landing-Page/",
+      "kind": "landing",
+      "status": 200,
+      "elapsedMs": 161,
+      "currentAccountsCopy": true,
+      "obsoleteDemoCopy": false,
+      "obsoletePlansLink": false
+    }
+  ]
+}

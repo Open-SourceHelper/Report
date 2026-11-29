@@ -4,8 +4,8 @@ Fecha: **29 de noviembre de 2026, America/Lima**. Los archivos JSON conservan el
 
 ## Versión publicada y comprobada
 
-- Backend: [34eee04](https://github.com/Open-SourceHelper/Backend-Application/commit/34eee048ef6609f372f158a732fe4ab6bfe3d6bb), en `main` y `develop`. Render confirmó **live**, despliegue `dep-dc65kit9el5s73d9l9b0`. La fuente probada es [a4833db](https://github.com/Open-SourceHelper/Backend-Application/commit/a4833db60ea6224b90abd2178db27cc2dd0a4d2b); el commit posterior solo incorpora evidencias.
-- Frontend: [9fdc2fa](https://github.com/Open-SourceHelper/Frontend-Application/commit/9fdc2fa3aa99427b84eb4ddaa62341a3a8c822fc), en `master` y `develop`. Render confirmó **live**, despliegue `dep-dc65kkbrjlhs739kv6rg`.
+- Backend: [d555367](https://github.com/Open-SourceHelper/Backend-Application/commit/d5553670e23ebe1d60aed9d0777228f11e9f0f92), en `main` y `develop`. Render confirmó **live**, despliegue `dep-dc66ngjbc2fs73bjso0g`. La fuente probada es [5933f4c](https://github.com/Open-SourceHelper/Backend-Application/commit/5933f4c92c9a8b282e6860afaeed47efdfd7547a); el commit posterior solo incorpora evidencias.
+- Frontend: [65d39a3](https://github.com/Open-SourceHelper/Frontend-Application/commit/65d39a3127f69601e8555644d46af3ea52d56ac7), en `master` y `develop`. Render confirmó **live**, despliegue `dep-dc66ngjbc2fs73bjsntg`.
 - Landing: [77c3475](https://github.com/Open-SourceHelper/Landing-Page/commit/77c3475e69903afd0d859ea2629fe2aa99184b19), en `main` y `develop`. [GitHub Pages terminó correctamente](https://github.com/Open-SourceHelper/Landing-Page/actions/runs/46287218911). Se actualizó privacidad en ES/EN para describir la edición del perfil personal.
 
 [Registro estructurado de despliegues](deployments.json). Se comprobaron estados terminales y respuestas del servicio; no se considera suficiente el push o la compilación.
@@ -24,15 +24,21 @@ Son consultas públicas de lectura: no se crearon ni modificaron cuentas en Post
 
 ## Pruebas locales de la versión entregada
 
-- Backend: `mvn -B verify`, **40 pruebas; 0 fallos, errores u omitidas; BUILD SUCCESS**. JDK 27, objetivo Java 21; Docker declara JRE 21.
+- Backend: `mvn -B verify`, **41 pruebas; 0 fallos, errores u omitidas; BUILD SUCCESS**. JDK 27, objetivo Java 21; Docker declara JRE 21.
 - Frontend: `npm test -- --watch=false --browsers=ChromeHeadless`, **57 pruebas correctas**, y `npm run build` correcto. Persisten avisos CSS BC03 (4.32 kB) y BC05 (7.54 kB), ambos bajo el límite bloqueante de 8 kB.
-- [Resumen por suite y versiones](https://github.com/Open-SourceHelper/Backend-Application/blob/34eee048ef6609f372f158a732fe4ab6bfe3d6bb/docs/evidence/test-results.json).
-- [Explicación y reproducción técnica](https://github.com/Open-SourceHelper/Backend-Application/blob/34eee048ef6609f372f158a732fe4ab6bfe3d6bb/docs/release-verification.md).
-- [48 solicitudes HTTP reales saneadas](https://github.com/Open-SourceHelper/Backend-Application/blob/34eee048ef6609f372f158a732fe4ab6bfe3d6bb/docs/evidence/local-http.json), sobre el JAR con H2 aislada en memoria; [reproductor restringido a localhost](https://github.com/Open-SourceHelper/Backend-Application/blob/34eee048ef6609f372f158a732fe4ab6bfe3d6bb/scripts/verify-http.mjs).
+- [Resumen por suite y versiones](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/docs/evidence/test-results.json).
+- [Explicación y reproducción técnica](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/docs/release-verification.md).
+- [57 solicitudes HTTP reales saneadas](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/docs/evidence/local-http.json), sobre el JAR con H2 aislada en memoria; [reproductor restringido a localhost](https://github.com/Open-SourceHelper/Backend-Application/blob/d5553670e23ebe1d60aed9d0777228f11e9f0f92/scripts/verify-http.mjs).
 
 El recorrido registra los tres roles, crea un niño, invita al cuidador, asigna al profesional, configura una rutina y su temporizador, simula una alerta, la atiende y cierra, registra un episodio, comenta, revisa, filtra, adjunta/consulta/retira una imagen y exporta un PDF. Comprueba además rechazo de duplicados, datos inválidos, acceso ajeno, eliminación no autorizada, retirada del profesional y revocación del JWT. Las credenciales están ocultas en la transcripción.
 
 La persistencia se comprueba entre solicitudes en H2. No se presenta como una nueva escritura ni prueba de reinicio de PostgreSQL. Se comprobó en interfaz local el ingreso, la edición y confirmación del perfil, el filtro y el detalle con evidencia, además de guardar una observación después de filtrar: la búsqueda se reinicia y aparece el nuevo registro, sin errores en la consola. Se revisó visualmente el PDF generado.
+
+## Guías, autorizaciones y publicación de pautas
+
+BC04 incluye tres guías generales de uso: organizar una rutina visual, consultar pautas compartidas y registrar una observación. Se instalan sin duplicar ni sobrescribir contenido existente, y se consultan con autorización sobre el perfil seleccionado. Las instrucciones individuales permanecen en las pautas clínicas. El cuidador acepta invitaciones; la familia autoriza directamente a cuentas registradas de psicología y puede retirar su acceso. La pauta se guarda como borrador y solo se comparte tras Publicar pauta. Se verificaron estos permisos y transiciones en el recorrido HTTP.
+
+La inicialización del catálogo no crea cuentas, pacientes ni asignaciones. Se confirmó en PostgreSQL la presencia de las tres guías publicadas: [consulta de verificación](practical-guides.json).
 
 ## Funciones completadas en esta actualización
 

@@ -1,0 +1,22 @@
+{
+  "verifiedAt": "2026-11-29T18:19:59.564Z",
+  "environment": "Render PostgreSQL; read-only query of shared product guides",
+  "sourceCommit": "d5553670e23ebe1d60aed9d0777228f11e9f0f92",
+  "publishedGuides": [
+    {
+      "title": "Organizar una rutina visual",
+      "category": "RUTINAS",
+      "published": true
+    },
+    {
+      "title": "Consultar las pautas compartidas",
+      "category": "RED DE CUIDADO",
+      "published": true
+    },
+    {
+      "title": "Registrar una observación útil",
+      "category": "SEGUIMIENTO",
+      "published": true
+    }
+  ]
+}

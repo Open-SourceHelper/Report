@@ -1,17 +1,17 @@
 [
   {
     "service": "backend",
-    "deploymentId": "dep-dc65kit9el5s73d9l9b0",
-    "commit": "34eee048ef6609f372f158a732fe4ab6bfe3d6bb",
+    "deploymentId": "dep-dc66ngjbc2fs73bjso0g",
+    "commit": "d5553670e23ebe1d60aed9d0777228f11e9f0f92",
     "status": "live",
-    "finishedAt": "2026-11-29T17:05:35.767651Z"
+    "finishedAt": "2026-11-29T18:19:13.260287Z"
   },
   {
     "service": "frontend",
-    "deploymentId": "dep-dc65kkbrjlhs739kv6rg",
-    "commit": "9fdc2fa3aa99427b84eb4ddaa62341a3a8c822fc",
+    "deploymentId": "dep-dc66ngjbc2fs73bjsntg",
+    "commit": "65d39a3127f69601e8555644d46af3ea52d56ac7",
     "status": "live",
-    "finishedAt": "2026-11-29T17:02:25.756846Z"
+    "finishedAt": "2026-11-29T18:16:24.547599Z"
   },
   {
     "service": "landing",

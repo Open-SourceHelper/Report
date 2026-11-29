@@ -1,37 +1,16 @@
 {
-  "verifiedAt": "2026-11-29T17:06:18.692Z",
+  "verifiedAt": "2026-11-29T18:19:46.425Z",
   "environment": "deployed public read-only checks; no accounts created or changed",
   "passed": true,
   "requests": [
     {
-      "url": "https://frontend-application-1.onrender.com/kinemo-runtime.json",
-      "kind": "runtime",
+      "url": "https://backend-application-csvx.onrender.com/health",
+      "kind": "health",
       "expectedStatus": 200,
       "status": 200,
-      "elapsedMs": 87,
+      "elapsedMs": 422,
       "response": {
-        "springDemoApi": "https://backend-application-csvx.onrender.com",
-        "evaluationApi": "https://backend-application-csvx.onrender.com"
-      }
-    },
-    {
-      "url": "https://frontend-application-1.onrender.com/login",
-      "kind": "frontend",
-      "expectedStatus": 200,
-      "status": 200,
-      "elapsedMs": 89,
-      "response": {
-        "angularApp": true
-      }
-    },
-    {
-      "url": "https://open-sourcehelper.github.io/Landing-Page/privacy.html",
-      "kind": "privacy",
-      "expectedStatus": 200,
-      "status": 200,
-      "elapsedMs": 179,
-      "response": {
-        "profileEditingDescribed": true
+        "status": "ok"
       }
     },
     {
@@ -39,41 +18,62 @@
       "kind": "protected",
       "expectedStatus": 401,
       "status": 401,
-      "elapsedMs": 527
+      "elapsedMs": 374
     },
     {
-      "url": "https://backend-application-csvx.onrender.com/api/v1/children/1/episodes/export",
-      "kind": "protected-export",
-      "expectedStatus": 401,
-      "status": 401,
-      "elapsedMs": 530
+      "url": "https://frontend-application-1.onrender.com/kinemo-runtime.json",
+      "kind": "runtime",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 485,
+      "response": {
+        "springDemoApi": "https://backend-application-csvx.onrender.com",
+        "evaluationApi": "https://backend-application-csvx.onrender.com"
+      }
+    },
+    {
+      "url": "https://open-sourcehelper.github.io/Landing-Page/privacy.html",
+      "kind": "privacy",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 501,
+      "response": {
+        "profileEditingDescribed": true
+      }
+    },
+    {
+      "url": "https://frontend-application-1.onrender.com/login",
+      "kind": "frontend",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 515,
+      "response": {
+        "angularApp": true
+      }
     },
     {
       "url": "https://backend-application-csvx.onrender.com/swagger-ui/index.html",
       "kind": "swagger",
       "expectedStatus": 200,
       "status": 200,
-      "elapsedMs": 534,
+      "elapsedMs": 875,
       "response": {
         "publicDocumentation": true
       }
     },
     {
-      "url": "https://backend-application-csvx.onrender.com/health",
-      "kind": "health",
-      "expectedStatus": 200,
-      "status": 200,
-      "elapsedMs": 714,
-      "response": {
-        "status": "ok"
-      }
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children/1/episodes/export",
+      "kind": "protected-export",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 1072
     },
     {
       "url": "https://backend-application-csvx.onrender.com/v3/api-docs",
       "kind": "openapi",
       "expectedStatus": 200,
       "status": 200,
-      "elapsedMs": 19941,
+      "elapsedMs": 17979,
       "response": {
         "info": {
           "title": "Kinemo API",

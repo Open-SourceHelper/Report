@@ -24,7 +24,7 @@
 | u202419311  | Matthew Shinko Okuhama Diaz          |
 | u202318865  | Trigoso Garrido, Cristian Joseph     |
 
-## Estado técnico de la versión entregada — 28 de noviembre de 2026
+## Estado técnico de la versión entregada — 29 de noviembre de 2026
 
 La versión actual integra cinco bounded contexts con cuentas IAM: BC01 Identidad y acceso, BC02 Perfil infantil y red de cuidado, BC03 Alertas de crisis, BC04 Orientaciones y rutinas, BC05 Historial de episodios. Angular consume Spring Boot y el despliegue guarda los registros en PostgreSQL. Localmente se utiliza H2 en disco. El prototipo anterior con JSON Server se conserva como antecedente y no constituye el backend de los flujos IAM actuales.
 
@@ -35,7 +35,9 @@ La versión actual integra cinco bounded contexts con cuentas IAM: BC01 Identida
 
 Las cuentas nuevas empiezan sin pacientes. La familia crea el perfil e invita al cuidador o autoriza al psicólogo. El calendario representa episodios, no citas. Las notificaciones son internas y la pulsera es simulada; no hay sensores físicos ni proveedor externo de mensajes.
 
-El alcance pendiente se conserva explícito: recuperación de contraseña (US20), edición del perfil personal (US21), evidencia visual de episodios (US33), exportación del historial a PDF (US36) y proveedor externo de notificaciones (US49). Aviso sonoro del temporizador (US31) y filtros completos del historial/contrato REST (US35/US45) están parciales. No se consideran implementados por aparecer en los diagramas de diseño.
+Se completaron US21 (edición de nombres, apellidos y teléfono de la cuenta), US33 (evidencia visual privada por episodio), US36 (PDF del historial para el psicólogo asignado), US31 (modo visual o sonido suave del temporizador) y US35/US45 (filtros REST y de interfaz por fechas, tipo, intensidad y revisión).
+
+Por decisión del equipo, quedan aplazadas US20 (recuperación de contraseña por correo) y US49 (proveedor externo de notificaciones de crisis). No hay sensores físicos ni módulo de citas. Los avisos del temporizador requieren mantener la página abierta y habilitar el sonido en el navegador. El PDF admite hasta 1000 episodios por descarga y las imágenes tienen límites de formato, tamaño y cantidad; se detallan en la evidencia técnica.
 
 ## Registro de Versiones del Informe
 
@@ -44,6 +46,8 @@ El alcance pendiente se conserva explícito: recuperación de contraseña (US20)
 | AV1     | 4/20/26  | Felipe Marcelo Huamanchumo Chicchon  |                             |
 | AV2 | 27/11/2026 | Equipo NeuroSync (revisión documental) | Actualización del capítulo IV, trazabilidad del informe y repositorio del backend. |
 | AV2 — actualización técnica | 28/11/2026 | Integración técnica NeuroSync | Versión IAM, cinco contextos, alcance real y evidencias ejecutadas enlazadas a los commits entregados. |
+
+| AV2 — funciones de seguimiento | 29/11/2026 | Integración técnica NeuroSync | Edición del perfil, filtros REST, evidencia visual, PDF y avisos del temporizador; evidencias técnicas actualizadas. |
 
 ## Project Report Collaboration Insights
 
@@ -1410,7 +1414,7 @@ El agregado `User` concentra la identidad y protege sus credenciales mediante `p
 
 ![Class Diagram BC05](NeuroSync/assets/img/4_7_1-class-diagrams/BC05.png)
 
-**Estado actual:** el servidor conserva episodios, comentarios y revisión; evidencia visual y exportación PDF son diseño pendiente (US33 y US36).
+**Estado actual:** el servidor conserva episodios, comentarios, revisión e imágenes privadas de evidencia (US33). El psicólogo asignado puede exportar el historial filtrado a PDF (US36). Los filtros se aplican antes de paginar (US35/US45).
 
 `Observation` concentra el registro histórico y compone cero o muchas evidencias y comentarios profesionales; cada evidencia y comentario pertenece a una sola observación. La referencia opcional crisisAlertId vincula con BC03 sin obligar a que todo episodio histórico haya generado una alerta operativa.
 

@@ -1,22 +1,22 @@
 [
   {
     "service": "backend",
-    "deploymentId": "dep-dc5pu860tbcc73eh8urg",
-    "commit": "d69ea7eed620c26b2c2cf7437f8d0cd1f9e8196f",
+    "deploymentId": "dep-dc65kit9el5s73d9l9b0",
+    "commit": "34eee048ef6609f372f158a732fe4ab6bfe3d6bb",
     "status": "live",
-    "finishedAt": "2026-11-29T03:45:35.495691Z"
+    "finishedAt": "2026-11-29T17:05:35.767651Z"
   },
   {
     "service": "frontend",
-    "deploymentId": "dep-dc5pu8bbc2fs73b78nrg",
-    "commit": "9fd595d8aa59f72a22594edd5448c1fdc867212f",
+    "deploymentId": "dep-dc65kkbrjlhs739kv6rg",
+    "commit": "9fdc2fa3aa99427b84eb4ddaa62341a3a8c822fc",
     "status": "live",
-    "finishedAt": "2026-11-29T03:43:10.540354Z"
+    "finishedAt": "2026-11-29T17:02:25.756846Z"
   },
   {
     "service": "landing",
-    "commit": "7f16ad2bd6a6d8b2babb398c2d2f4c3ad5c9e776",
+    "commit": "77c3475e69903afd0d859ea2629fe2aa99184b19",
     "status": "success",
-    "workflowUrl": "https://github.com/Open-SourceHelper/Landing-Page/actions/runs/46221573253"
+    "workflowUrl": "https://github.com/Open-SourceHelper/Landing-Page/actions/runs/46287218911"
   }
 ]

@@ -1,68 +1,119 @@
 {
-  "verifiedAt": "2026-11-28T22:46:16.1712922-05:00",
-  "environment": "public deployed services; no accounts created or changed",
+  "verifiedAt": "2026-11-29T17:06:18.692Z",
+  "environment": "deployed public read-only checks; no accounts created or changed",
+  "passed": true,
   "requests": [
-    {
-      "url": "https://backend-application-csvx.onrender.com/api/v1/children",
-      "kind": "protected",
-      "status": 401,
-      "elapsedMs": 29224
-    },
-    {
-      "url": "https://frontend-application-1.onrender.com/login",
-      "kind": "frontend",
-      "status": 200,
-      "elapsedMs": 393
-    },
     {
       "url": "https://frontend-application-1.onrender.com/kinemo-runtime.json",
       "kind": "runtime",
+      "expectedStatus": 200,
       "status": 200,
-      "elapsedMs": 325,
-      "body": {
+      "elapsedMs": 87,
+      "response": {
         "springDemoApi": "https://backend-application-csvx.onrender.com",
         "evaluationApi": "https://backend-application-csvx.onrender.com"
       }
     },
     {
-      "url": "https://open-sourcehelper.github.io/Landing-Page/",
-      "kind": "landing",
+      "url": "https://frontend-application-1.onrender.com/login",
+      "kind": "frontend",
+      "expectedStatus": 200,
       "status": 200,
-      "elapsedMs": 161,
-      "currentAccountsCopy": true,
-      "obsoleteDemoCopy": false,
-      "obsoletePlansLink": false
+      "elapsedMs": 89,
+      "response": {
+        "angularApp": true
+      }
     },
     {
-      "kind": "health",
-      "url": "https://backend-application-csvx.onrender.com/health",
+      "url": "https://open-sourcehelper.github.io/Landing-Page/privacy.html",
+      "kind": "privacy",
+      "expectedStatus": 200,
       "status": 200,
-      "elapsedMs": 389,
-      "body": {
+      "elapsedMs": 179,
+      "response": {
+        "profileEditingDescribed": true
+      }
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children",
+      "kind": "protected",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 527
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children/1/episodes/export",
+      "kind": "protected-export",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 530
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/swagger-ui/index.html",
+      "kind": "swagger",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 534,
+      "response": {
+        "publicDocumentation": true
+      }
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/health",
+      "kind": "health",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 714,
+      "response": {
         "status": "ok"
       }
     },
     {
-      "kind": "openapi",
       "url": "https://backend-application-csvx.onrender.com/v3/api-docs",
+      "kind": "openapi",
+      "expectedStatus": 200,
       "status": 200,
-      "elapsedMs": 14638,
-      "title": "Kinemo API",
-      "description": "BC01 Identidad y acceso; BC02 Perfil infantil y red de cuidado; BC03 Alertas de crisis; BC04 Orientaciones clínicas y rutinas; BC05 Historial de episodios. Swagger y OpenAPI son públicos. Las cuentas nuevas empiezan sin pacientes. Las alertas de pulsera son simuladas y las notificaciones son internas a la aplicación.",
-      "servers": [
-        {
-          "url": "/",
-          "description": "API del mismo entorno que Swagger"
-        }
-      ],
-      "license": "MIT",
-      "pathCount": 50
-    },
-    {
-      "kind": "swagger",
-      "url": "https://backend-application-csvx.onrender.com/swagger-ui/index.html",
-      "status": 200,
-      "elapsedMs": 613
+      "elapsedMs": 19941,
+      "response": {
+        "info": {
+          "title": "Kinemo API",
+          "description": "BC01 Identidad y acceso; BC02 Perfil infantil y red de cuidado; BC03 Alertas de crisis; BC04 Orientaciones clínicas y rutinas; BC05 Historial de episodios. Swagger y OpenAPI son públicos. Las cuentas nuevas empiezan sin pacientes. Las alertas de pulsera son simuladas y las notificaciones son internas a la aplicación.",
+          "contact": {
+            "name": "Equipo NeuroSync",
+            "url": "https://github.com/Open-SourceHelper/Backend-Application"
+          },
+          "license": {
+            "name": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          },
+          "version": "0.0.1-SNAPSHOT"
+        },
+        "servers": [
+          {
+            "url": "/",
+            "description": "API del mismo entorno que Swagger"
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "pathCount": 54,
+        "updateProfile": true,
+        "episodeFilters": [
+          "childId",
+          "page",
+          "size",
+          "from",
+          "to",
+          "type",
+          "severity",
+          "reviewed"
+        ],
+        "pdfExport": true,
+        "privateEpisodeImages": true
+      }
     }
   ]
 }

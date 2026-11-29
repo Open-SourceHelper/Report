@@ -1,0 +1,31 @@
+{
+  "verifiedAt": "2026-11-29T17:06:40.279Z",
+  "environment": "Render PostgreSQL; read-only metadata query; no patient rows",
+  "columns": [
+    {
+      "column_name": "id",
+      "data_type": "uuid",
+      "table_name": "history_episode_evidences"
+    },
+    {
+      "column_name": "author_id",
+      "data_type": "character varying",
+      "table_name": "history_episode_evidences"
+    },
+    {
+      "column_name": "content",
+      "data_type": "bytea",
+      "table_name": "history_episode_evidences"
+    },
+    {
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "table_name": "history_episode_evidences"
+    },
+    {
+      "column_name": "episode_id",
+      "data_type": "uuid",
+      "table_name": "history_episode_evidences"
+    }
+  ]
+}

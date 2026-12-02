@@ -1,0 +1,130 @@
+{
+  "reviewedOn": "2026-12-02",
+  "timezone": "America/Lima",
+  "backend": {
+    "tests": 43,
+    "result": "BUILD SUCCESS",
+    "commit": "d0b8cc7f5f647af2a8e68ea0c388d7000fed238a",
+    "javaTarget": 21,
+    "suites": [
+      {
+        "name": "com.neurosync.kinemo.child.ChildApiTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.clinicalguidanceroutine.domain.model.ClinicalGuidelineDomainTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.clinicalguidanceroutine.domain.model.RoutineDomainTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.clinicalguidanceroutine.interfaces.rest.Bc04IntegrationTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.crisisalert.domain.model.CrisisAlertTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.crisisalert.interfaces.rest.CrisisAlertIntegrationTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.crisisalert.interfaces.rest.IamCrisisWorkflowTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.crisisalert.interfaces.rest.ProfessionalBraceletIntegrationTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.crisisalert.interfaces.rest.SimulatedBraceletIntegrationTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.iam.IamIntegrationTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.infrastructure.config.CareContextsIntegrationTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.infrastructure.demo.PublicDemoApiTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.observationhistory.HistoryApiTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.neurosync.kinemo.observationhistory.HistoryCompletionTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "javaExecution": 27
+  },
+  "frontend": {
+    "result": "TOTAL: 70 SUCCESS",
+    "commit": "e9e37eef58c6e12b660613ec477a52587e42ad04",
+    "productionBuild": "passed",
+    "warnings": [
+      "BC05 CSS 7.54 kB below blocking 8 kB limit"
+    ],
+    "tests": 70
+  },
+  "localHttp": {
+    "passed": true,
+    "environment": "isolated H2 in memory; no writes to Render PostgreSQL",
+    "requests": 57
+  },
+  "notImplemented": [
+    "Further role-specific history redesign",
+    "Selectable professional-reviewed guideline templates"
+  ],
+  "scope": "Verification and branch synchronization; no new product features or patient authorization changes"
+}

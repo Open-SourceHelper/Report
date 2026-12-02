@@ -1,4 +1,22 @@
-# Verificación de la versión entregada
+# Verificación vigente — 2 de diciembre de 2026
+
+Backend: `d0b8cc7f5f647af2a8e68ea0c388d7000fed238a`, compartido por `main` y `develop`. Frontend: `e9e37eef58c6e12b660613ec477a52587e42ad04`, compartido por `master` y `develop`. Son los commits comprobados y los que Render identifica como live.
+
+- Backend: **43 pruebas correctas y BUILD SUCCESS**, JDK 27 con objetivo Java 21.
+- Frontend: **70 pruebas correctas y compilación de producción correcta**. Permanece el aviso CSS BC05 de 7.54 kB, bajo el límite bloqueante de 8 kB.
+- **57 solicitudes HTTP locales correctas** sobre el JAR, con H2 aislada en memoria: [transcripción saneada](local-http-2026-12-02.json).
+- [Resumen de versiones y suites](review-2026-12-02.json).
+- API pública: salud, OpenAPI y Swagger respondieron 200; consulta de niños sin sesión devolvió 401. No se crearon ni modificaron cuentas en PostgreSQL.
+- Render: backend `dep-dc7fc4ajnfac739upe10` y frontend `dep-dc88s6uk1f9s73a0sq00`, ambos live.
+
+Los cambios recientes incorporan sugerencias editables de nombres de rutinas y actividades, selección e identificación de pacientes en alertas, pruebas BC03 con IAM y fondo blanco compartido. La comparación del backend frente al código restaurado muestra cambios nuevos de pruebas y documentación; sus clases de aplicación se conservan.
+
+La simplificación adicional del historial por rol y las plantillas seleccionables de pautas siguen siendo propuestas **no implementadas**. Las guías generales existentes y las pautas individuales con borrador/publicación conservan su funcionamiento. Crear un perfil infantil no autoriza automáticamente a un psicólogo: la familia debe asignarlo al perfil concreto.
+
+La recuperación de contraseña, el proveedor externo de notificaciones y los entregables académicos pendientes conservan el alcance aplazado. Se preservan las capturas ya incorporadas; no sustituyen planificación, entrevistas, heurísticas o videos. El registro que sigue corresponde a una revisión anterior.
+
+---
+# Registro técnico anterior — 29 de noviembre de 2026
 
 Fecha: **29 de noviembre de 2026, America/Lima**. Los archivos JSON conservan el instante UTC de cada comprobación.
 

@@ -1336,36 +1336,21 @@ El siguiente modelo deriva de las operaciones del contrato REST. Los eventos des
 
 #### 4.6.2 Software Architecture Context Diagram
 
-```mermaid
-flowchart TD
-F["Familia"] -->|Consulta seguimiento| K["Kinemo"]
-C["Cuidador"] -->|Registra episodios| K
-P["Psicólogo asignado"] -->|Revisa y comenta| K
-```
+El diagrama de contexto muestra cómo la familia, el cuidador autorizado y el psicólogo asignado se relacionan con Kinemo. Cada rol participa en la organización del cuidado y el seguimiento del niño. La plataforma reúne perfiles, alertas, rutinas y observaciones en un mismo sistema.
+
+![Diagrama general de contexto de Kinemo](NeuroSync/assets/img/4_6-architecture/01-context.png)
 
 #### 4.6.3 Software Architecture Container Diagrams
 
-Vista de la integración actual. El Sprint 2 documenta por separado el antecedente con JSON Server; los flujos vigentes usan IAM y la API Spring Boot.
+El diagrama de contenedores presenta la landing, la aplicación Angular, la API Spring Boot y la base PostgreSQL. El frontend se comunica con el backend mediante servicios REST protegidos con JWT. La API aplica las reglas de negocio y persiste los datos; en el entorno local se utiliza H2.
 
-```mermaid
-flowchart TD
-L["Landing HTML"] -->|Registro e inicio de sesión| A["Aplicación Angular"]
-A -->|REST con JWT| B["API Java con Spring Boot"]
-B -->|Spring Data JPA en Render| D["PostgreSQL"]
-B -->|Perfil local| E["H2 en disco"]
-```
+![Diagrama general de contenedores de Kinemo](NeuroSync/assets/img/4_6-architecture/02-containers.png)
 
 #### 4.6.4 Software Architecture Component Diagrams
 
-Dependencias de dominio documentadas en el [backend](https://github.com/Open-SourceHelper/Backend-Application#readme). BC01 valida la identidad y BC02/BC04 comprueban propiedad, permisos y asignaciones vigentes.
+El diagrama de componentes muestra los cinco bounded contexts del backend: identidad y acceso, perfiles y red de cuidado, alertas, orientaciones y rutinas, e historial. Sus responsabilidades se integran mediante la API REST y los mecanismos de seguridad. Cada contexto conserva sus repositorios y comparte la infraestructura de persistencia.
 
-```mermaid
-flowchart TD
-A["BC03 Alertas"] -->|Consulta permisos| R["BC02 Red de cuidado"]
-G["BC04 Orientaciones y rutinas"] -->|Consulta permisos| R
-H["BC05 Historial"] -->|Consulta permisos| R
-H -->|Valida la alerta vinculada| A
-```
+![Diagrama general de componentes de Kinemo](NeuroSync/assets/img/4_6-architecture/03-components.png)
 
 ### 4.7 Software Object-Oriented Design
 

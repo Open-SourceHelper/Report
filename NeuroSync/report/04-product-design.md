@@ -205,15 +205,21 @@ Desde el Dashboard, el usuario puede acceder a las funcionalidades correspondien
 
 #### 4.6.2 Software Architecture Context Diagram
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+El diagrama de contexto muestra cómo la familia, el cuidador autorizado y el psicólogo asignado se relacionan con Kinemo. Cada rol participa en la organización del cuidado y el seguimiento del niño. La plataforma reúne perfiles, alertas, rutinas y observaciones en un mismo sistema.
+
+![Diagrama general de contexto de Kinemo](../assets/img/4_6-architecture/01-context.png)
 
 #### 4.6.3 Software Architecture Container Diagrams
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+El diagrama de contenedores presenta la landing, la aplicación Angular, la API Spring Boot y la base PostgreSQL. El frontend se comunica con el backend mediante servicios REST protegidos con JWT. La API aplica las reglas de negocio y persiste los datos; en el entorno local se utiliza H2.
+
+![Diagrama general de contenedores de Kinemo](../assets/img/4_6-architecture/02-containers.png)
 
 #### 4.6.4 Software Architecture Component Diagrams
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+El diagrama de componentes muestra los cinco bounded contexts del backend: identidad y acceso, perfiles y red de cuidado, alertas, orientaciones y rutinas, e historial. Sus responsabilidades se integran mediante la API REST y los mecanismos de seguridad. Cada contexto conserva sus repositorios y comparte la infraestructura de persistencia.
+
+![Diagrama general de componentes de Kinemo](../assets/img/4_6-architecture/03-components.png)
 
 ### 4.7 Software Object-Oriented Design
 

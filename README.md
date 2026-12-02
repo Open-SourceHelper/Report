@@ -42,7 +42,6 @@
   <strong>Diciembre de 2026</strong>
 </p>
 
-## Estado técnico de la versión entregada — 2 de diciembre de 2026
 
 La versión actual integra cinco bounded contexts con cuentas IAM: BC01 Identidad y acceso, BC02 Perfil infantil y red de cuidado, BC03 Alertas de crisis, BC04 Orientaciones y rutinas, BC05 Historial de episodios. Angular consume Spring Boot y el despliegue guarda los registros en PostgreSQL. Localmente se utiliza H2 en disco. El prototipo anterior con JSON Server se conserva como antecedente y no constituye el backend de los flujos IAM actuales.
 

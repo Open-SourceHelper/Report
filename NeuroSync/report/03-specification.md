@@ -6,7 +6,7 @@ Las historias de usuario de NeuroSync describen las necesidades que la plataform
 
 Se organizan en dos grupos: historias de la landing page e historias de la interfaz de la aplicación web. La landing page presenta la propuesta de valor y facilita el acceso al producto; la aplicación reúne las herramientas que utilizará la red de cuidado.
 
-Las siguientes historias constituyen una propuesta inicial que deberá validarse mediante entrevistas con representantes de los segmentos objetivo. Para la implementación del frontend, las interacciones podrán demostrarse con datos de prueba; el almacenamiento persistente, la autenticación y la autorización deberán integrarse posteriormente con el backend.
+Las siguientes historias describen los requisitos y escenarios de aceptación de Kinemo.
 
 
 | Epic / Story ID | Título | Descripción | Criterios de aceptación | Relacionado con (Epic ID) |

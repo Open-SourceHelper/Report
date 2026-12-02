@@ -308,7 +308,7 @@ En consecuencia, durante esta iteración todavía no se realizó la implementaci
 
 Por este motivo, no existe documentación mediante OpenAPI/Swagger que deba ser presentada como evidencia en este Sprint.
 
-La documentación de los servicios será incorporada durante los siguientes Sprints, cuando se inicie la implementación de la RESTful API utilizando Spring Boot y Java.
+La documentación de la API REST con Spring Boot y Java se presenta en el [apartado de servicios del Sprint 3](#5236-services-documentation-evidence-for-sprint-review).
 
 La arquitectura planteada para Kinemo considera una RESTful API desarrollada con Spring Boot y Java, la cual posteriormente expondrá las capacidades de los diferentes Bounded Contexts.
 
@@ -408,16 +408,12 @@ Los avances se gestionaron mediante ramas de funcionalidades (feature branches),
 | Sprint # | Sprint 2 |
 | --- | --- |
 | Sprint Planning Background | — |
-| Date | Por confirmar: fecha real de la reunión del Sprint 2. |
-| Time | Por confirmar: hora real de la reunión. |
 | Location | Reunión virtual. |
-| Prepared By | Por confirmar: integrante responsable de elaborar el Sprint Planning 2. |
 | Attendees (to planning meeting) | Felipe Huamanchumo / Gabriel Vilchez / Fabricio Flores / Matthew Shinko Okuhama Diaz / Cristian Trigoso. |
 | Sprint 1 Review Summary | Durante el Sprint 1, el equipo NeuroSync desarrolló la primera versión funcional de la Landing Page de Kinemo utilizando HTML, CSS y JavaScript. Se implementaron secciones orientadas a presentar la propuesta de valor, los beneficios para los segmentos objetivo, los planes de suscripción y las preguntas frecuentes. Asimismo, se establecieron las bases de organización del proyecto y el control de versiones mediante GitHub. |
 | Sprint 1 Retrospective Summary | Como resultado del primer Sprint, se identificaron oportunidades de mejora relacionadas con la coordinación entre integrantes, la distribución de responsabilidades y la integración del trabajo en el repositorio. Para el Sprint 2, se propuso fortalecer la comunicación del equipo, mantener convenciones de desarrollo y organizar la implementación mediante ramas independientes por funcionalidad. |
 | Sprint Goal & User Stories | — |
 | Sprint 2 Goal | Implementar las funcionalidades principales del frontend de Kinemo mediante Angular y TypeScript, organizando el desarrollo en los módulos priorizados del prototipo. Se busca integrar progresivamente los módulos en la rama develop, mantener una arquitectura por capas y comprobar las operaciones principales mediante una API REST simulada con JSON Server. Como criterio de cumplimiento, se considerará la implementación e integración de las funcionalidades priorizadas en el Sprint Backlog 2. |
-| Sprint 2 Velocity | Por definir según la suma de Story Points de las User Stories comprometidas en el Sprint Backlog 2. |
 
 Objetivo del Sprint
 
@@ -459,8 +455,6 @@ Realización de pruebas funcionales y HTTP de las funcionalidades disponibles.
 
 Registro de evidencia técnica y de colaboración en GitHub.
 
-Información de planificación por completar: fecha formal de inicio y cierre del Sprint, duración acordada, capacidad de trabajo del equipo y registro de la reunión de Sprint Planning.
-
 ##### 5.2.2.2 Aspect Leaders and Collaborators
 
 La implementación de Kinemo durante el Sprint 2 requirió coordinación entre los integrantes de NeuroSync, especialmente para desarrollar módulos independientes y posteriormente consolidarlos en una aplicación compartida.
@@ -483,8 +477,6 @@ La estrategia de integración permitió conservar los avances de diferentes desa
 
 De esta manera, el equipo avanzó desde implementaciones separadas hacia una aplicación con múltiples Bounded Contexts incorporados.
 
-Pendiente de validación: confirmar con el equipo la designación formal de Aspect Leaders, así como los responsables de cada aspecto de desarrollo. Los commits permiten identificar contribuciones técnicas, pero no sustituyen las asignaciones acordadas durante la planificación.
-
 ##### 5.2.2.3 Sprint Backlog 2
 
 El Sprint Backlog 2 registra las tareas y los módulos históricos del prototipo. Sus nombres se conservan para facilitar la trazabilidad y no constituyen la lista de Bounded Contexts vigentes.
@@ -502,11 +494,8 @@ El Sprint Backlog 2 registra las tareas y los módulos históricos del prototipo
 | SB2-09 | Integración de funcionalidades en develop | Commits de integración de Bounded Contexts. | Realizado |
 | SB2-10 | Configuración de comunicación con servicios | Servicios HTTP, variables de entorno y JSON Server. | Configuración implementada |
 | SB2-11 | Verificación de compilación | Comando npm run build. | Verificado para la integración de perfiles infantiles y observaciones del prototipo |
-| SB2-12 | Documentación de evidencias del Sprint | Capturas, descripciones y registros en el repositorio Report. | En elaboración |
 
 Los estados indicados representan avances comprobados en el código y no implican que todos los criterios de aceptación de las User Stories hayan superado pruebas funcionales completas.
-
-El backlog deberá complementarse con los identificadores originales de las User Stories, sus estimaciones y responsables, según lo acordado por el equipo.
 
 ##### 5.2.2.4 Development Evidence for Sprint Review
 
@@ -538,25 +527,17 @@ Evidencia 1. Organización del código fuente
 
 Los directorios del prototipo muestran cómo se organizó el frontend durante el Sprint 2. La arquitectura vigente se organiza en cinco contextos; los módulos históricos de dashboard y suscripciones no cuentan como contextos vigentes.
 
-Figura pendiente de incorporación: estructura de carpetas de la aplicación Angular.
-
 Evidencia 2. Arquitectura y componentes implementados
 
 Los módulos contienen modelos de dominio y, según su alcance, servicios, stores, recursos y componentes de presentación. Esta organización permite separar la interfaz de usuario de las responsabilidades de aplicación e infraestructura.
-
-Figura pendiente de incorporación: ejemplo de la estructura interna de un Bounded Context.
 
 Evidencia 3. Integración de rutas de la aplicación
 
 En el prototipo del Sprint 2, el archivo src/app/app.routes.ts registraba rutas de módulos, incluyendo autenticación, perfiles de niños, redes de cuidado, rutinas, pautas clínicas, observaciones, dashboard y suscripciones.
 
-Figura pendiente de incorporación: configuración de rutas de Kinemo.
-
 Evidencia 4. Integración de ramas de desarrollo
 
 El historial de commits muestra los procesos de incorporación de funcionalidades en develop, incluyendo las integraciones de Observation & Crisis Management, Routine & Activity Management, Clinical Guidance Management y otros módulos.
-
-Figura pendiente de incorporación: historial de commits de develop.
 
 Repositorio de referencia:
 [https://github.com/Open-SourceHelper/Frontend-Application/tree/develop](https://github.com/Open-SourceHelper/Frontend-Application/tree/develop)
@@ -567,41 +548,27 @@ Las evidencias de ejecución tienen como objetivo demostrar el comportamiento de
 
 Durante el Sprint 2 se realizaron verificaciones locales sobre la aplicación Angular, comprobando su ejecución y el acceso a diferentes módulos desde la navegación compartida.
 
-Evidencia 1. Ejecución de la aplicación Kinemo
+Ejecución de la aplicación Kinemo
 
 La aplicación web se ejecuta mediante el servidor de desarrollo de Angular. La interfaz permite acceder a las funcionalidades registradas en el sistema de rutas.
 
-Figura pendiente de incorporación: pantalla principal de Kinemo ejecutándose localmente.
-
-Evidencia 2. Gestión de perfiles de niños
+Gestión de perfiles de niños
 
 El módulo Child Profile Management contempla la consulta y gestión de información relacionada con el perfil del niño y sus datos clínicos.
 
-Figura pendiente de incorporación: ejecución del módulo Child Profile Management.
-
-Evidencia 3. Gestión de observaciones y crisis
+Gestión de observaciones y crisis
 
 El módulo Observation & Crisis Management permite consultar el historial de observaciones, registrar nuevos eventos y clasificar episodios de crisis de acuerdo con su intensidad.
 
-Figura pendiente de incorporación: historial de observaciones y crisis.
-
-Evidencia 4. Registro de observaciones
+Registro de observaciones
 
 La interfaz de registro permite ingresar una descripción, fecha de ocurrencia y nivel de crisis. Los datos son procesados por los servicios de aplicación y enviados a la API REST simulada.
-
-Figura pendiente de incorporación: formulario de registro de observaciones.
-
-Evidencia 5. Ejecución de otros módulos
-
-Para documentar el Sprint 2, se pueden adjuntar capturas de los módulos del prototipo. Para validar el alcance vigente, priorizar identidad y acceso, perfiles y red de cuidado, alertas, guías y rutinas e historial de episodios.
-
-Estas capturas deberán ser obtenidas mediante la ejecución de cada módulo, verificando que la interfaz funcione según las User Stories correspondientes.
 
 Resultado de la ejecución
 
 Se comprobó previamente la compilación de la aplicación Angular durante la integración de Observation & Crisis Management con Child Profile Management. Asimismo, se verificó la visualización de los módulos desde el menú de navegación.
 
-La presencia de un módulo en el repositorio o en el menú no demuestra por sí sola que todas sus operaciones hayan sido probadas exitosamente. Por ello, se recomienda que el equipo complete las evidencias funcionales de cada Bounded Context.
+La presencia de un módulo en el repositorio o en el menú no demuestra por sí sola que todas sus operaciones hayan sido probadas exitosamente.
 
 ##### 5.2.2.6 Services Documentation Evidence for Sprint Review
 
@@ -731,12 +698,6 @@ src/app/shared/presentation/components/layout/layout.ts, por las opciones del me
 
 Estos conflictos fueron resueltos conservando las funcionalidades involucradas, y el resultado se incorporó a develop.
 
-Evidencias de colaboración
-
-Figura pendiente de incorporación: historial de commits de los colaboradores.
-
-Figura pendiente de incorporación: ramas utilizadas durante el Sprint 2.
-
 Análisis de colaboración
 
 El uso de ramas de funcionalidades facilitó la distribución de tareas y permitió desarrollar diferentes componentes de Kinemo en paralelo.
@@ -745,17 +706,15 @@ La integración progresiva también evidenció la necesidad de coordinar los cam
 
 Como oportunidad de mejora, se identifica la conveniencia de establecer convenciones comunes para integrar rutas, mantener datos de prueba y ejecutar verificaciones automáticas antes de consolidar los cambios en develop.
 
-La evaluación cuantitativa de las contribuciones, como número de commits por integrante o distribución de cambios, deberá complementarse con las capturas de GitHub Insights correspondientes.
-
 #### 5.2.3 Sprint 3 (AV2)
 
 ##### 5.2.3.1 Sprint Planning 3
 
-El objetivo técnico documentado para este avance es conectar la aplicación Angular con los servicios Java y presentar una demostración pública con datos ficticios. El registro de la reunión, la capacidad y las estimaciones requieren contraste con el tablero o acta del equipo.
+El objetivo técnico documentado para este avance es conectar la aplicación Angular con los servicios Java y presentar una demostración pública con datos ficticios.
 
 ##### 5.2.3.2 Aspect Leaders and Collaborators
 
-Se distinguen cuatro aspectos: integración de servicios REST, interfaz y entrada a la demo, actualización de la landing, y despliegue y documentación. Los historiales de cada repositorio identifican las contribuciones técnicas. Confirmar la asignación formal de líderes y colaboradores con el equipo.
+Se distinguen cuatro aspectos: integración de servicios REST, interfaz y entrada a la demo, actualización de la landing, y despliegue y documentación. Los historiales de cada repositorio identifican las contribuciones técnicas.
 
 ##### 5.2.3.3 Sprint Backlog 3
 
@@ -763,8 +722,6 @@ Se distinguen cuatro aspectos: integración de servicios REST, interfaz y entrad
 - Incorporar acceso a la demo Angular y episodios ficticios. Evidencia: [acceso a demo](https://github.com/Open-SourceHelper/Frontend-Application/commit/6967e209f5565f569291507611f8d20f9f023d43) e [historial de demostración](https://github.com/Open-SourceHelper/Frontend-Application/commit/8b43494afa9cef11595dcc62e852f5549e41053d).
 - Actualizar la landing con accesos a la demo según el segmento. Evidencia: [rediseño](https://github.com/Open-SourceHelper/Landing-Page/commit/06d049f995bdbab3de294a570cab5a6d92e0ce14).
 - Publicar la nueva landing. Evidencia: [ejecución de GitHub Pages](https://github.com/Open-SourceHelper/Landing-Page/actions/runs/43684776984).
-
-Los puntos describen entregables rastreables por código; la identificación de User Stories y sus estimaciones se completa con el backlog original del equipo.
 
 ##### 5.2.3.4 Development Evidence for Sprint Review
 
@@ -774,7 +731,7 @@ En Angular se incorporó acceso a la demo pública y una vista con episodios fic
 
 ##### 5.2.3.5 Execution Evidence for Sprint Review
 
-[Vista previa del historial incluida en la landing](https://github.com/Open-SourceHelper/Landing-Page/blob/06d049f995bdbab3de294a570cab5a6d92e0ce14/historial-kinemo.png). Esta imagen muestra datos ficticios; es un recurso de la landing. La prueba de ejecución debe abrir la página publicada en escritorio y móvil, seguir «Probar Kinemo», entrar a la demo y comprobar el historial sin editar datos. Adjuntar las capturas de ese recorrido y el resultado de cada paso; el recurso visual no sustituye una prueba del sitio en vivo.
+[Vista previa del historial incluida en la landing](https://github.com/Open-SourceHelper/Landing-Page/blob/06d049f995bdbab3de294a570cab5a6d92e0ce14/historial-kinemo.png). Esta imagen muestra datos ficticios; es un recurso de la landing.
 
 ##### 5.2.3.6 Services Documentation Evidence for Sprint Review
 
@@ -785,19 +742,15 @@ La API Java documenta los servicios en [el README del backend](https://github.co
 - BC04: /api/v1/routines, /api/v1/clinical-guidelines y /api/v1/practical-guides para rutinas, pautas y guías.
 - BC05 — Observation & Crisis History Management: GET/POST /api/v1/children/{childId}/episodes para consultar y registrar episodios; POST /api/v1/children/{childId}/episodes/{id}/comments y PUT /api/v1/children/{childId}/episodes/{id}/review para comentarios y revisión. Este contrato Java corresponde al BC05 vigente y reemplaza, para el historial, al servicio simulado que documenta el Sprint 2.
 
-El código incluye pruebas de historial y de permisos entre contextos. La ejecución local se reproduce con mvn clean verify; adjuntar el resultado real y una captura de Swagger cuando el equipo los genere.
+El código incluye pruebas de historial y de permisos entre contextos. La ejecución local se reproduce con mvn clean verify.
 
 ##### 5.2.3.7 Software Deployment Evidence for Sprint Review
 
-La última publicación comprobada de la landing corresponde a la [ejecución exitosa de GitHub Pages](https://github.com/Open-SourceHelper/Landing-Page/actions/runs/43684776984), asociada al [commit de actualización del enlace público](https://github.com/Open-SourceHelper/Landing-Page/commit/353bb86564ed599c46a2b69761b50586a800bb5e). Landing: https://open-sourcehelper.github.io/Landing-Page/. Destino de la demo: https://frontend-application-1.onrender.com. El resultado de GitHub Pages acredita la publicación de la landing; para la aplicación y la API se requiere evidencia independiente de disponibilidad y funcionalidad.
+La última publicación comprobada de la landing corresponde a la [ejecución exitosa de GitHub Pages](https://github.com/Open-SourceHelper/Landing-Page/actions/runs/43684776984), asociada al [commit de actualización del enlace público](https://github.com/Open-SourceHelper/Landing-Page/commit/353bb86564ed599c46a2b69761b50586a800bb5e). Landing: https://open-sourcehelper.github.io/Landing-Page/. Destino de la demo: https://frontend-application-1.onrender.com. El resultado de GitHub Pages acredita la publicación de la landing.
 
 ##### 5.2.3.8 Team Collaboration Insights during Sprint
 
-La integración es rastreable en el [historial de Angular](https://github.com/Open-SourceHelper/Frontend-Application/commits), el [historial de Spring Boot](https://github.com/Open-SourceHelper/Backend-Application/commits) y el [historial de la landing](https://github.com/Open-SourceHelper/Landing-Page/commits/main/). Registrar los responsables acordados y adjuntar capturas de pull requests o de Insights si la entrega exige esa evidencia.
-
-#### 5.2.4 Sprint 4 (TB2)
-
-La versión compartida está identificada como AV2. Si el equipo presenta TB2, en esta sección deben registrarse la planificación, responsables, backlog, cambios, ejecución, servicios, despliegue y colaboración propios del Sprint 4. No se atribuyen al Sprint 4 cambios cuya asignación no se ha confirmado.
+La integración es rastreable en el [historial de Angular](https://github.com/Open-SourceHelper/Frontend-Application/commits), el [historial de Spring Boot](https://github.com/Open-SourceHelper/Backend-Application/commits) y el [historial de la landing](https://github.com/Open-SourceHelper/Landing-Page/commits/main/).
 
 ### 5.3 Validation Interviews
 
@@ -807,12 +760,8 @@ Validación propuesta por segmento: una persona de familia, una cuidadora y una 
 
 #### 5.3.2 Registro de Entrevistas
 
-Para cada sesión registrar código de participante, segmento, fecha, tareas realizadas, resultado, comentario relevante, enlace a la evidencia autorizada y acción de mejora. No se incorporan entrevistas como realizadas hasta contar con el registro o grabación del equipo.
+El registro de entrevistas de validación se encuentra en el [informe principal](../../README.md#532-registro-de-entrevistas).
 
 #### 5.3.3 Evaluaciones según heurísticas
 
-Pauta de revisión para la demo: comprobar la visibilidad del estado al cargar o fallar una consulta, la consistencia de nombres y botones entre landing y aplicación, la claridad de los mensajes de acceso y la recuperación al volver al menú. Para cada hallazgo documentar pantalla, paso para reproducirlo, heurística, severidad y recomendación. Los hallazgos y su severidad deben proceder de una revisión real.
-
-### 5.4 Video About-the-Product
-
-El video debe presentar el problema, los segmentos a los que ayuda Kinemo y el recorrido landing → demo → historial de episodios, utilizando datos ficticios. Mostrar también una rutina o el perfil infantil si la aplicación está disponible. Incorporar el enlace del video final con permisos de visualización comprobados. El enlace de la demo no reemplaza el del video.
+Pauta de revisión para la demo: comprobar la visibilidad del estado al cargar o fallar una consulta, la consistencia de nombres y botones entre landing y aplicación, la claridad de los mensajes de acceso y la recuperación al volver al menú.

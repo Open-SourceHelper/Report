@@ -143,39 +143,39 @@ Iconografía:
 
 #### 4.2.1 Organization Systems
 
-> _Pendiente — completar en `feature/information-architecture`._
+[Ver esta sección en el informe principal](../../README.md#421-organization-systems).
 
 #### 4.2.2 Labeling Systems
 
-> _Pendiente — completar en `feature/information-architecture`._
+[Ver esta sección en el informe principal](../../README.md#422-labeling-systems).
 
 #### 4.2.3 SEO Tags and Meta Tags
 
-> _Pendiente — completar en `feature/information-architecture`._
+[Ver esta sección en el informe principal](../../README.md#423-seo-tags-and-meta-tags).
 
 #### 4.2.4 Searching Systems
 
-> _Pendiente — completar en `feature/information-architecture`._
+[Ver esta sección en el informe principal](../../README.md#424-searching-systems).
 
 #### 4.2.5 Navigation Systems
 
-> _Pendiente — completar en `feature/information-architecture`._
+[Ver esta sección en el informe principal](../../README.md#425-navigation-systems).
 
 ### 4.3 Landing Page UI Design
 
 #### 4.3.1 Landing Page Wireframe
 
-> _Pendiente — completar en `feature/landing-page-ui`._
+[Ver esta sección en el informe principal](../../README.md#431-landing-page-wireframe).
 
 #### 4.3.2 Landing Page Mock-up
 
-> _Pendiente — completar en `feature/landing-page-ui`._
+[Ver esta sección en el informe principal](../../README.md#432-landing-page-mock-up).
 
 ### 4.4 Web Applications UX/UI Design
 
 #### 4.4.1 Web Applications Wireframes
 
-> _Pendiente — completar en `feature/web-app-ux`._
+[Ver esta sección en el informe principal](../../README.md#441-web-applications-wireframes).
 
 
 #### 4.4.2. Web Applications Wireflow Diagrams
@@ -187,21 +187,21 @@ Desde el Dashboard, el usuario puede acceder a las funcionalidades correspondien
 
 #### 4.4.3 Web Applications Mock-ups
 
-> _Pendiente — completar en `feature/web-app-ux`._
+[Ver esta sección en el informe principal](../../README.md#443-web-applications-mock-ups).
 
 #### 4.4.4 Web Applications User Flow Diagrams
 
-> _Pendiente — completar en `feature/web-app-ux`._
+[Ver esta sección en el informe principal](../../README.md#444-web-applications-user-flow-diagrams).
 
 ### 4.5 Web Applications Prototyping
 
-> _Pendiente — completar en `feature/web-app-prototyping`._
+[Ver esta sección en el informe principal](../../README.md#45-web-applications-prototyping).
 
 ### 4.6 Domain-Driven Software Architecture
 
 #### 4.6.1 Design-Level EventStorming
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+[Ver esta sección en el informe principal](../../README.md#461-design-level-eventstorming).
 
 #### 4.6.2 Software Architecture Context Diagram
 
@@ -225,7 +225,7 @@ El diagrama de componentes muestra los cinco bounded contexts del backend: ident
 
 #### 4.7.1. Class Diagrams
 
-> _Pendiente — completar en `feature/domain-driven-architecture`._
+[Ver esta sección en el informe principal](../../README.md#471-class-diagrams).
 
 ### 4.8 Database Design
 

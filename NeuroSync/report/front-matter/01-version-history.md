@@ -8,8 +8,6 @@
 
 Repositorio del Project Report:
 
-> _Pendiente — a partir de TB1, agregar explicación del proceso de elaboración del informe y capturas de los analíticos de colaboración/commits de GitHub._
-
 ## Contenido
 
 - [Capítulo I: Introducción](#capítulo-i-introducción)
@@ -102,7 +100,6 @@ Repositorio del Project Report:
 - [Conclusiones](#conclusiones)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
-
 
 ## Student Outcome
 

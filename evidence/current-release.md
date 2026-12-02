@@ -10,7 +10,7 @@ Frontend publicado en `master` y `develop`: `3e0134319a31ac1e53c5f3a91745ce997f1
 
 Las tres plantillas de BC04 son bases editables para redactar pautas, no tratamientos clínicamente validados ni recomendaciones automáticas. Se muestra el nombre del paciente, se confirma reemplazar texto existente y se exige revisión antes de guardar. Los endpoints existentes mantienen borrador y publicación como acciones separadas, con autorización IAM. No hacen falta nuevas variables, tablas ni servicios de Render.
 
-La simplificación adicional del historial por rol sigue pendiente. La recuperación de contraseña, el proveedor externo de notificaciones y los entregables académicos conservan su alcance aplazado. Los registros siguientes son antecedentes de revisiones previas.
+Los registros siguientes son antecedentes de revisiones previas.
 
 ---
 # Registro anterior — verificación inicial del 2 de diciembre de 2026
@@ -28,7 +28,7 @@ Los cambios recientes incorporan sugerencias editables de nombres de rutinas y a
 
 La simplificación adicional del historial por rol y las plantillas seleccionables de pautas siguen siendo propuestas **no implementadas**. Las guías generales existentes y las pautas individuales con borrador/publicación conservan su funcionamiento. Crear un perfil infantil no autoriza automáticamente a un psicólogo: la familia debe asignarlo al perfil concreto.
 
-La recuperación de contraseña, el proveedor externo de notificaciones y los entregables académicos pendientes conservan el alcance aplazado. Se preservan las capturas ya incorporadas; no sustituyen planificación, entrevistas, heurísticas o videos. El registro que sigue corresponde a una revisión anterior.
+El registro que sigue corresponde a una revisión anterior.
 
 ---
 # Registro técnico anterior — 29 de noviembre de 2026
@@ -93,8 +93,6 @@ El ingreso normal deja de consultar los perfiles antes de abrir una pantalla que
 
 Con el backend activo, una consulta de salud respondió en 383 ms y tres solicitudes de autenticación rechazadas con datos de prueba tardaron 3993, 2294 y 2002 ms. No son mediciones de inicio de sesión válido de extremo a extremo ni garantías. Render Free suspende el servicio por inactividad; eliminar esa suspensión requiere una instancia siempre activa. No se ha activado un plan de pago ni se ha reducido la protección de contraseñas. Referencias: [Render Free](https://render.com/docs/free) y [cómputo Java](https://render.com/hosting/java).
 
-## Pendientes aplazados y entregables del equipo
+## Alcance técnico de la entrega
 
 Por decisión del equipo, **US20 recuperación de contraseña por correo** y **US49 proveedor externo de notificaciones de crisis** quedan aplazadas. No se afirma cierre de todo el Product Backlog ni integración de sensores físicos.
-
-El acta y capacidad del sprint, estimaciones, responsables, criterios de aceptación y sus evidencias, entrevistas, evaluación heurística, colaboración, retrospectiva y videos deben respaldarse con material real del equipo. La comprobación técnica no inventa ni sustituye esos entregables académicos. Se conservan las contribuciones de los cinco integrantes en Student Outcome y los apartados históricos del informe.

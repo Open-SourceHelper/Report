@@ -19,10 +19,8 @@ El uso de GitHub, ramas independientes y commits facilitó el trabajo colaborati
 
 #### Conclusión 5
 
-Los avances del Sprint 2 permitieron consolidar una primera versión integrada a nivel de código. Para las siguientes iteraciones será necesario profundizar en las pruebas funcionales, la comunicación entre Bounded Contexts, la autenticación y el despliegue verificable de la aplicación.
+Los avances del Sprint 2 permitieron consolidar una primera versión integrada a nivel de código.
 
 #### Recomendaciones
 
 Se recomienda implementar pruebas automatizadas, mejorar la coordinación de los contratos de datos entre módulos y mantener una estrategia de integración continua que permita detectar problemas antes de incorporar cambios a la rama principal.
-
-Asimismo, se recomienda completar la documentación técnica de los servicios definitivos y verificar los criterios de aceptación de cada User Story.

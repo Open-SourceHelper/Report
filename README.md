@@ -2242,6 +2242,86 @@ Se ejecutó nuevamente la verificación automatizada de backend y frontend. Tamb
 
 Las consultas públicas del despliegue se documentan separadamente. Las pruebas locales no se presentan como pruebas de escritura en PostgreSQL de Render ni como entrevistas con usuarios.
 
+**Capturas de la aplicación desplegada**
+
+Las figuras documentan la interfaz disponible en Render el 2 de diciembre de 2026. Las pruebas de la cuenta familiar se realizaron con un perfil infantil ficticio. Se ocultaron datos de cuenta y registros preexistentes en las vistas que los mostraban.
+
+**Acceso y registro**
+
+![Inicio de sesión](NeuroSync/assets/img/5_2_3_5-execution-evidence/01-login.webp)
+
+*El formulario solicita el correo electrónico y la contraseña de una cuenta registrada.*
+
+![Registro de cuenta](NeuroSync/assets/img/5_2_3_5-execution-evidence/02-register.webp)
+
+*El formulario reúne los datos de alta y permite seleccionar el tipo de usuario.*
+
+**Cuenta familiar**
+
+![Pantalla principal del familiar](NeuroSync/assets/img/5_2_3_5-execution-evidence/03-familiar-pantalla-principal.jpg)
+
+*La vista principal da acceso a los módulos del familiar y presenta el resumen del historial del perfil de demostración.*
+
+![Perfil infantil](NeuroSync/assets/img/5_2_3_5-execution-evidence/04-familiar-perfil-infantil.jpg)
+
+*La tarjeta del perfil ficticio muestra su fecha de nacimiento y el acceso a la edición.*
+
+![Formulario de creación del perfil infantil](NeuroSync/assets/img/5_2_3_5-execution-evidence/05-familiar-formulario-perfil-infantil.jpg)
+
+*El formulario registra el nombre, el apellido y la fecha de nacimiento del perfil infantil de demostración.*
+
+![Red de cuidado](NeuroSync/assets/img/5_2_3_5-execution-evidence/06-familiar-red-cuidado.jpg)
+
+*El módulo reúne el formulario de invitación, la lista de integrantes y el estado de las invitaciones.*
+
+![Formulario de invitación de cuidador](NeuroSync/assets/img/5_2_3_5-execution-evidence/07-familiar-invitacion-cuidador.jpg)
+
+*El formulario muestra un correo de ejemplo y habilita el botón de envío.*
+
+![Autorización de psicología](NeuroSync/assets/img/5_2_3_5-execution-evidence/08-familiar-autorizacion-psicologo.jpg)
+
+*La confirmación de Kinemo registra la autorización profesional para consultar el historial del perfil ficticio.*
+
+![Historial de observaciones y crisis](NeuroSync/assets/img/5_2_3_5-execution-evidence/09-familiar-historial-observaciones-crisis.jpg)
+
+*El historial reúne los indicadores del perfil seleccionado, el gráfico mensual y los filtros de la línea de tiempo.*
+
+![Formulario de registro de observaciones](NeuroSync/assets/img/5_2_3_5-execution-evidence/10-familiar-formulario-observacion.jpg)
+
+*El primer paso del formulario documenta la descripción de una observación ficticia y su fecha.*
+
+![Detalle de una observación](NeuroSync/assets/img/5_2_3_5-execution-evidence/11-familiar-detalle-observacion.jpg)
+
+*El panel de detalle muestra el registro ficticio y los apartados de evidencia visual y comentarios del profesional.*
+
+![Filtros del historial](NeuroSync/assets/img/5_2_3_5-execution-evidence/12-familiar-filtros-historial.jpg)
+
+*El filtro por tipo muestra la observación del perfil ficticio en la línea de tiempo.*
+
+![Módulo de alertas](NeuroSync/assets/img/5_2_3_5-execution-evidence/13-familiar-modulo-alertas.jpg)
+
+*El módulo muestra el perfil seleccionado y los controles de la pulsera simulada y de la alerta manual.*
+
+![Simulación de una alerta](NeuroSync/assets/img/5_2_3_5-execution-evidence/14-familiar-simulacion-alerta.jpg)
+
+*El simulador de pulsera muestra la cuenta regresiva previa al envío del evento de prueba.*
+
+![Rutinas y actividades](NeuroSync/assets/img/5_2_3_5-execution-evidence/15-familiar-rutinas-actividades.jpg)
+
+*La rutina ficticia presenta una actividad de lectura, su duración y las acciones de seguimiento.*
+
+![Temporizador de actividades](NeuroSync/assets/img/5_2_3_5-execution-evidence/16-familiar-temporizador-actividades.jpg)
+
+*La configuración del temporizador permite indicar los minutos de transición y seleccionar el tipo de aviso.*
+
+![Guías prácticas](NeuroSync/assets/img/5_2_3_5-execution-evidence/17-familiar-guias-practicas.jpg)
+
+*El catálogo presenta orientaciones generales sobre rutinas, pautas y registro de observaciones.*
+
+![Mi perfil](NeuroSync/assets/img/5_2_3_5-execution-evidence/18-familiar-mi-perfil.jpg)
+
+*La pantalla de la cuenta permite consultar el rol y editar datos personales.*
+
 ##### 5.2.3.6 Services Documentation Evidence for Sprint Review
 
 - [Swagger UI público](https://backend-application-csvx.onrender.com/swagger-ui/index.html).

@@ -1,0 +1,27 @@
+{
+  "verifiedAt": "2026-12-02T22:39:02.388Z",
+  "serviceId": "srv-dbsfqntg1s2s73f2f19g",
+  "deployId": "dep-dc89r8gu01pc73ed11d0",
+  "status": "live",
+  "commit": "3e0134319a31ac1e53c5f3a91745ce997f1def2f",
+  "sourceCommit": "953b76ca7de33443d439e01844463c789a8a5b61",
+  "publishedBundle": {
+    "url": "https://frontend-application-1.onrender.com/chunk-Xj1G5Xg4.js",
+    "httpStatus": 200,
+    "sha256": "5766e45f9b0301b781cd80f0c4e481baf22123451c28c57a374228cee047505f",
+    "matchesLocallyTestedBuild": true
+  },
+  "publishedIndex": {
+    "url": "https://frontend-application-1.onrender.com/login",
+    "httpStatus": 200,
+    "mainBundle": "main-TALPATQ5.js",
+    "matchesLocallyTestedMainReference": true
+  },
+  "backendReadiness": {
+    "coldStartTimeouts": 2,
+    "requestTimeoutMs": 60000,
+    "startupSecondsFromLogs": 130,
+    "eventualPublicChecksPassed": 8,
+    "runtimeErrorsSinceDeployment": 0
+  }
+}

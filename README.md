@@ -24,7 +24,7 @@
 | u202419311  | Matthew Shinko Okuhama Diaz          |
 | u202318865  | Trigoso Garrido, Cristian Joseph     |
 
-## Estado técnico de la versión entregada — 29 de noviembre de 2026
+## Estado técnico de la versión entregada — 2 de diciembre de 2026
 
 La versión actual integra cinco bounded contexts con cuentas IAM: BC01 Identidad y acceso, BC02 Perfil infantil y red de cuidado, BC03 Alertas de crisis, BC04 Orientaciones y rutinas, BC05 Historial de episodios. Angular consume Spring Boot y el despliegue guarda los registros en PostgreSQL. Localmente se utiliza H2 en disco. El prototipo anterior con JSON Server se conserva como antecedente y no constituye el backend de los flujos IAM actuales.
 
@@ -36,6 +36,8 @@ La versión actual integra cinco bounded contexts con cuentas IAM: BC01 Identida
 Las cuentas nuevas empiezan sin pacientes. La familia crea el perfil e invita al cuidador o autoriza al psicólogo. El calendario representa episodios, no citas. Las notificaciones son internas y la pulsera es simulada; no hay sensores físicos ni proveedor externo de mensajes.
 
 Se completaron US21 (edición de nombres, apellidos y teléfono de la cuenta), US33 (evidencia visual privada por episodio), US36 (PDF del historial para el psicólogo asignado), US31 (modo visual o sonido suave del temporizador) y US35/US45 (filtros REST y de interfaz por fechas, tipo, intensidad y revisión).
+
+BC04 incorpora tres plantillas seleccionables para redactar pautas: organización de una rutina, anticipación de un cambio de actividad y seguimiento de observaciones. El profesional identifica al paciente, adapta el texto y confirma su revisión antes de guardar un borrador; Publicar pauta continúa siendo una acción separada. Son estructuras de redacción, no tratamientos validados ni recomendaciones clínicas automáticas. La escritura manual sigue disponible y la simplificación adicional del historial por rol permanece pendiente. [Verificación de esta mejora](evidence/guideline-templates-2026-12-02.json).
 
 Por decisión del equipo, quedan aplazadas US20 (recuperación de contraseña por correo) y US49 (proveedor externo de notificaciones de crisis). No hay sensores físicos ni módulo de citas. El catálogo de BC04 incluye tres guías generales de uso; las recomendaciones individuales permanecen en las pautas clínicas. Las invitaciones pendientes corresponden a cuidadores; la autorización del psicólogo es directa por la familia. Los avisos del temporizador requieren mantener la página abierta y habilitar el sonido en el navegador. El PDF admite hasta 1000 episodios por descarga y las imágenes tienen límites de formato, tamaño y cantidad; se detallan en la evidencia técnica.
 

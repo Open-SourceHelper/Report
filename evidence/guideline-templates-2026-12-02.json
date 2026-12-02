@@ -1,0 +1,50 @@
+{
+  "reviewedOn": "2026-12-02",
+  "timezone": "America/Lima",
+  "sourceCommit": "953b76ca7de33443d439e01844463c789a8a5b61",
+  "publishedFrontendCommit": "3e0134319a31ac1e53c5f3a91745ce997f1def2f",
+  "backendCommit": "d0b8cc7f5f647af2a8e68ea0c388d7000fed238a",
+  "frontend": {
+    "tests": 77,
+    "result": "TOTAL: 77 SUCCESS",
+    "productionBuild": "passed",
+    "warnings": [
+      "Existing BC05 CSS 7.54 kB below blocking 8 kB limit",
+      "Existing NG0101 test-harness diagnostics also emitted by the prior 70-test baseline; no browser console errors in the new local workflow"
+    ]
+  },
+  "backend": {
+    "applicationChanged": false,
+    "previousSameDayTests": 43,
+    "repeatedLocalHttpRequests": 57,
+    "environment": "isolated H2 in memory; no writes to Render PostgreSQL"
+  },
+  "browser": {
+    "verifiedAt": "2026-12-02T22:35:04.972Z",
+    "environment": "isolated local H2; not Render PostgreSQL",
+    "passed": true,
+    "checks": [
+      "professional signs in with IAM",
+      "three template buttons render with selected patient name",
+      "choosing a template fills fields without saving",
+      "review checkbox required to save",
+      "edited draft saved through existing POST endpoint",
+      "draft persists after browser reload",
+      "separate Publish button transitions to PUBLISHED",
+      "family GET returns exact edited published content",
+      "browser console contains no errors"
+    ],
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/clinical-guidelines?childId=1",
+      "status": 200,
+      "matchedStatus": "PUBLISHED"
+    }
+  },
+  "scope": "BC04 editable writing templates; review before saving; DRAFT and separate publication; no automatic clinical recommendation",
+  "notImplemented": [
+    "Further role-specific history redesign",
+    "Password recovery (deferred by team)",
+    "External crisis-notification provider (deferred by team)"
+  ]
+}

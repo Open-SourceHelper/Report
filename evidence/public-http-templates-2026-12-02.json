@@ -1,0 +1,119 @@
+{
+  "verifiedAt": "2026-12-02T22:40:54.134Z",
+  "environment": "deployed public read-only checks; no accounts created or changed",
+  "passed": true,
+  "requests": [
+    {
+      "url": "https://frontend-application-1.onrender.com/kinemo-runtime.json",
+      "kind": "runtime",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 84,
+      "response": {
+        "springDemoApi": "https://backend-application-csvx.onrender.com",
+        "evaluationApi": "https://backend-application-csvx.onrender.com"
+      }
+    },
+    {
+      "url": "https://open-sourcehelper.github.io/Landing-Page/privacy.html",
+      "kind": "privacy",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 86,
+      "response": {
+        "profileEditingDescribed": true
+      }
+    },
+    {
+      "url": "https://frontend-application-1.onrender.com/login",
+      "kind": "frontend",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 89,
+      "response": {
+        "angularApp": true
+      }
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/v3/api-docs",
+      "kind": "openapi",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 335,
+      "response": {
+        "info": {
+          "title": "Kinemo API",
+          "description": "BC01 Identidad y acceso; BC02 Perfil infantil y red de cuidado; BC03 Alertas de crisis; BC04 Orientaciones clínicas y rutinas; BC05 Historial de episodios. Swagger y OpenAPI son públicos. Las cuentas nuevas empiezan sin pacientes. Las alertas de pulsera son simuladas y las notificaciones son internas a la aplicación.",
+          "contact": {
+            "name": "Equipo NeuroSync",
+            "url": "https://github.com/Open-SourceHelper/Backend-Application"
+          },
+          "license": {
+            "name": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          },
+          "version": "0.0.1-SNAPSHOT"
+        },
+        "servers": [
+          {
+            "url": "/",
+            "description": "API del mismo entorno que Swagger"
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "pathCount": 54,
+        "updateProfile": true,
+        "episodeFilters": [
+          "childId",
+          "page",
+          "size",
+          "from",
+          "to",
+          "type",
+          "severity",
+          "reviewed"
+        ],
+        "pdfExport": true,
+        "privateEpisodeImages": true
+      }
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children/1/episodes/export",
+      "kind": "protected-export",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 422
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/swagger-ui/index.html",
+      "kind": "swagger",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 528,
+      "response": {
+        "publicDocumentation": true
+      }
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children",
+      "kind": "protected",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 621
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/health",
+      "kind": "health",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 794,
+      "response": {
+        "status": "ok"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1135 @@
+{
+  "verifiedAt": "2026-12-02T22:33:05.826Z",
+  "environment": "local H2 isolated in memory; not Render PostgreSQL",
+  "base": "http://127.0.0.1:18080",
+  "passed": true,
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 552,
+      "response": {
+        "status": "ok"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v3/api-docs",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 1984,
+      "response": {
+        "info": {
+          "title": "Kinemo API",
+          "description": "BC01 Identidad y acceso; BC02 Perfil infantil y red de cuidado; BC03 Alertas de crisis; BC04 Orientaciones clínicas y rutinas; BC05 Historial de episodios. Swagger y OpenAPI son públicos. Las cuentas nuevas empiezan sin pacientes. Las alertas de pulsera son simuladas y las notificaciones son internas a la aplicación.",
+          "contact": {
+            "name": "Equipo NeuroSync",
+            "url": "https://github.com/Open-SourceHelper/Backend-Application"
+          },
+          "license": {
+            "name": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          },
+          "version": "0.0.1-SNAPSHOT"
+        },
+        "servers": [
+          {
+            "url": "/",
+            "description": "API del mismo entorno que Swagger"
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "securitySchemes": {
+          "bearerAuth": {
+            "type": "http",
+            "description": "Registra tu cuenta en POST /api/v1/users e inicia sesión en POST /api/v1/tokens. En Authorize pega solamente el token. Cada operación comprueba los permisos sobre el niño.",
+            "scheme": "bearer",
+            "bearerFormat": "JWT"
+          }
+        },
+        "paths": [
+          "/api/v1/users/me",
+          "/api/v1/routines/{routineId}/activities/{activityId}",
+          "/api/v1/routines/{routineId}/activities/{activityId}/timer",
+          "/api/v1/clinical-guidelines/{id}",
+          "/api/v1/children/{id}",
+          "/api/v1/children/{id}/clinical-profile",
+          "/api/v1/children/{id}/care-network/members/{memberId}/permissions",
+          "/api/v1/children/{childId}/episodes/{id}/review",
+          "/api/v1/users",
+          "/api/v1/tokens",
+          "/api/v1/routines",
+          "/api/v1/routines/{routineId}/duplicate",
+          "/api/v1/routines/{routineId}/activities",
+          "/api/v1/routines/{routineId}/activities/{activityId}/visual-supports",
+          "/api/v1/routines/{routineId}/activities/{activityId}/timer/start",
+          "/api/v1/crisis-alerts",
+          "/api/v1/crisis-alerts/simulated-bracelet-events",
+          "/api/v1/crisis-alerts/professional-notifications/{id}/review",
+          "/api/v1/crisis-alerts/bracelet-history",
+          "/api/v1/clinical-guidelines",
+          "/api/v1/children",
+          "/api/v1/children/{id}/care-network/invitations",
+          "/api/v1/children/{id}/care-network/invitations/{invitationId}/accept",
+          "/api/v1/children/{childId}/professionals",
+          "/api/v1/children/{childId}/episodes",
+          "/api/v1/children/{childId}/episodes/{id}/comments",
+          "/api/v1/children/{childId}/episodes/{episodeId}/evidence",
+          "/api/v1/routines/{routineId}/activities/{activityId}/skip",
+          "/api/v1/routines/{routineId}/activities/{activityId}/complete",
+          "/api/v1/crisis-alerts/{alertId}/close",
+          "/api/v1/crisis-alerts/{alertId}/attend",
+          "/api/v1/clinical-guidelines/{id}/publish",
+          "/api/v1/clinical-guidelines/{id}/archive",
+          "/health",
+          "/api/v1/routines/{routineId}",
+          "/api/v1/routines/{routineId}/activities/{activityId}/visual-supports/{visualId}/file",
+          "/api/v1/practical-guides",
+          "/api/v1/practical-guides/{id}",
+          "/api/v1/patients",
+          "/api/v1/crisis-alerts/{alertId}",
+          "/api/v1/crisis-alerts/professional-notifications",
+          "/api/v1/crisis-alerts/professional-notifications/{id}",
+          "/api/v1/crisis-alerts/notifications",
+          "/api/v1/children/{id}/care-network",
+          "/api/v1/children/{childId}/episodes/{id}",
+          "/api/v1/children/{childId}/episodes/{episodeId}/evidence/{id}/file",
+          "/api/v1/children/{childId}/episodes/export",
+          "/api/v1/children/accessible",
+          "/api/v1/care-invitations",
+          "/api/v1/tokens/current",
+          "/api/v1/routines/{routineId}/activities/{activityId}/visual-supports/{visualId}",
+          "/api/v1/children/{id}/care-network/members/{memberId}",
+          "/api/v1/children/{childId}/professionals/{accountId}",
+          "/api/v1/children/{childId}/episodes/{episodeId}/evidence/{id}"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 24,
+      "response": ""
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/users",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 580,
+      "request": {
+        "email": "release-parent-b2541df5-b603-42b0-9e56-6b3164fc9396@example.test",
+        "password": "[REDACTED]",
+        "role": "PARENT",
+        "firstName": "Evaluación",
+        "lastName": "PARENT"
+      },
+      "response": {
+        "id": "10000",
+        "email": "release-parent-b2541df5-b603-42b0-9e56-6b3164fc9396@example.test",
+        "role": "PARENT",
+        "firstName": "Evaluación",
+        "lastName": "PARENT",
+        "phone": "",
+        "createdAt": "2026-12-02T22:33:00.822557700Z"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/tokens",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 502,
+      "request": {
+        "email": "release-parent-b2541df5-b603-42b0-9e56-6b3164fc9396@example.test",
+        "password": "[REDACTED]"
+      },
+      "response": {
+        "token": "[REDACTED]",
+        "expiresAt": "2026-12-02T23:33:01.264571300Z",
+        "user": {
+          "id": "10000",
+          "email": "release-parent-b2541df5-b603-42b0-9e56-6b3164fc9396@example.test",
+          "role": "PARENT",
+          "firstName": "Evaluación",
+          "lastName": "PARENT",
+          "phone": "",
+          "createdAt": "2026-12-02T22:33:00.822558Z"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/users",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 417,
+      "request": {
+        "email": "release-caregiver-fb231257-8dee-42b7-b904-9454fead08a1@example.test",
+        "password": "[REDACTED]",
+        "role": "CAREGIVER",
+        "firstName": "Evaluación",
+        "lastName": "CAREGIVER"
+      },
+      "response": {
+        "id": "10001",
+        "email": "release-caregiver-fb231257-8dee-42b7-b904-9454fead08a1@example.test",
+        "role": "CAREGIVER",
+        "firstName": "Evaluación",
+        "lastName": "CAREGIVER",
+        "phone": "",
+        "createdAt": "2026-12-02T22:33:01.759960600Z"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/tokens",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 383,
+      "request": {
+        "email": "release-caregiver-fb231257-8dee-42b7-b904-9454fead08a1@example.test",
+        "password": "[REDACTED]"
+      },
+      "response": {
+        "token": "[REDACTED]",
+        "expiresAt": "2026-12-02T23:33:02.141027600Z",
+        "user": {
+          "id": "10001",
+          "email": "release-caregiver-fb231257-8dee-42b7-b904-9454fead08a1@example.test",
+          "role": "CAREGIVER",
+          "firstName": "Evaluación",
+          "lastName": "CAREGIVER",
+          "phone": "",
+          "createdAt": "2026-12-02T22:33:01.759961Z"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/users",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 390,
+      "request": {
+        "email": "release-psychologist-e8078d69-fdf9-4d26-bdf5-d6ea4b45bd91@example.test",
+        "password": "[REDACTED]",
+        "role": "PSYCHOLOGIST",
+        "firstName": "Evaluación",
+        "lastName": "PSYCHOLOGIST"
+      },
+      "response": {
+        "id": "10002",
+        "email": "release-psychologist-e8078d69-fdf9-4d26-bdf5-d6ea4b45bd91@example.test",
+        "role": "PSYCHOLOGIST",
+        "firstName": "Evaluación",
+        "lastName": "PSYCHOLOGIST",
+        "phone": "",
+        "createdAt": "2026-12-02T22:33:02.534918900Z"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/tokens",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 348,
+      "request": {
+        "email": "release-psychologist-e8078d69-fdf9-4d26-bdf5-d6ea4b45bd91@example.test",
+        "password": "[REDACTED]"
+      },
+      "response": {
+        "token": "[REDACTED]",
+        "expiresAt": "2026-12-02T23:33:02.886211Z",
+        "user": {
+          "id": "10002",
+          "email": "release-psychologist-e8078d69-fdf9-4d26-bdf5-d6ea4b45bd91@example.test",
+          "role": "PSYCHOLOGIST",
+          "firstName": "Evaluación",
+          "lastName": "PSYCHOLOGIST",
+          "phone": "",
+          "createdAt": "2026-12-02T22:33:02.534919Z"
+        }
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/users/me",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 73,
+      "request": {
+        "firstName": "Evaluación actualizada",
+        "lastName": "Familia",
+        "phone": "999888777"
+      },
+      "response": {
+        "id": "10000",
+        "email": "release-parent-b2541df5-b603-42b0-9e56-6b3164fc9396@example.test",
+        "role": "PARENT",
+        "firstName": "Evaluación actualizada",
+        "lastName": "Familia",
+        "phone": "999888777",
+        "createdAt": "2026-12-02T22:33:00.822558Z"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 14,
+      "response": {
+        "id": "10000",
+        "email": "release-parent-b2541df5-b603-42b0-9e56-6b3164fc9396@example.test",
+        "role": "PARENT",
+        "firstName": "Evaluación actualizada",
+        "lastName": "Familia",
+        "phone": "999888777",
+        "createdAt": "2026-12-02T22:33:00.822558Z"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/users",
+      "expectedStatus": 409,
+      "status": 409,
+      "elapsedMs": 28,
+      "request": {
+        "email": "release-parent-b2541df5-b603-42b0-9e56-6b3164fc9396@example.test",
+        "password": "[REDACTED]",
+        "role": "PARENT",
+        "firstName": "Duplicado",
+        "lastName": "Prueba"
+      },
+      "response": {
+        "type": "about:blank",
+        "title": "Conflict",
+        "status": 409,
+        "detail": "Este correo ya está registrado.",
+        "instance": "/api/v1/users"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/tokens",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 336,
+      "request": {
+        "email": "release-parent-b2541df5-b603-42b0-9e56-6b3164fc9396@example.test",
+        "password": "[REDACTED]"
+      },
+      "response": {
+        "type": "about:blank",
+        "title": "Unauthorized",
+        "status": 401,
+        "detail": "Correo o contraseña incorrectos.",
+        "instance": "/api/v1/tokens"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/accessible",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 49,
+      "response": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/children",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 197,
+      "request": {
+        "firstName": "Paciente",
+        "lastName": "Verificación HTTP",
+        "birthDate": "2018-04-14"
+      },
+      "response": {
+        "id": 1,
+        "parentId": 10000,
+        "firstName": "Paciente",
+        "lastName": "Verificación HTTP",
+        "birthDate": "2018-04-14"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1",
+      "expectedStatus": 403,
+      "status": 403,
+      "elapsedMs": 35,
+      "response": {
+        "type": "about:blank",
+        "title": "Forbidden",
+        "status": 403,
+        "detail": "No access to this child",
+        "instance": "/api/v1/children/1"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/practical-guides?childId=1",
+      "expectedStatus": 403,
+      "status": 403,
+      "elapsedMs": 31,
+      "response": {
+        "code": "ACCESS_DENIED",
+        "message": "Sin acceso al niño.",
+        "timestamp": "2026-12-02T22:33:03.648969400Z"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/children/1/care-network/invitations",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 127,
+      "request": {
+        "email": "release-caregiver-fb231257-8dee-42b7-b904-9454fead08a1@example.test",
+        "permissions": [
+          "canReadChildProfile"
+        ]
+      },
+      "response": {
+        "id": 1,
+        "childId": 1,
+        "members": [],
+        "invitations": [
+          {
+            "inviteeEmail": "release-caregiver-fb231257-8dee-42b7-b904-9454fead08a1@example.test",
+            "role": "CAREGIVER",
+            "permissions": {
+              "permissions": [
+                "canReadChildProfile"
+              ]
+            },
+            "id": 1,
+            "status": "PENDING",
+            "createdAt": "2026-12-02T17:33:03.722",
+            "expiresAt": "2026-12-09T17:33:03.717789",
+            "valid": true
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/children/1/care-network/invitations/1/accept",
+      "expectedStatus": 204,
+      "status": 204,
+      "elapsedMs": 62,
+      "response": ""
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/children/1/professionals",
+      "expectedStatus": 204,
+      "status": 204,
+      "elapsedMs": 38,
+      "request": {
+        "email": "release-psychologist-e8078d69-fdf9-4d26-bdf5-d6ea4b45bd91@example.test"
+      },
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/practical-guides?childId=1",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 18,
+      "response": [
+        {
+          "id": "91bc0400-0000-4000-8000-000000000001",
+          "title": "Organizar una rutina visual",
+          "category": "RUTINAS",
+          "content": "1. Abre Rutinas y elige el perfil infantil autorizado.\n2. Revisa la fecha y el orden de las actividades.\n3. Consulta los apoyos visuales y las pautas publicadas por el profesional.\n4. Al realizar una actividad, márcala como completada; si no se realiza, utiliza Omitir.\n5. Configura una transición según lo acordado con la familia y mantén abierta la página para recibir el aviso.",
+          "published": true
+        },
+        {
+          "id": "91bc0400-0000-4000-8000-000000000002",
+          "title": "Consultar las pautas compartidas",
+          "category": "RED DE CUIDADO",
+          "content": "1. Selecciona al niño desde Mis vinculaciones.\n2. Abre Pautas clínicas y consulta las recomendaciones publicadas para ese perfil.\n3. Los borradores solo están disponibles para su profesional autor hasta que los publique.\n4. Si necesitas aclarar una recomendación, consúltala con el profesional que la redactó. Estas guías generales explican el uso de Kinemo; las indicaciones individuales están en las pautas clínicas.",
+          "published": true
+        },
+        {
+          "id": "91bc0400-0000-4000-8000-000000000003",
+          "title": "Registrar una observación útil",
+          "category": "SEGUIMIENTO",
+          "content": "1. Comprueba el perfil seleccionado y abre Historial de episodios.\n2. Pulsa Registrar lo ocurrido y elige una opción o describe lo que observaste.\n3. Revisa la fecha e indica, si lo conoces, qué pasó antes y qué ayudó.\n4. Guarda el registro. Desde Ver detalles puedes adjuntar una imagen autorizada.\n5. El psicólogo asignado podrá consultar, comentar y revisar el registro; el cuidador no necesita escribir un diagnóstico.",
+          "published": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/practical-guides?childId=1&category=SEGUIMIENTO",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 15,
+      "response": [
+        {
+          "id": "91bc0400-0000-4000-8000-000000000003",
+          "title": "Registrar una observación útil",
+          "category": "SEGUIMIENTO",
+          "content": "1. Comprueba el perfil seleccionado y abre Historial de episodios.\n2. Pulsa Registrar lo ocurrido y elige una opción o describe lo que observaste.\n3. Revisa la fecha e indica, si lo conoces, qué pasó antes y qué ayudó.\n4. Guarda el registro. Desde Ver detalles puedes adjuntar una imagen autorizada.\n5. El psicólogo asignado podrá consultar, comentar y revisar el registro; el cuidador no necesita escribir un diagnóstico.",
+          "published": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/practical-guides?childId=1&term=no-match-6e3588a0-e3f1-46af-ba21-3114f96b27ef",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 15,
+      "response": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/clinical-guidelines",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 33,
+      "request": {
+        "childId": "1",
+        "title": "Pauta de prueba del flujo",
+        "instructions": "Contenido ficticio para verificar borrador y publicación."
+      },
+      "response": {
+        "id": "d9d15a2e-3840-4ead-81bf-c2d7ff1e4ad5",
+        "childId": "1",
+        "authorId": "10002",
+        "title": "Pauta de prueba del flujo",
+        "instructions": "Contenido ficticio para verificar borrador y publicación.",
+        "status": "DRAFT",
+        "createdAt": "2026-12-02T22:33:03.946400800Z",
+        "updatedAt": "2026-12-02T22:33:03.946400800Z"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/clinical-guidelines?childId=1",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 24,
+      "response": []
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/clinical-guidelines/d9d15a2e-3840-4ead-81bf-c2d7ff1e4ad5/publish",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 27,
+      "response": {
+        "id": "d9d15a2e-3840-4ead-81bf-c2d7ff1e4ad5",
+        "childId": "1",
+        "authorId": "10002",
+        "title": "Pauta de prueba del flujo",
+        "instructions": "Contenido ficticio para verificar borrador y publicación.",
+        "status": "PUBLISHED",
+        "createdAt": "2026-12-02T22:33:03.946401Z",
+        "updatedAt": "2026-12-02T22:33:04.001151200Z"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/clinical-guidelines?childId=1",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 28,
+      "response": [
+        {
+          "id": "d9d15a2e-3840-4ead-81bf-c2d7ff1e4ad5",
+          "childId": "1",
+          "authorId": "10002",
+          "title": "Pauta de prueba del flujo",
+          "instructions": "Contenido ficticio para verificar borrador y publicación.",
+          "status": "PUBLISHED",
+          "createdAt": "2026-12-02T22:33:03.946401Z",
+          "updatedAt": "2026-12-02T22:33:04.001151Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/patients",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 16,
+      "response": [
+        {
+          "childId": "1"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/routines",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 76,
+      "request": {
+        "childId": "1",
+        "title": "Rutina de verificación",
+        "scheduledDate": "2026-11-28",
+        "activities": [
+          {
+            "title": "Preparar mochila",
+            "position": 1,
+            "durationMinutes": 10
+          }
+        ]
+      },
+      "response": {
+        "id": "684df216-c841-4a5b-8e3b-67747ae91a92",
+        "childId": "1",
+        "title": "Rutina de verificación",
+        "scheduledDate": "2026-11-28",
+        "status": "DRAFT",
+        "originalRoutineId": null,
+        "activities": [
+          {
+            "id": "054a03d3-f8e4-4e74-9664-d02d7c2bc15c",
+            "title": "Preparar mochila",
+            "position": 1,
+            "durationMinutes": 10,
+            "status": "PENDING",
+            "transitionMinutes": 0,
+            "alertType": "VISUAL",
+            "timerStartedAt": null,
+            "visuals": []
+          }
+        ],
+        "createdAt": "2026-12-02T22:33:04.100591700Z",
+        "updatedAt": "2026-12-02T22:33:04.100591700Z"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/routines/684df216-c841-4a5b-8e3b-67747ae91a92/activities/054a03d3-f8e4-4e74-9664-d02d7c2bc15c/timer",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 44,
+      "request": {
+        "transitionMinutes": 1,
+        "alertType": "SOFT_SOUND"
+      },
+      "response": {
+        "id": "684df216-c841-4a5b-8e3b-67747ae91a92",
+        "childId": "1",
+        "title": "Rutina de verificación",
+        "scheduledDate": "2026-11-28",
+        "status": "DRAFT",
+        "originalRoutineId": null,
+        "activities": [
+          {
+            "id": "054a03d3-f8e4-4e74-9664-d02d7c2bc15c",
+            "title": "Preparar mochila",
+            "position": 1,
+            "durationMinutes": 10,
+            "status": "PENDING",
+            "transitionMinutes": 1,
+            "alertType": "SOFT_SOUND",
+            "timerStartedAt": null,
+            "visuals": []
+          }
+        ],
+        "createdAt": "2026-12-02T22:33:04.100592Z",
+        "updatedAt": "2026-12-02T22:33:04.164036900Z"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/routines/684df216-c841-4a5b-8e3b-67747ae91a92/activities/054a03d3-f8e4-4e74-9664-d02d7c2bc15c/timer/start",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 34,
+      "response": {
+        "id": "684df216-c841-4a5b-8e3b-67747ae91a92",
+        "childId": "1",
+        "title": "Rutina de verificación",
+        "scheduledDate": "2026-11-28",
+        "status": "DRAFT",
+        "originalRoutineId": null,
+        "activities": [
+          {
+            "id": "054a03d3-f8e4-4e74-9664-d02d7c2bc15c",
+            "title": "Preparar mochila",
+            "position": 1,
+            "durationMinutes": 10,
+            "status": "PENDING",
+            "transitionMinutes": 1,
+            "alertType": "SOFT_SOUND",
+            "timerStartedAt": "2026-12-02T22:33:04.198262600Z",
+            "visuals": []
+          }
+        ],
+        "createdAt": "2026-12-02T22:33:04.100592Z",
+        "updatedAt": "2026-12-02T22:33:04.198262600Z"
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/routines/684df216-c841-4a5b-8e3b-67747ae91a92/activities/054a03d3-f8e4-4e74-9664-d02d7c2bc15c/complete",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 45,
+      "response": {
+        "id": "684df216-c841-4a5b-8e3b-67747ae91a92",
+        "childId": "1",
+        "title": "Rutina de verificación",
+        "scheduledDate": "2026-11-28",
+        "status": "COMPLETED",
+        "originalRoutineId": null,
+        "activities": [
+          {
+            "id": "054a03d3-f8e4-4e74-9664-d02d7c2bc15c",
+            "title": "Preparar mochila",
+            "position": 1,
+            "durationMinutes": 10,
+            "status": "COMPLETED",
+            "transitionMinutes": 1,
+            "alertType": "SOFT_SOUND",
+            "timerStartedAt": "2026-12-02T22:33:04.198263Z",
+            "visuals": []
+          }
+        ],
+        "createdAt": "2026-12-02T22:33:04.100592Z",
+        "updatedAt": "2026-12-02T22:33:04.244471500Z"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/crisis-alerts/simulated-bracelet-events",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 54,
+      "request": {
+        "childId": "1"
+      },
+      "response": {
+        "alert": {
+          "id": "516327c6-734e-4365-8c86-2fd512079dc3",
+          "childId": "1",
+          "caregiverId": "10001",
+          "description": "Pulsera simulada: evento de prueba detectado automáticamente.",
+          "status": "ACTIVE",
+          "createdAt": "2026-12-02T22:33:04.285981800Z",
+          "attendedAt": null,
+          "closedAt": null,
+          "attendedById": null,
+          "closedById": null
+        },
+        "queuedNotices": 1
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/crisis-alerts",
+      "expectedStatus": 409,
+      "status": 409,
+      "elapsedMs": 30,
+      "request": {
+        "childId": "1",
+        "description": "No duplicar una alerta abierta"
+      },
+      "response": {
+        "code": "ALERT_ALREADY_OPEN",
+        "message": "Ya existe una alerta sin cerrar para este niño.",
+        "timestamp": "2026-12-02T22:33:04.335328600Z"
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/crisis-alerts/516327c6-734e-4365-8c86-2fd512079dc3/attend",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 26,
+      "response": {
+        "id": "516327c6-734e-4365-8c86-2fd512079dc3",
+        "childId": "1",
+        "caregiverId": "10001",
+        "description": "Pulsera simulada: evento de prueba detectado automáticamente.",
+        "status": "ATTENDED",
+        "createdAt": "2026-12-02T22:33:04.285982Z",
+        "attendedAt": "2026-12-02T22:33:04.356607100Z",
+        "closedAt": null,
+        "attendedById": "10001",
+        "closedById": null
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/crisis-alerts/516327c6-734e-4365-8c86-2fd512079dc3/close",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 22,
+      "response": {
+        "id": "516327c6-734e-4365-8c86-2fd512079dc3",
+        "childId": "1",
+        "caregiverId": "10001",
+        "description": "Pulsera simulada: evento de prueba detectado automáticamente.",
+        "status": "CLOSED",
+        "createdAt": "2026-12-02T22:33:04.285982Z",
+        "attendedAt": "2026-12-02T22:33:04.356607Z",
+        "closedAt": "2026-12-02T22:33:04.378691100Z",
+        "attendedById": "10001",
+        "closedById": "10001"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/children/1/episodes",
+      "expectedStatus": 201,
+      "status": 201,
+      "elapsedMs": 75,
+      "request": {
+        "alertId": "516327c6-734e-4365-8c86-2fd512079dc3",
+        "description": "Cambio de actividad",
+        "occurredAt": "2026-12-02T22:32:04.388Z",
+        "crisisSeverity": "mild",
+        "durationMinutes": 2,
+        "trigger": "Cambio de actividad",
+        "helped": "Espacio tranquilo"
+      },
+      "response": {
+        "id": "0d26a588-677a-47d3-826c-8666079d41d5",
+        "childId": "1",
+        "caregiverId": "10001",
+        "alertId": "516327c6-734e-4365-8c86-2fd512079dc3",
+        "description": "Cambio de actividad",
+        "occurredAt": "2026-12-02T22:32:04.388Z",
+        "crisisSeverity": "mild",
+        "durationMinutes": 2,
+        "trigger": "Cambio de actividad",
+        "helped": "Espacio tranquilo",
+        "reviewedAt": null,
+        "reviewedBy": null,
+        "comments": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/comments",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 40,
+      "request": {
+        "text": "Seguimiento de prueba, sin datos reales."
+      },
+      "response": {
+        "id": "0d26a588-677a-47d3-826c-8666079d41d5",
+        "childId": "1",
+        "caregiverId": "10001",
+        "alertId": "516327c6-734e-4365-8c86-2fd512079dc3",
+        "description": "Cambio de actividad",
+        "occurredAt": "2026-12-02T22:32:04.388Z",
+        "crisisSeverity": "mild",
+        "durationMinutes": 2,
+        "trigger": "Cambio de actividad",
+        "helped": "Espacio tranquilo",
+        "reviewedAt": null,
+        "reviewedBy": null,
+        "comments": [
+          {
+            "id": "fb1af8c0-86c6-45d1-8fd9-b2a3f93b8a7b",
+            "authorId": "10002",
+            "text": "Seguimiento de prueba, sin datos reales.",
+            "createdAt": "2026-12-02T22:33:04.488088Z"
+          }
+        ]
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/review",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 35,
+      "response": {
+        "id": "0d26a588-677a-47d3-826c-8666079d41d5",
+        "childId": "1",
+        "caregiverId": "10001",
+        "alertId": "516327c6-734e-4365-8c86-2fd512079dc3",
+        "description": "Cambio de actividad",
+        "occurredAt": "2026-12-02T22:32:04.388Z",
+        "crisisSeverity": "mild",
+        "durationMinutes": 2,
+        "trigger": "Cambio de actividad",
+        "helped": "Espacio tranquilo",
+        "reviewedAt": "2026-12-02T22:33:04.526685600Z",
+        "reviewedBy": "10002",
+        "comments": [
+          {
+            "id": "fb1af8c0-86c6-45d1-8fd9-b2a3f93b8a7b",
+            "authorId": "10002",
+            "text": "Seguimiento de prueba, sin datos reales.",
+            "createdAt": "2026-12-02T22:33:04.488088Z"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 56,
+      "response": [
+        {
+          "id": "0d26a588-677a-47d3-826c-8666079d41d5",
+          "childId": "1",
+          "caregiverId": "10001",
+          "alertId": "516327c6-734e-4365-8c86-2fd512079dc3",
+          "description": "Cambio de actividad",
+          "occurredAt": "2026-12-02T22:32:04.388Z",
+          "crisisSeverity": "mild",
+          "durationMinutes": 2,
+          "trigger": "Cambio de actividad",
+          "helped": "Espacio tranquilo",
+          "reviewedAt": "2026-12-02T22:33:04.526686Z",
+          "reviewedBy": "10002",
+          "comments": [
+            {
+              "id": "fb1af8c0-86c6-45d1-8fd9-b2a3f93b8a7b",
+              "authorId": "10002",
+              "text": "Seguimiento de prueba, sin datos reales.",
+              "createdAt": "2026-12-02T22:33:04.488088Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes?type=crisis&severity=mild&reviewed=true",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 23,
+      "response": [
+        {
+          "id": "0d26a588-677a-47d3-826c-8666079d41d5",
+          "childId": "1",
+          "caregiverId": "10001",
+          "alertId": "516327c6-734e-4365-8c86-2fd512079dc3",
+          "description": "Cambio de actividad",
+          "occurredAt": "2026-12-02T22:32:04.388Z",
+          "crisisSeverity": "mild",
+          "durationMinutes": 2,
+          "trigger": "Cambio de actividad",
+          "helped": "Espacio tranquilo",
+          "reviewedAt": "2026-12-02T22:33:04.526686Z",
+          "reviewedBy": "10002",
+          "comments": [
+            {
+              "id": "fb1af8c0-86c6-45d1-8fd9-b2a3f93b8a7b",
+              "authorId": "10002",
+              "text": "Seguimiento de prueba, sin datos reales.",
+              "createdAt": "2026-12-02T22:33:04.488088Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes?type=observation",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 31,
+      "response": []
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes?from=2026-12-01T00:00:00Z&to=2026-01-01T00:00:00Z",
+      "expectedStatus": 400,
+      "status": 400,
+      "elapsedMs": 22,
+      "response": {
+        "type": "about:blank",
+        "title": "Bad Request",
+        "status": 400,
+        "detail": "Filtros inválidos: revisa las fechas, el tipo y la intensidad.",
+        "instance": "/api/v1/children/1/episodes"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes/export",
+      "expectedStatus": 403,
+      "status": 403,
+      "elapsedMs": 39,
+      "response": {
+        "type": "about:blank",
+        "title": "Forbidden",
+        "status": 403,
+        "detail": "Solo el psicólogo asignado puede exportar el historial.",
+        "instance": "/api/v1/children/1/episodes/export"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes/export?type=crisis&reviewed=true",
+      "expectedStatus": 200,
+      "status": 200,
+      "response": {
+        "contentType": "application/pdf",
+        "bytes": 1208
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/evidence",
+      "expectedStatus": 201,
+      "status": 201,
+      "response": {
+        "id": "db161924-4fc2-4143-b15c-04c3a11f388b",
+        "authorId": "10001",
+        "createdAt": "2026-12-02T22:33:05.585658800Z",
+        "filename": "evidencia-db161924-4fc2-4143-b15c-04c3a11f388b.png"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/evidence",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 23,
+      "response": [
+        {
+          "id": "db161924-4fc2-4143-b15c-04c3a11f388b",
+          "authorId": "10001",
+          "createdAt": "2026-12-02T22:33:05.585659Z",
+          "filename": "evidencia-db161924-4fc2-4143-b15c-04c3a11f388b.png"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/evidence/db161924-4fc2-4143-b15c-04c3a11f388b/file",
+      "expectedStatus": 200,
+      "status": 200,
+      "response": {
+        "contentType": "image/png",
+        "bytes": 68
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/evidence/db161924-4fc2-4143-b15c-04c3a11f388b",
+      "expectedStatus": 403,
+      "status": 403,
+      "elapsedMs": 22,
+      "response": {
+        "type": "about:blank",
+        "title": "Forbidden",
+        "status": 403,
+        "detail": "No puedes retirar esta evidencia.",
+        "instance": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/evidence/db161924-4fc2-4143-b15c-04c3a11f388b"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/evidence/db161924-4fc2-4143-b15c-04c3a11f388b",
+      "expectedStatus": 204,
+      "status": 204,
+      "elapsedMs": 36,
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/evidence/db161924-4fc2-4143-b15c-04c3a11f388b/file",
+      "expectedStatus": 404,
+      "status": 404,
+      "elapsedMs": 28,
+      "response": {
+        "type": "about:blank",
+        "title": "Not Found",
+        "status": 404,
+        "detail": "Evidencia no encontrada.",
+        "instance": "/api/v1/children/1/episodes/0d26a588-677a-47d3-826c-8666079d41d5/evidence/db161924-4fc2-4143-b15c-04c3a11f388b/file"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/children/1/professionals/10002",
+      "expectedStatus": 204,
+      "status": 204,
+      "elapsedMs": 26,
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/children/1/episodes",
+      "expectedStatus": 403,
+      "status": 403,
+      "elapsedMs": 19,
+      "response": {
+        "type": "about:blank",
+        "title": "Forbidden",
+        "status": 403,
+        "detail": "No history access for this child",
+        "instance": "/api/v1/children/1/episodes"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/practical-guides?childId=1",
+      "expectedStatus": 403,
+      "status": 403,
+      "elapsedMs": 14,
+      "response": {
+        "code": "ACCESS_DENIED",
+        "message": "Sin acceso al niño.",
+        "timestamp": "2026-12-02T22:33:05.792391400Z"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/users",
+      "expectedStatus": 400,
+      "status": 400,
+      "elapsedMs": 9,
+      "request": {
+        "email": "invalid",
+        "password": "[REDACTED]",
+        "role": "ADMIN"
+      },
+      "response": {
+        "type": "about:blank",
+        "title": "Bad Request",
+        "status": 400,
+        "detail": "Revisa los datos de la solicitud.",
+        "instance": "/api/v1/users"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/tokens/current",
+      "expectedStatus": 204,
+      "status": 204,
+      "elapsedMs": 12,
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 9,
+      "response": ""
+    }
+  ]
+}

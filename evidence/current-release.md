@@ -1,4 +1,19 @@
-# Verificación vigente — 2 de diciembre de 2026
+# Actualización vigente BC04 — 2 de diciembre de 2026
+
+Frontend publicado en `master` y `develop`: `3e0134319a31ac1e53c5f3a91745ce997f1def2f`. Fuente de aplicación probada: `953b76ca7de33443d439e01844463c789a8a5b61`; el commit posterior solo incorpora documentación y evidencia. Backend sin modificaciones: `d0b8cc7f5f647af2a8e68ea0c388d7000fed238a`, en `main` y `develop`.
+
+- **77 pruebas frontend correctas** y compilación de producción correcta. Permanece el aviso CSS anterior de BC05 (7.54 kB bajo el límite bloqueante de 8 kB). El [registro detallado](guideline-templates-2026-12-02.json) distingue los mensajes NG0101 preexistentes del entorno de pruebas de los resultados del recorrido de navegador.
+- Se repitieron **57 solicitudes HTTP correctas** en H2 aislada: [transcripción saneada](template-local-http-2026-12-02.json). Las 43 pruebas backend de la verificación inicial de este día corresponden al mismo commit, sin repetir Maven por este cambio exclusivo de frontend.
+- Navegador local: selección de plantilla, edición, confirmación profesional, guardado DRAFT, recarga conservando el borrador y publicación separada; una consulta familiar posterior recuperó el contenido exacto publicado. No hubo errores de consola en esta página ni escrituras de prueba en PostgreSQL de Render.
+- Render confirmó **live**, despliegue `dep-dc89r8gu01pc73ed11d0`. El archivo BC04 publicado coincide por SHA-256 con la compilación local probada: [registro del despliegue](template-deployment-2026-12-02.json).
+- **Ocho comprobaciones públicas correctas** tras el arranque: salud, OpenAPI, Swagger, rechazo 401 de datos protegidos, frontend, configuración de API y privacidad de la landing. [Respuestas verificadas](public-http-templates-2026-12-02.json). Los dos intentos anteriores agotaron 60 segundos mientras el servicio gratuito iniciaba; el log confirmó inicio en 130 segundos. No se cambió el plan ni se añadió un proceso para mantenerlo despierto.
+
+Las tres plantillas de BC04 son bases editables para redactar pautas, no tratamientos clínicamente validados ni recomendaciones automáticas. Se muestra el nombre del paciente, se confirma reemplazar texto existente y se exige revisión antes de guardar. Los endpoints existentes mantienen borrador y publicación como acciones separadas, con autorización IAM. No hacen falta nuevas variables, tablas ni servicios de Render.
+
+La simplificación adicional del historial por rol sigue pendiente. La recuperación de contraseña, el proveedor externo de notificaciones y los entregables académicos conservan su alcance aplazado. Los registros siguientes son antecedentes de revisiones previas.
+
+---
+# Registro anterior — verificación inicial del 2 de diciembre de 2026
 
 Backend: `d0b8cc7f5f647af2a8e68ea0c388d7000fed238a`, compartido por `main` y `develop`. Frontend: `e9e37eef58c6e12b660613ec477a52587e42ad04`, compartido por `master` y `develop`. Son los commits comprobados y los que Render identifica como live.
 

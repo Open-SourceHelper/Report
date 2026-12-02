@@ -2324,6 +2324,12 @@ Las figuras documentan la interfaz disponible en Render el 2 de diciembre de 202
 
 *La pantalla de la cuenta permite consultar el rol y editar datos personales.*
 
+**Cuenta cuidadora**
+
+![Pantalla principal del cuidador](NeuroSync/assets/img/5_2_3_5-execution-evidence/19-cuidador-pantalla-principal.jpg)
+
+*La pantalla Mis vinculaciones reúne los perfiles autorizados y las invitaciones recibidas. La cuenta de demostración muestra ambos listados vacíos.*
+
 ##### 5.2.3.6 Services Documentation Evidence for Sprint Review
 
 - [Swagger UI público](https://backend-application-csvx.onrender.com/swagger-ui/index.html).

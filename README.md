@@ -180,11 +180,11 @@ Para TB2 se preservaron las correcciones de portada, imágenes y diagramas del e
 
 ## Student Outcome
 
-**ABET – EAC - Student Outcome 5**
+**ABET – EAC - Student Outcome 3**
 
 **Capacidad de comunicarse efectivamente con un rango de audiencias.**
 
-En el siguiente cuadro se describen las acciones realizadas y las conclusiones obtenidas durante el desarrollo del proyecto NeuroSync – Kinemo, las cuales permiten evidenciar el cumplimiento del Student Outcome 5.
+En el siguiente cuadro se describen las acciones realizadas y las conclusiones obtenidas durante el desarrollo del proyecto NeuroSync – Kinemo, las cuales permiten evidenciar el cumplimiento del Student Outcome 3.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
@@ -224,7 +224,9 @@ En el siguiente cuadro se describen las acciones realizadas y las conclusiones o
 | | **TB1:** Implementé la página inicial en HTML, CSS y JavaScript para presentar la propuesta de valor a familias, cuidadores y profesionales. Implementé el módulo Angular de observaciones y crisis con registro, filtros de historial, comentarios y enlaces de evidencia. El prototipo lo identificaba como BC06; es antecedente del BC05 vigente, Observation & Crisis History Management. Documenté en 5.2.2.6 las rutas de JSON Server y sus evidencias de uso. | **TB1:** Aprendí a presentar la misma solución con distinto nivel de detalle: beneficios para los usuarios en la landing, contratos y evidencias para el equipo técnico, e instrucciones paso a paso para principiantes en el curso de Java. |
 | | **AV2:** Trabajé en Crisis Alert Management. Implementé el dominio y los casos de uso de alertas, la persistencia JPA y el adaptador de autorización de cuidadores y la API REST con Spring Boot, configuración de seguridad y código de pruebas. También ajusté la interfaz de alertas y actualicé el capítulo 5 para documentar los avances, el despliegue de la landing y la arquitectura vigente de cinco contextos. Preparé los guiones, ejemplos y prácticas de mis lecciones 1 y 6. Organicé el repositorio independiente del curso de Java y documenté cómo ejecutar los ejemplos en el navegador. |  |
 
-### Cierre TB2 y Student Outcome 5
+### Cierre TB2 y Student Outcome 3
+
+La landing presenta la propuesta de valor a familias, cuidadores y psicólogos; la interfaz explica las acciones disponibles según el rol, y Swagger documenta los contratos para una audiencia técnica. Esta adaptación del lenguaje permite comunicar el propósito y el funcionamiento de Kinemo con diferentes niveles de detalle.
 
 La colaboración se evidencia en la separación de responsabilidades, integración de cinco contextos, correcciones de contratos y revisión de cambios antes de publicar. El equipo adoptó un objetivo común: mantener una aplicación utilizable con autorización por niño y documentación verificable. La revisión final conserva los diagramas y capturas aportados por otros integrantes, ejecuta pruebas de regresión y distingue resultados técnicos de validación con usuarios.
 

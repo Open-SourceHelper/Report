@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-02",
+  "timezone": "America/Lima",
+  "frontendCommit": "7ccca8f848867933b03113ec388924b309e39e06",
+  "backendCommit": "d549eab6d9ea891312ca76cb2fb73e634c791f0b",
+  "landingCommit": "30ccece2b169e032f90de0e5df4765b024f3f7fc",
+  "frontendTests": 85,
+  "frontendProductionBuild": "passed",
+  "backendTests": 43,
+  "backendBuild": "passed",
+  "localHttpRequests": 57,
+  "publicReadOnlyChecks": 8,
+  "backendDeploy": {
+    "id": "dep-dc8e60lg1s2s73e1bkvg",
+    "status": "live"
+  },
+  "frontendDeploy": {
+    "id": "dep-dc8e5uss728c73822mdg",
+    "status": "live"
+  },
+  "browserChecks": [
+    "English login and Spanish selector, local and public",
+    "External pictogram search and explicit upload into authorized routine, local",
+    "Professional guidelines, history and episode calendar, local",
+    "Landing return link and bilingual product section, public",
+    "Public Swagger without login"
+  ],
+  "limits": [
+    "Existing BC05 CSS budget warning: 7.54 kB, blocking limit 8 kB",
+    "Pre-existing NG0101 messages in historical unit-test harness; 85 tests pass",
+    "No production patient writes or new production accounts in this review",
+    "Existing product recording retained; final recording not evaluated"
+  ],
+  "screenshots": [
+    {
+      "file": "01-login-en-local.jpg",
+      "environment": "local isolated H2; fictional records",
+      "sha256": "6bfd131f2a8ddeffa3824e6099e9960a2b61d4291b2a9be3b84d3baaaedaf135"
+    },
+    {
+      "file": "02-login-es-local.jpg",
+      "environment": "local isolated H2; fictional records",
+      "sha256": "b140f64662f4e9f3ed0ed7dbbea715b89a372ad9facbac0de77dd7263388e1c9"
+    },
+    {
+      "file": "03-connections-local.jpg",
+      "environment": "local isolated H2; fictional records",
+      "sha256": "540e1036421273bb111aee2b062891e3f80d3c884795bbdea6a473c85a33f0da"
+    },
+    {
+      "file": "04-pictograms-local.jpg",
+      "environment": "local isolated H2; fictional records",
+      "sha256": "c706f718c6045d65d0e186382fa73696ee206aa99c83e02b8f1b394f3483e5da"
+    },
+    {
+      "file": "05-guidelines-local.jpg",
+      "environment": "local isolated H2; fictional records",
+      "sha256": "3b06e9cd9ed251b4e8f7f15087f661cb8be1d3e878442978b73bc657dd725bda"
+    },
+    {
+      "file": "06-history-local.jpg",
+      "environment": "local isolated H2; fictional records",
+      "sha256": "54d58d3763566030628221b6dcdbe502500e1ef83164a86b0e528ee0e0acb620"
+    },
+    {
+      "file": "07-calendar-local.jpg",
+      "environment": "local isolated H2; fictional records",
+      "sha256": "2d4f5f9ce917a058c31af1eda9ba62c3fac5ac68407216e733c046d73c4b5195"
+    },
+    {
+      "file": "08-login-render.jpg",
+      "environment": "public deployment",
+      "sha256": "dcb91a56c61945c02ff783be6a30cb25742a669bfe93bc5045007790266712c4"
+    },
+    {
+      "file": "09-landing-public.jpg",
+      "environment": "public deployment",
+      "sha256": "ccc6c0828c170b227a134401c4e05dde02a1be12b576e68848ad2972f372f402"
+    },
+    {
+      "file": "10-swagger-public.jpg",
+      "environment": "public deployment",
+      "sha256": "26a21047dd52c09f9398f30b2a0f392a1de5fb8cb0a2d90276fe6bef1f02930e"
+    }
+  ]
+}

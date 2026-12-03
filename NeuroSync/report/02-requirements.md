@@ -14,7 +14,7 @@ En esta sección, se analizan y explican los principales competidores que están
 
 En esta sección se ejecuta un análisis de los competidores más relevantes identificados, con la intención de conocer mejor sus características, funcionalidades y propuestas de valor, con el cual se busca realizar una comparación entre la percepción inicial que se tenía de estas soluciones con sus verdaderas características, así como identificar el potencial de mejora, las características que refuercen nuestra propuesta y también los elementos diferenciadores de nuestra propuesta.
 
-|                     |                                                       | Kinemo <br/>![Kinemo](NeuroSync/assets/img/2_1_1-analisis-competitivo/kinemo.png)                                                                                                                                                                                                                                                                                                | Tiimo ![tiimo](NeuroSync/assets/img/2_1_1-analisis-competitivo/tiimo.jpg)                                                                                                                                                                         | Brili ![brili](NeuroSync/assets/img/2_1_1-analisis-competitivo/brili.png)                                                                                                                                                      | AutismDock ![autism](NeuroSync/assets/img/2_1_1-analisis-competitivo/autism.png)                                                                                                                                                     |
+|                     |                                                       | Kinemo <br/>![Kinemo](../assets/img/2_1_1-analisis-competitivo/kinemo.png)                                                                                                                                                                                                                                                                                                | Tiimo ![tiimo](../assets/img/2_1_1-analisis-competitivo/Tiimo.jpg)                                                                                                                                                                         | Brili ![brili](../assets/img/2_1_1-analisis-competitivo/brili.png)                                                                                                                                                      | AutismDock ![autism](../assets/img/2_1_1-analisis-competitivo/autism.png)                                                                                                                                                     |
 |---------------------|-------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Perfil              | Overview                                              | Startup que desarrolla Kinemo, una plataforma web SaaS dirigida a familias, cuidadores y profesionales que acompañan a niños de 3 a 12 años con TEA, TDAH o síndrome de Down. Permite organizar rutinas, registrar observaciones y compartir pautas de cuidado.                                       | Aplicación de planificación visual diseñada para facilitar la organización de actividades, la gestión del tiempo y las rutinas, especialmente para personas neuro divergentes. | Aplicación especializada en la creación y ejecución de rutinas mediante actividades organizadas, temporizadores y herramientas de seguimiento.             | Plataforma digital orientada al apoyo de personas autistas, sus familias y profesionales mediante herramientas de comunicación, rutinas visuales y seguimiento. |
 |                     | Ventaja competitiva ¿Qué valor ofrece a los clientes? | Propone centralizar en una sola plataforma las rutinas del niño, sus necesidades particulares, las estrategias de apoyo y las observaciones compartidas entre familiares, cuidadores y profesionales autorizados. Su valor propuesto es facilitar la continuidad y coordinación del cuidado infantil. | Ofrece una experiencia de planificación visual y personalizable que ayuda a los usuarios a estructurar sus actividades y gestionar su tiempo de acuerdo con sus necesidades.   | Permite transformar las actividades diarias en rutinas estructuradas y guiadas por temporizadores, ayudando a mantener la organización y completar tareas. | Permite transformar las actividades diarias en rutinas estructuradas y guiadas por temporizadores, ayudando a mantener la organización y completar tareas.      |
@@ -26,7 +26,7 @@ En esta sección se ejecuta un análisis de los competidores más relevantes ide
 |                     | Precios & Costos                                      | Propuesta: S/19.90 familiar y S/49.90 profesional al mes.                                                                                                                                                                                                                                             | La versión Pro de Tiimo cuesta $7.99 al mes o $79.99 al año                                                                                                                    | US$7.99 mensual, US$34.99 semestral o US$49.99 anual en App Store de EE. UU.                                                                               | Google Play anuncia Premium desde €3.99 mensuales.                                                                                                              |
 |                     | Canales de distribución (Web y/o Móvil)               | Aplicación web responsive y landing page.                                                                                                                                                                                                                                                             | Web, iOS, iPadOS, watchOS y Android.                                                                                                                                           | Aplicación móvil.                                                                                                                                          | Sitio web y aplicación Android.                                                                                                                                 |
 
-|               |               | Kinemo <br/>![Kinemo](NeuroSync/assets/img/2_1_1-analisis-competitivo/kinemo.png)                                                                                                                                                                                                                                                                                                                                  | Tiimo ![tiimo](NeuroSync/assets/img/2_1_1-analisis-competitivo/tiimo.jpg)                                                                                                                                                                                                                                                                                                       | Brili ![brili](NeuroSync/assets/img/2_1_1-analisis-competitivo/brili.png)                                                                                                                                                                                                                                                                                                                    | AutismDock ![autism](NeuroSync/assets/img/2_1_1-analisis-competitivo/autism.png)                                                                                                                                                                                                                                                                                                                                           |
+|               |               | Kinemo <br/>![Kinemo](../assets/img/2_1_1-analisis-competitivo/kinemo.png)                                                                                                                                                                                                                                                                                                                                  | Tiimo ![tiimo](../assets/img/2_1_1-analisis-competitivo/Tiimo.jpg)                                                                                                                                                                                                                                                                                                       | Brili ![brili](../assets/img/2_1_1-analisis-competitivo/brili.png)                                                                                                                                                                                                                                                                                                                    | AutismDock ![autism](../assets/img/2_1_1-analisis-competitivo/autism.png)                                                                                                                                                                                                                                                                                                                                           |
 |---------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Análisis SWOT | Fortalezas    | Enfoque definido en el cuidado infantil.<br>Propuesta de coordinación entre familiares y profesionales.<br>Experiencia web diseñada para distintos dispositivos.                                                                                                                                                                         | Cuenta con herramientas de planificación visual y organización de actividades.<br>Permite utilizar rutinas, temporizadores, listas de tareas y recordatorios.<br>Su propuesta está orientada a personas neurodivergentes y a la gestión de actividades cotidianas.                                            | Permite crear y personalizar rutinas estructuradas.<br>Incorpora temporizadores, notificaciones y seguimiento de actividades.<br>Cuenta con herramientas orientadas a facilitar el cumplimiento de las actividades diarias.                                                                                               | Está orientada específicamente al apoyo de personas autistas.<br>Considera dentro de su público a familias, cuidadores, terapeutas y profesionales.<br>Incluye rutinas visuales, herramientas de comunicación y seguimiento.                                                                                                                          |
 |               | Debilidades   | Es una propuesta nueva y todavía no cuenta con una base consolidada de usuarios.<br>Requiere validar con familias y profesionales que las funcionalidades propuestas respondan a sus necesidades reales.<br>La plataforma depende de que los padres y profesionales mantengan actualizada la información del niño y sus pautas de apoyo. | Su enfoque principal está relacionado con la planificación y organización personal.<br>No está centrado específicamente en la coordinación de una red de cuidadores alrededor de un niño.<br>Su propuesta no se enfoca principalmente en centralizar pautas personalizadas proporcionadas por un profesional. | Su propuesta se concentra principalmente en la organización de rutinas y la gestión del tiempo.<br>No tiene como eje principal la coordinación entre padres, cuidadores y profesionales.<br>Presenta un alcance más limitado respecto a la gestión de información específica sobre las necesidades individuales del niño. | Su enfoque está principalmente relacionado con el autismo y no necesariamente con las tres condiciones consideradas por Kinemo.<br>Existe una coincidencia importante con Kinemo en herramientas como rutinas visuales y apoyo a cuidadores.<br>Puede requerir que los usuarios se adapten a las funcionalidades disponibles dentro de su plataforma. |
@@ -69,7 +69,6 @@ Tácticas generales:
 * Evitar que la propuesta de valor dependa exclusivamente de funciones simples, fácilmente replicables (temporizadores, listas de actividades), reafirmar la coordinación de la red de cuidado y la personalización de las recomendaciones.
 
 ### 2.2 Entrevistas
-
 
 #### 2.2.1. Diseño de entrevistas
 
@@ -131,7 +130,6 @@ La información obtenida permite analizar las necesidades de comunicación, coor
 1. ¿Estaría dispuesto(a) a recomendar a las familias una solución digital que centralice las pautas que usted define en consulta?
 2. ¿Qué valor añadido aportaría a su labor profesional que toda la red de apoyo del paciente maneje exactamente el mismo lenguaje y protocolo de actuación validado por usted?
 
-
 #### 2.2.2. Registro de entrevistas
 
 En esta sección se presentan los registros de las entrevistas realizadas durante la etapa de investigación de NeuroSync. Se conserva la información proporcionada por los participantes, incluyendo sus características generales, herramientas digitales utilizadas, experiencias relacionadas con el acompañamiento de niños con condiciones del neurodesarrollo y opiniones sobre las dificultades de comunicación y seguimiento.
@@ -152,7 +150,7 @@ Estos registros constituyen una fuente de información para el análisis de nece
 
 **Distrito:** Miraflores
 
-![tiziano](NeuroSync/assets/img/2_2_2-registro-de-entrevistas/tiziano.png)
+![tiziano](../assets/img/2_2_2-registro-de-entrevistas/tiziano.png)
 
 **URL:** [Ver entrevista](https://1drv.ms/v/c/bae01487dfb322d2/IQD2SZF5KQz1RZkcJk_2BOfrASuUFUo7-JZc3-CKW2IeR1M?e=sWEitI)
 
@@ -177,7 +175,7 @@ Señala que las pautas terapéuticas suelen perder continuidad en el hogar por f
 
 **Distrito:** Miraflores
 
-![miguel](NeuroSync/assets/img/2_2_2-registro-de-entrevistas/miguel.png)
+![miguel](../assets/img/2_2_2-registro-de-entrevistas/Miguel.png)
 
 **URL:** [Ver entrevista](https://1drv.ms/v/c/bae01487dfb322d2/IQCvUu83WappTJ25-IVsZLBJAav_mtNpggBzPM1XTL5VIA0?e=hCRrjk)
 
@@ -202,7 +200,7 @@ Desde su experiencia, identifica dificultades para mantener las estrategias tera
 
 **Distrito:** Magdalena del Mar
 
-![ximena](NeuroSync/assets/img/2_2_2-registro-de-entrevistas/ximena.png)
+![ximena](../assets/img/2_2_2-registro-de-entrevistas/ximena.png)
 
 **URL:** [Ver entrevista](https://1drv.ms/v/c/bae01487dfb322d2/IQAAM_Go3yUDT4n1yY5gcZhkAWRun0XjnmObSGcRQKVWXVw?e=JpaED9)
 
@@ -227,7 +225,7 @@ Asimismo, señaló que, ante situaciones de crisis, mantiene contacto con las fa
 
 **Distrito:** Jesus Maria
 
-![fidia](NeuroSync/assets/img/2_2_2-registro-de-entrevistas/fidia.png)
+![fidia](../assets/img/2_2_2-registro-de-entrevistas/fidia.png)
 
 **URL:** [Ver entrevista](https://1drv.ms/v/c/bae01487dfb322d2/IQCod4d90d-rSIC_KtIIQLKDARTZk5GCU4g64wltZdlu_uw?e=IqqYrc)
 
@@ -237,6 +235,27 @@ La entrevistada es una profesional de psicología especializada en atención inf
 
 Desde su experiencia, señala que las pautas terapéuticas suelen perder continuidad en el hogar cuando existen varios cuidadores que aplican estrategias diferentes. Para realizar el seguimiento, obtiene información de los padres y solicita registros de las crisis o episodios de desregulación cuando es necesario. También identifica dificultades para mantener el uso constante de materiales visuales como pictogramas y agendas. Considera útil una solución digital que centralice las recomendaciones y permita que todos los cuidadores sigan las mismas indicaciones de manera sencilla y organizada.
 
+---
+
+**Entrevista N°5:**
+
+**Nombre:** Rosa Angélica
+
+**Apellido:** Vite Luján
+
+**Edad:** 70 años
+
+**Distrito:** Lince
+
+![rosi](../assets/img/2_2_2-registro-de-entrevistas/rosi.png)
+
+**URL:** [Ver entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQCv836zVxpPSKq1GJXNn9AGAb4NnYQsaf8xX-ggHyNf4SU?e=yGPKUb&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+**Resumen:**
+
+La entrevistada es una profesional de psicología educativa y clínica que brinda atención particular en modalidad mixta, combinando sesiones virtuales y presenciales. En su práctica utiliza principalmente herramientas como Word, Excel, Canva y Google, además de recursos audiovisuales de YouTube y Facebook. Aunque reconoce los beneficios de las herramientas digitales, señala que todavía tiene dificultades para dominarlas y que anteriormente realizaba sus registros de manera manual.
+
+Desde su experiencia, identifica que las pautas terapéuticas suelen perder continuidad en el hogar, especialmente durante las primeras semanas de intervención, debido a las dificultades de los padres para incorporar nuevas estrategias de crianza. Por ello, considera fundamental trabajar directamente con las familias y observar las dinámicas del hogar, incluyendo la participación de abuelos, niñeras y otros cuidadores. Para realizar el seguimiento, utiliza encuestas y registros diarios en Excel, donde los padres documentan las conductas y episodios del menor. También menciona que la elaboración de materiales visuales se ha facilitado gracias a la inteligencia artificial, aunque todavía requiere familiarizarse más con estas herramientas. Considera muy útil una solución digital que permita registrar información directamente, recibir los datos de manera rápida y centralizar las pautas terapéuticas para que todos los cuidadores sigan los mismos protocolos. Asimismo, propone incorporar espacios de comunidad donde padres y adolescentes con problemáticas similares puedan compartir experiencias y estrategias de apoyo.
 
 #### 2.2.3. Análisis de entrevistas
 
@@ -252,22 +271,22 @@ En relación con los materiales de apoyo, el 67% (2 de 3) señala dificultades p
 
 **Características principales para el arquetipo**
 
-| Características | Resultado |
-|---|---|
-| Uso de herramientas digitales | 100% |
-| Uso de Google Calendar | 100% |
-| Uso de WhatsApp | 100% |
-| Seguimiento mediante información de los padres | 100% |
-| Dificultades con la continuidad en el hogar | 100% |
-| Interés en una solución digital | 100% |
-| Uso de laptop | 67% |
-| Uso de iPhone | 67% |
-| Uso de Google Chrome | 67% |
-| Uso de registros de episodios | 67% |
-| Dificultades con materiales de apoyo | 67% |
-| Necesidad de personalización | 67% |
-| Importancia de la seguridad | 67% |
-| Necesidad de coordinación entre cuidadores | 100% |
+| Características                                | Resultado |
+|------------------------------------------------|-----------|
+| Uso de herramientas digitales                  | 100%      |
+| Uso de Google Calendar                         | 100%      |
+| Uso de WhatsApp                                | 100%      |
+| Seguimiento mediante información de los padres | 100%      |
+| Dificultades con la continuidad en el hogar    | 100%      |
+| Interés en una solución digital                | 100%      |
+| Uso de laptop                                  | 67%       |
+| Uso de iPhone                                  | 67%       |
+| Uso de Google Chrome                           | 67%       |
+| Uso de registros de episodios                  | 67%       |
+| Dificultades con materiales de apoyo           | 67%       |
+| Necesidad de personalización                   | 67%       |
+| Importancia de la seguridad                    | 67%       |
+| Necesidad de coordinación entre cuidadores     | 100%      |
 
 ### 2.3. Needfinding
 
@@ -286,11 +305,11 @@ A continuación, se presentan los User Personas elaborados para el proyecto.
 
 ### User Persona 1: Andrea Ramírez
 
-![User Persona de Andrea Ramírez](NeuroSync/assets/img/2_3_1-user-personas/Andrea-ramirez.png)
+![User Persona de Andrea Ramírez](../assets/img/2_3_1-user-personas/Andrea-ramirez.png)
 
 ### User Persona 2: María Fernández
 
-![User Persona de María Fernández](NeuroSync/assets/img/2_3_1-user-personas/Maria-Fernandez.png)
+![User Persona de María Fernández](../assets/img/2_3_1-user-personas/Maria-fernandez.png)
 
 ### 2.3.2. User Task Matrix
 
@@ -300,7 +319,7 @@ La matriz contribuye a identificar las funcionalidades necesarias para cada tipo
 
 A continuación, se presenta la User Task Matrix correspondiente a los segmentos objetivo de NeuroSync.
 
-![User Task Matrix de NeuroSync](NeuroSync/assets/img/2_3_2-user-task-matrix/user-task-matrix.png)
+![User Task Matrix de NeuroSync](../assets/img/2_3_2-user-task-matrix/user-task-matrix.png)
 
 ### 2.3.3. User Journey Mapping
 
@@ -310,9 +329,9 @@ La representación de estos recorridos facilita la identificación de puntos de 
 
 A continuación, se presentan los User Journey Maps elaborados para el proyecto.
 
-![User Journey Map As-Is de Andrea Ramírez](NeuroSync/assets/img/2_3_3-user-journey-mapping/journey-map-andrea-ramirez.png)
+![User Journey Map As-Is de Andrea Ramírez](../assets/img/2_3_3-user-journey-mapping/journey-map-andrea-ramirez.png)
 
-![User Journey Map As-Is de María Fernández](NeuroSync/assets/img/2_3_3-user-journey-mapping/journey-map-maria-fernandez.png)
+![User Journey Map As-Is de María Fernández](../assets/img/2_3_3-user-journey-mapping/journey-map-maria-fernandez.png)
 
 ### 2.3.4. Empathy Mapping
 
@@ -322,9 +341,9 @@ Los mapas de empatía permiten reconocer posibles preocupaciones, expectativas y
 
 A continuación, se presentan los Empathy Maps correspondientes a los perfiles de usuario definidos para NeuroSync.
 
-![Empathy Map de Andrea Ramírez](NeuroSync/assets/img/2_3_4-empathy-mapping/empathy-andrea-ramirez.png)
+![Empathy Map de Andrea Ramírez](../assets/img/2_3_4-empathy-mapping/empathy-andrea-ramirez.png)
 
-![Empathy Map de María Fernández](NeuroSync/assets/img/2_3_4-empathy-mapping/empathy-maria-fernandez.png)
+![Empathy Map de María Fernández](../assets/img/2_3_4-empathy-mapping/empathy-maria-fernandez.png)
 
 ### 2.4. Big Picture Event Storming
 
@@ -357,7 +376,6 @@ Como resultado de este refinamiento, los eventos válidos quedaron agrupados en 
 **Enlace del Big Picture Event Storming:**
 
 [Ver diagrama en Miro](https://miro.com/app/board/uXjVHkkYYow=/?share_link_id=268152052434)
-
 
 ### 2.5. Ubiquitous Language
 

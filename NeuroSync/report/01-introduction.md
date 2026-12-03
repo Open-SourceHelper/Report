@@ -12,28 +12,27 @@ Misión: Facilitar la comunicación y coordinación entre familias, cuidadores y
 
 #### 1.1.2. Perfiles de integrantes del equipo
 
-| Ingeniería de Software | Fabricio Flores Chavez <br> U202212327 |
-|---|---|
-| **Descripción:** Me gusta mucho seguir aprendiendo cosas nuevas y poder ser un gran profesional, y siempre poder ayudar a los demás en lo que necesiten. | ![Fabricio Flores Chavez](NeuroSync/assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Fabricio.png) |
+| Ingeniería de Software                                                                                                                                   | Fabricio Flores Chavez <br> U202212327                                                                |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Descripción:** Me gusta mucho seguir aprendiendo cosas nuevas y poder ser un gran profesional, y siempre poder ayudar a los demás en lo que necesiten. | ![Fabricio Flores Chavez](../assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Fabricio.png) |
 
-| Ingeniería de Software | Felipe Marcelo Huamanchumo Chicchon <br> U20241B932 |
-|---|---|
-| **Descripción:** Soy una persona que le busca la vuelta a los problemas, con ganas de salir adelante y de seguir aprendiendo cosas nuevas, siempre dando lo mejor de mí para alcanzar mis metas. | ![Felipe Marcelo Huamanchumo Chicchon](NeuroSync/assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Felipe.png) |
+| Ingeniería de Software                                                                                                                                                                           | Felipe Marcelo Huamanchumo Chicchon <br> U20241B932                                                              |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| **Descripción:** Soy una persona que le busca la vuelta a los problemas, con ganas de salir adelante y de seguir aprendiendo cosas nuevas, siempre dando lo mejor de mí para alcanzar mis metas. | ![Felipe Marcelo Huamanchumo Chicchon](../assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Felipe.png) |
 
-| Ingeniería de Software | Gabriel Alejandro Vilchez Vite <br> U202416903 |
-|---|---|
-| **Descripción:** Actualmente estudio la carrera de ingeniería de software y me considero una persona que no deja todos sus trabajos pendientes a última hora y que siempre trata de terminar todos sus trabajos a tiempo. Actualmente tengo conocimientos en matemáticas y en algunos lenguajes de programación como C++ y Matlab. Actualmente estoy estudiando Java. | ![Gabriel Alejandro Vilchez Vite](NeuroSync/assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Gabriel.png) |
+| Ingeniería de Software                                                                                                                                                                                                                                                                                                                                                | Gabriel Alejandro Vilchez Vite <br> U202416903                                                                |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| **Descripción:** Actualmente estudio la carrera de ingeniería de software y me considero una persona que no deja todos sus trabajos pendientes a última hora y que siempre trata de terminar todos sus trabajos a tiempo. Actualmente tengo conocimientos en matemáticas y en algunos lenguajes de programación como C++ y Matlab. Actualmente estoy estudiando Java. | ![Gabriel Alejandro Vilchez Vite](../assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Gabriel.png)  |
 
-| Ingeniería de Software | Matthew Shinko Okuhama Diaz <br> U202419311 |
-|---|---|
-| **Descripción:** Soy estudiante de ingeniería de software y me considero una persona estudiosa y trabajadora muy enfocado en sus estudios. Tengo conocimientos en programación (C++ y HTML). | ![Matthew Shinko Okuhama Diaz](NeuroSync/assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Matthew.png) |
+| Ingeniería de Software                                                                                                                                                                       | Matthew Shinko Okuhama Diaz <br> U202419311                                                               |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| **Descripción:** Soy estudiante de ingeniería de software y me considero una persona estudiosa y trabajadora muy enfocado en sus estudios. Tengo conocimientos en programación (C++ y HTML). | ![Matthew Shinko Okuhama Diaz](../assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Matthew.png) |
 
-| Ingeniería de Software | Cristian Joseph Trigoso Garrido <br> U202318865 |
-|---|---|
-| **Descripción:** Me gusta la superación personal y el aprendizaje continuo en el ámbito del desarrollo de software. Me motiva explorar y dominar nuevas herramientas tecnológicas para aportar soluciones creativas y de impacto en proyectos colaborativos. | ![Cristian Joseph Trigoso Garrido](NeuroSync/assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Cristian.png) |
+| Ingeniería de Software                                                                                                                                                                                                                                       | Cristian Joseph Trigoso Garrido <br> U202318865                                                                |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+| **Descripción:** Me gusta la superación personal y el aprendizaje continuo en el ámbito del desarrollo de software. Me motiva explorar y dominar nuevas herramientas tecnológicas para aportar soluciones creativas y de impacto en proyectos colaborativos. | ![Cristian Joseph Trigoso Garrido](../assets/img/1_1_2-perfiles-de-integrantes-del-equipo/Cristian.png) |
 
 ### 1.2 Solution Profile
-
 
 #### 1.2.1. Antecedentes y problemática
 
@@ -189,7 +188,6 @@ Criterio de validación: Al menos el 80 % de los profesionales participantes con
 <img src="NeuroSync/assets/img/1_2_2_4-lean-ux-canvas/Lean_UX_Canvas.jpg">
 
 **Link:**<br>https://miro.com/welcomeonboard/U1c5M2RpZDN6L211eTVJd2tCQXk4b2xDQk5LUVc2WmQ0c2ZkS1o4bHlNQ3FrTU4zQ052bkxkQTM4eFR2dDZJdzNOOFVpaC95UmwxTzkxRGdOeWNoWDF0RXpCbmQ0NHZBOWF3cWtMVmZhelRPam92WkV0Vm51cUJHL09seXBUMHF0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=680292650527
-
 
 ### 1.3. Segmentos objetivo
 

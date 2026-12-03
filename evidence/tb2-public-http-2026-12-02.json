@@ -1,0 +1,119 @@
+{
+  "verifiedAt": "2026-12-03T03:38:26.786Z",
+  "environment": "deployed public read-only checks; no accounts created or changed",
+  "passed": true,
+  "requests": [
+    {
+      "url": "https://backend-application-csvx.onrender.com/health",
+      "kind": "health",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 541,
+      "response": {
+        "status": "ok"
+      }
+    },
+    {
+      "url": "https://frontend-application-1.onrender.com/login",
+      "kind": "frontend",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 505,
+      "response": {
+        "angularApp": true
+      }
+    },
+    {
+      "url": "https://frontend-application-1.onrender.com/kinemo-runtime.json",
+      "kind": "runtime",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 521,
+      "response": {
+        "springDemoApi": "https://backend-application-csvx.onrender.com",
+        "evaluationApi": "https://backend-application-csvx.onrender.com"
+      }
+    },
+    {
+      "url": "https://open-sourcehelper.github.io/Landing-Page/privacy.html",
+      "kind": "privacy",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 539,
+      "response": {
+        "profileEditingDescribed": true
+      }
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/swagger-ui/index.html",
+      "kind": "swagger",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 1015,
+      "response": {
+        "publicDocumentation": true
+      }
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children/1/episodes/export",
+      "kind": "protected-export",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 1027
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/api/v1/children",
+      "kind": "protected",
+      "expectedStatus": 401,
+      "status": 401,
+      "elapsedMs": 1110
+    },
+    {
+      "url": "https://backend-application-csvx.onrender.com/v3/api-docs",
+      "kind": "openapi",
+      "expectedStatus": 200,
+      "status": 200,
+      "elapsedMs": 16725,
+      "response": {
+        "info": {
+          "title": "Kinemo API",
+          "description": "BC01 Identity and access; BC02 Child profile and care network; BC03 Crisis alerts; BC04 Clinical guidance and routines; BC05 Episode history. Swagger and OpenAPI are public. New accounts start without patients. Wristband alerts are simulated and notifications are internal to the application.",
+          "contact": {
+            "name": "Equipo NeuroSync",
+            "url": "https://github.com/Open-SourceHelper/Backend-Application"
+          },
+          "license": {
+            "name": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          },
+          "version": "0.0.1-SNAPSHOT"
+        },
+        "servers": [
+          {
+            "url": "/",
+            "description": "API in the same environment as Swagger"
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "pathCount": 54,
+        "updateProfile": true,
+        "episodeFilters": [
+          "childId",
+          "page",
+          "size",
+          "from",
+          "to",
+          "type",
+          "severity",
+          "reviewed"
+        ],
+        "pdfExport": true,
+        "privateEpisodeImages": true
+      }
+    }
+  ]
+}

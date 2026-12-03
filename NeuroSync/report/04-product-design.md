@@ -143,40 +143,54 @@ Iconografía:
 
 #### 4.2.1 Organization Systems
 
-[Ver esta sección en el informe principal](../../README.md#421-organization-systems).
+La landing organiza el contenido por necesidad y público. Primero presenta guías, rutinas y alertas. Después explica el recorrido de seguimiento, distingue a familias, cuidadores y psicólogos, y presenta los planes y las preguntas frecuentes.
 
 #### 4.2.2 Labeling Systems
 
-[Ver esta sección en el informe principal](../../README.md#422-labeling-systems).
+«Para quién» permite identificar el segmento de usuario, «Cómo funciona» explica el proceso y «Probar Kinemo» abre la aplicación. En el recorrido de una crisis, los verbos «avisa», «registra» y «consulta» indican qué acción corresponde en cada paso.
 
 #### 4.2.3 SEO Tags and Meta Tags
 
-[Ver esta sección en el informe principal](../../README.md#423-seo-tags-and-meta-tags).
+La página declara español como idioma inicial, el título «Kinemo · Coordina el cuidado y el seguimiento» y una descripción centrada en registrar episodios y consultar qué ayudó. También incluye autor, palabras clave, codificación UTF-8 y viewport adaptable. [HTML de la landing](https://github.com/Open-SourceHelper/Landing-Page/blob/main/index.html).
 
 #### 4.2.4 Searching Systems
 
-[Ver esta sección en el informe principal](../../README.md#424-searching-systems).
+En la landing, las personas localizan información mediante los enlaces de sección y las preguntas frecuentes. En la API, el historial se consulta por identificador del niño y admite paginación mediante `page` y `size`. [Contrato del historial](https://github.com/Open-SourceHelper/Backend-Application#rutas-principales).
 
 #### 4.2.5 Navigation Systems
 
-[Ver esta sección en el informe principal](../../README.md#425-navigation-systems).
+El menú principal enlaza con solución, público, funcionamiento y preguntas frecuentes dentro de la página. En móvil existe un botón para abrir el menú. El acceso «Probar Kinemo» dirige al inicio de sesión con el historial de observaciones como destino de retorno.
 
 ### 4.3 Landing Page UI Design
 
 #### 4.3.1 Landing Page Wireframe
 
-[Ver esta sección en el informe principal](../../README.md#431-landing-page-wireframe).
+Esquema de la landing reconstruido a partir del HTML implementado.
+
+| Zona | Contenido y acción |
+|---|---|
+| Cabecera | Marca, menú, idioma y acceso a la demo |
+| Portada | Propuesta para la red de cuidado y llamada a la acción |
+| Cuerpo | Solución, pasos de seguimiento, públicos, planes y dudas frecuentes |
+| Cierre | Acceso a Kinemo y enlaces del pie |
 
 #### 4.3.2 Landing Page Mock-up
 
-[Ver esta sección en el informe principal](../../README.md#432-landing-page-mock-up).
+Referencia visual de la versión implementada. El historial de ejemplo ilustra cómo se presenta el seguimiento en la landing.
+
+![Vista del historial utilizada en la landing](https://raw.githubusercontent.com/Open-SourceHelper/Landing-Page/06d049f995bdbab3de294a570cab5a6d92e0ce14/historial-kinemo.png)
 
 ### 4.4 Web Applications UX/UI Design
 
 #### 4.4.1 Web Applications Wireframes
 
-[Ver esta sección en el informe principal](../../README.md#441-web-applications-wireframes).
+Esquema funcional del recorrido de observaciones descrito en el Sprint 2.
 
+| Vista | Información principal | Acción |
+|---|---|---|
+| Historial | Observaciones del niño e intensidad | Filtrar o iniciar un registro |
+| Registro | Datos de la observación e intensidad de la crisis | Guardar la observación |
+| Seguimiento | Observación y comentarios asociados | Consultar el detalle o incorporar un comentario según el rol |
 
 #### 4.4.2. Web Applications Wireflow Diagrams
 
@@ -184,24 +198,36 @@ El Wireflow Diagram representa la relación entre las principales interfaces de 
 
 Desde el Dashboard, el usuario puede acceder a las funcionalidades correspondientes a su rol, como Perfil del niño, Guías prácticas, Rutinas, Observaciones y Red de cuidado. En el caso del psicólogo, se habilita adicionalmente el acceso a Pacientes y a la creación de pautas clínicas. El flujo permite visualizar de manera conjunta la interfaz y la navegación esperada dentro del sistema.
 
-
 #### 4.4.3 Web Applications Mock-ups
 
-[Ver esta sección en el informe principal](../../README.md#443-web-applications-mock-ups).
+El recurso visual del historial en [4.3.2](#432-landing-page-mock-up) permite revisar la presentación de episodios con datos ficticios.
 
 #### 4.4.4 Web Applications User Flow Diagrams
 
-[Ver esta sección en el informe principal](../../README.md#444-web-applications-user-flow-diagrams).
+```mermaid
+flowchart TD
+A["Abrir Kinemo"] --> B["Ingresar al historial"]
+B --> C{"Objetivo"}
+C -->|Consultar| D["Localizar un episodio"]
+C -->|Registrar| E["Completar la observación"]
+E --> F["Guardar y consultar el historial"]
+```
 
 ### 4.5 Web Applications Prototyping
 
-[Ver esta sección en el informe principal](../../README.md#45-web-applications-prototyping).
+La aplicación se abre desde la [landing de Kinemo](https://open-sourcehelper.github.io/Landing-Page/). La versión actual utiliza registro e inicio de sesión IAM; las cuentas nuevas no reciben pacientes de ejemplo. Para validar, la familia registra un perfil ficticio e invita o autoriza las cuentas que participarán. El recorrido técnico está documentado en [las evidencias actuales](../../evidence/current-release.md); las entrevistas se registran por separado en 5.3.2.
 
 ### 4.6 Domain-Driven Software Architecture
 
 #### 4.6.1 Design-Level EventStorming
 
-[Ver esta sección en el informe principal](../../README.md#461-design-level-eventstorming).
+El siguiente modelo deriva de las operaciones del contrato REST. Los eventos describen resultados del dominio.
+
+| Actor | Comando | Resultado de dominio | Regla |
+|---|---|---|---|
+| Miembro autorizado | Registrar episodio | Episodio registrado | Al vincular una alerta, debe estar cerrada y corresponder al mismo niño |
+| Psicólogo asignado | Comentar episodio | Comentario incorporado | Se comprueba la asignación vigente |
+| Psicólogo asignado | Revisar episodio | Primera revisión registrada | La revisión corresponde al episodio seleccionado |
 
 #### 4.6.2 Software Architecture Context Diagram
 
@@ -225,7 +251,53 @@ El diagrama de componentes muestra los cinco bounded contexts del backend: ident
 
 #### 4.7.1. Class Diagrams
 
-[Ver esta sección en el informe principal](../../README.md#471-class-diagrams).
+Los diagramas de clases UML de Kinemo se organizan en cinco bounded contexts. Representan el diseño objetivo; su presencia no acredita implementación. La evidencia y el alcance efectivo se separan en [la verificación de entrega](../../evidence/current-release.md). Se elaboraron en PlantUML tomando como referencia los Database Diagrams y las historias de usuario. Cada diagrama presenta las clases del dominio, sus atributos y métodos, las interfaces, las enumeraciones y las relaciones correspondientes.
+
+La visibilidad se indica con `-` para private, `+` para public y `#` para protected. Las asociaciones y composiciones incluyen nombre, dirección y multiplicidad. Los identificadores que apuntan a otros bounded contexts se conservan como referencias para respetar los límites de cada dominio. Los métodos e interfaces representan el diseño de responsabilidades y contratos, además de la estructura persistente de las tablas.
+
+##### BC01 — Identity & Access Management
+
+![Class Diagram BC01](../assets/img/4_7_1-class-diagrams/BC01.png)
+
+El agregado `User` concentra la identidad y protege sus credenciales mediante `passwordHash`. Su perfil se representa mediante composición opcional 1 a 0..1: la restricción UNIQUE limita el máximo, pero no obliga a crear un perfil durante el alta. Las recuperaciones y sesiones pertenecen exactamente a un usuario, que puede registrar cero o muchas de ellas.
+
+`PasswordRecovery` controla uso único y expiración; `UserSession` conserva la apertura y el cierre mediante `isActive`. `IdentityAccessService` realiza el contrato `IIdentityAccessService` y depende de interfaces de persistencia, hashing, tokens y mensajería. Así, el dominio no queda acoplado a una biblioteca criptográfica o un proveedor de correo concreto.
+
+##### BC02 — Child Profile & Care Network Management
+
+![Class Diagram BC02](../assets/img/4_7_1-class-diagrams/BC02.png)
+
+`Child` representa al niño y compone un perfil clínico opcional. La relación con `CareNetwork` es 1 a 0..1, porque child_id es único en la red. `CareNetwork` se modela como otro agregado que contiene invitaciones y miembros, ambos con multiplicidad 0..*. Cada autorización identifica exactamente un niño y un miembro; cada uno puede acumular cero o muchas autorizaciones.
+
+`PermissionSet` expresa como objeto de valor los permisos almacenados en la columna TEXT. Se separan la pertenencia a la red y la autorización efectiva sobre el niño. La aceptación comprueba el correo del invitado; la revocación de un miembro invalida sus autorizaciones. Las referencias parentId y caregiverId apuntan a BC01 mediante identificadores, y `IIdentityLookup` representa su consulta externa.
+
+##### BC03 — Crisis Alert Management
+
+![Class Diagram BC03](../assets/img/4_7_1-class-diagrams/BC03.png)
+
+`CrisisAlert` es la raíz del agregado operativo de alertas. Compone cero o muchas notificaciones y transiciones de estado; cada componente pertenece a una sola alerta. `AlertStatusTransition` registra estado anterior, estado nuevo, actor y fecha, manteniendo la trazabilidad de la atención y del cierre.
+
+**Estado actual:** se consulta la autorización de BC02 y se guardan avisos internos `IN_APP/QUEUED`.
+
+`ICareAccessGateway` permite consultar en BC02 quién puede activar, atender o recibir una alerta. `INotificationGateway` devuelve un `ProviderResult` que distingue aceptación y fallo. El estado ACCEPTED representa únicamente aceptación por el proveedor: no equivale a entrega al dispositivo o a lectura por el destinatario. Las notificaciones pueden ser cero si no hay destinatarios o el procesamiento aún no empezó.
+
+##### BC04 — Clinical Guidance & Routine Management
+
+![Class Diagram BC04](../assets/img/4_7_1-class-diagrams/BC04.png)
+
+`Routine` compone sus actividades y cada `RoutineActivity` compone sus apoyos visuales. Se conserva 0..* en la estructura para admitir borradores; la regla para activar exige al menos una actividad, órdenes únicos y duraciones positivas. La asociación reflexiva permite que una copia tenga cero o una rutina original, mientras una original puede generar muchas copias. Duplicar conserva trazabilidad, asigna identidades nuevas y reinicia las actividades pendientes.
+
+`PatientAssignment` vincula al profesional y al niño, y habilita cero o muchas `ClinicalGuideline`. Cada pauta identifica una asignación; los identificadores redundantes de niño y profesional deben coincidir con ella. Activar una pauta exige asignación vigente. `PracticalGuide` permanece independiente porque el diagrama de base de datos no establece una relación entre guías generales y pautas individuales. Los servicios de rutinas y orientación clínica utilizan puertos de repositorio y acceso, sin compartir entidades de otros contextos.
+
+##### BC05 — Observation & Crisis History Management
+
+![Class Diagram BC05](../assets/img/4_7_1-class-diagrams/BC05.png)
+
+**Estado actual:** el servidor conserva episodios, comentarios, revisión e imágenes privadas de evidencia (US33). El psicólogo asignado puede exportar el historial filtrado a PDF (US36). Los filtros se aplican antes de paginar (US35/US45).
+
+`Observation` concentra el registro histórico y compone cero o muchas evidencias y comentarios profesionales; cada evidencia y comentario pertenece a una sola observación. La referencia opcional crisisAlertId vincula con BC03 sin obligar a que todo episodio histórico haya generado una alerta operativa.
+
+`EventType` y `CrisisSeverity` diferencian observaciones generales y crisis clasificadas. `ObservationFilter` concentra el intervalo, tipo e intensidad de una consulta. `ObservationHistoryService` verifica autorizaciones mediante BC02/BC04 y, si existe vínculo de alerta, comprueba que corresponda al mismo niño. La exportación utiliza el mismo filtro y los mismos registros autorizados de la consulta mediante `IReportExporter`.
 
 ### 4.8 Database Design
 
@@ -240,7 +312,7 @@ Este diagrama de base de datos aborda los flujos de la siguiente manera:
 - **Password_recoveries:** Soporta el proceso de recuperación de contraseñas mediante tokens, controlando su estado y fecha de expiración.
 - **User_sessions:** Registra las sesiones de los usuarios, incluyendo los momentos de inicio y cierre, permitiendo controlar las sesiones activas.
 
-![Database Diagram BC01](NeuroSync/assets/img/4_8_1-database-diagrams/BC01.png)
+![Database Diagram BC01](../assets/img/4_8_1-database-diagrams/BC01.png)
 
 ### BC02 — Child Profile & Care Network Management
 
@@ -253,7 +325,7 @@ Este Bounded Context fusiona las responsabilidades de **Child Profile Management
 - **Care_network_members:** Registra los cuidadores incorporados a cada red de cuidado, sus roles, permisos y estado de participación.
 - **Caregiver_authorizations:** Controla las autorizaciones otorgadas a los integrantes para consultar información del niño, permitiendo activar o revocar sus accesos.
 
-![Database Diagram BC02](NeuroSync/assets/img/4_8_1-database-diagrams/BC02.png)
+![Database Diagram BC02](../assets/img/4_8_1-database-diagrams/BC02.png)
 
 ### BC03 — Crisis Alert Management
 
@@ -263,7 +335,7 @@ Este Bounded Context está dedicado exclusivamente a la activación, notificaci�
 - **Alert_notifications:** Gestiona las notificaciones generadas a partir de una alerta. Registra el destinatario autorizado, canal, estado del envío y respuesta del proveedor de notificaciones.
 - **Alert_status_transitions:** Almacena los cambios de estado realizados sobre una alerta, identificando el estado anterior, el nuevo estado, el usuario responsable y la fecha de modificación.
 
-![Database Diagram BC03](NeuroSync/assets/img/4_8_1-database-diagrams/BC03.png)
+![Database Diagram BC03](../assets/img/4_8_1-database-diagrams/BC03.png)
 
 ### BC04 — Clinical Guidance & Routine Management
 
@@ -276,7 +348,7 @@ Este Bounded Context fusiona las capacidades de **Routine & Activity Management*
 - **Clinical_guidelines:** Almacena las indicaciones y recomendaciones clínicas redactadas por los profesionales autorizados, permitiendo su creación, consulta y actualización.
 - **Practical_guides:** Administra un repositorio de guías prácticas organizadas por categorías, ofreciendo estrategias de acompañamiento que los cuidadores pueden consultar.
 
-![Database Diagram BC04](NeuroSync/assets/img/4_8_1-database-diagrams/BC04.png)
+![Database Diagram BC04](../assets/img/4_8_1-database-diagrams/BC04.png)
 
 ### BC05 — Observation & Crisis History Management
 
@@ -286,4 +358,4 @@ Este Bounded Context se encarga del registro, consulta y seguimiento histórico 
 - **Observation_evidences:** Gestiona los archivos adjuntos utilizados como evidencia de una observación, como fotografías u otros apoyos visuales.
 - **Psychologist_comments:** Permite a psicólogos autorizados registrar comentarios y retroalimentación sobre las observaciones, facilitando el seguimiento del niño.
 
-![Database Diagram BC05](NeuroSync/assets/img/4_8_1-database-diagrams/BC05.png)
+![Database Diagram BC05](../assets/img/4_8_1-database-diagrams/BC05.png)

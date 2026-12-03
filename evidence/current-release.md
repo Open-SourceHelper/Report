@@ -1,4 +1,23 @@
-# Actualización vigente BC04 — 2 de diciembre de 2026
+# Cierre técnico TB2 — 2 de diciembre de 2026
+
+- Frontend: [7ccca8f](https://github.com/Open-SourceHelper/Frontend-Application/commit/7ccca8f848867933b03113ec388924b309e39e06), en `master` y `develop`. **85 pruebas correctas y compilación de producción correcta**.
+- Backend: [d549eab](https://github.com/Open-SourceHelper/Backend-Application/commit/d549eab6d9ea891312ca76cb2fb73e634c791f0b), en `main` y `develop`. **43 pruebas correctas y BUILD SUCCESS**. El cambio de esta entrega traduce la documentación; conserva contratos, IAM y permisos.
+- Landing: [30ccece](https://github.com/Open-SourceHelper/Landing-Page/commit/30ccece2b169e032f90de0e5df4765b024f3f7fc), en `main` y `develop`. Se conservan la sección del equipo y sus imágenes.
+- **57 solicitudes HTTP locales correctas**, sobre H2 aislada en memoria: [transcripción saneada](tb2-local-http-2026-12-02.json).
+- **8 comprobaciones públicas correctas**, sin crear cuentas ni modificar pacientes en PostgreSQL: [respuestas HTTP](tb2-public-http-2026-12-02.json).
+- Render confirmó ambos despliegues **live**. El navegador mostró el acceso bilingüe, el regreso a la landing y Swagger público. La consulta de datos sin sesión devuelve 401.
+- [Versiones, suites, estados de despliegue y manifiesto de capturas](tb2-review-2026-12-02.json).
+
+El recorrido local comprobó la búsqueda externa de pictogramas por actividad, la selección explícita y su guardado en una rutina autorizada. También se revisaron plantillas de pautas, pacientes vinculados, historial y calendario. Las diez capturas nuevas identifican su entorno en 5.2.4.5; las 62 figuras anteriores se conservan.
+
+La interfaz comienza en inglés cuando no hay preferencia guardada y conserva español mediante el selector. Los registros escritos por usuarios mantienen su contenido original. ARASAAC utiliza licencia CC BY-NC-SA con atribución y uso académico no comercial. Las consultas externas envían términos generales de actividades y no credenciales ni datos del niño.
+
+Se conserva el aviso de tamaño CSS BC05 y los mensajes NG0101 preexistentes de algunos montajes de pruebas; las suites y compilaciones terminan correctamente. El recorrido de navegador revisado no registró errores de consola. El plan Free y sus tiempos de arranque permanecen sin cambios.
+
+Los registros siguientes conservan las revisiones anteriores.
+
+---
+# Registro anterior BC04 — 2 de diciembre de 2026
 
 Frontend publicado en `master` y `develop`: `3e0134319a31ac1e53c5f3a91745ce997f1def2f`. Fuente de aplicación probada: `953b76ca7de33443d439e01844463c789a8a5b61`; el commit posterior solo incorpora documentación y evidencia. Backend sin modificaciones: `d0b8cc7f5f647af2a8e68ea0c388d7000fed238a`, en `main` y `develop`.
 

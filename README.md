@@ -2524,6 +2524,8 @@ Las capturas de 5.2.4.5 y los resultados automatizados respaldan los hallazgos d
 
 ### 5.4 Video About-the-Product
 
+[Ver video About-the-Product — Kinemo, Sprint 4 (YouTube)](https://youtu.be/9ooffGVw3do) · [Reproductor en la landing page](https://open-sourcehelper.github.io/Landing-Page/#product-video).
+
 ## Conclusiones
 
 ### Conclusiones y recomendaciones
@@ -2565,6 +2567,8 @@ La integración de los repositorios y la sincronización de capítulos reducen d
 Se recomienda mantener las pruebas de regresión, conservar autorizaciones por niño y priorizar US20 y US49 en una ampliación del alcance. La pulsera permanece simulada y no hay procesamiento de pagos ni agenda de citas.
 
 ### Video About-the-Team
+
+[Ver video About-the-Team — NeuroSync (YouTube)](https://youtu.be/tJFnyfRZcpo) · [Reproductor en la landing page](https://open-sourcehelper.github.io/Landing-Page/#team-video).
 
 ## Bibliografía
 

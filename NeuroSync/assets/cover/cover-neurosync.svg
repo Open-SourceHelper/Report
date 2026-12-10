@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="595.276" height="841.89" viewBox="0 0 595.276 841.89" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">Informe del Trabajo Final — NeuroSync / Kinemo</title>
+  <desc id="cover-desc">Universidad Peruana de Ciencias Aplicadas. Carrera de Ingeniería de Software. 1ASI0729. Desarrollo de Aplicaciones Open Source. NRC 7793. Informe del Trabajo Final. Docente: Ivan Robles Fernández. Equipo: NeuroSync. Proyecto: Kinemo. Integrantes: u20241b932 Huamanchumo Chicchon, Felipe Marcelo; u202416903 Vilchez Vite, Gabriel Alejandro; u202212327 Flores Chavez, Fabricio; u202419311 Okuhama Diaz, Matthew Shinko; u202318865 Trigoso Garrido, Cristian Joseph. Período 202620. Diciembre 2026.</desc>
+  <rect width="595.276" height="841.89" fill="#fff"/>
+  <path d="M98,39 L92,43 L85,51 L81,59 L81,62 L79,67 L79,75 L80,76 L80,80 L83,88 L87,94 L97,103 L101,110 L102,121 L100,127 L99,128 L91,128 L90,127 L86,127 L80,124 L78,124 L68,117 L63,112 L56,101 L53,92 L53,88 L52,87 L52,77 L53,76 L53,72 L56,63 L63,52 L60,53 L53,60 L44,75 L42,81 L42,84 L41,85 L41,88 L40,89 L40,107 L41,108 L43,118 L47,125 L47,127 L51,133 L63,145 L75,152 L84,155 L94,156 L95,157 L102,157 L103,156 L114,155 L130,148 L137,143 L145,135 L151,126 L156,114 L157,104 L158,103 L158,93 L157,92 L156,82 L150,68 L148,66 L147,63 L136,52 L134,52 L140,60 L145,73 L145,91 L143,95 L143,98 L137,109 L133,114 L126,120 L112,127 L104,128 L103,127 L111,120 L116,112 L116,109 L118,105 L118,90 L117,89 L117,86 L111,75 L101,66 L97,59 L97,56 L96,55 L96,47 L99,41 L99,39 Z" fill="#e42322" transform="translate(346.8444 114.5035) scale(0.25054)"/>
+  <g fill="#000" font-family="Times New Roman, Liberation Serif, serif">
+  <text x="255.8" y="180.9124" font-size="14.4019" font-weight="400" text-anchor="middle">Universidad Peruana de Ciencias Aplicadas</text>
+  <text x="255.8" y="197.7147" font-size="14.4019" font-weight="400" text-anchor="middle">Carrera de Ingeniería de Software</text>
+  <text x="255.8" y="227.3187" font-size="11.2015" font-weight="700" text-anchor="middle">1ASI0729</text>
+  <text x="255.8" y="240.1204" font-size="11.2015" font-weight="700" text-anchor="middle">Desarrollo de Aplicaciones Open Source</text>
+  <text x="255.8" y="256.9227" font-size="14.4019" font-weight="400" text-anchor="middle">NRC</text>
+  <text x="255.8" y="269.7244" font-size="11.2015" font-weight="700" text-anchor="middle">7793</text>
+  <text x="255.8" y="284.9265" font-size="12.8017" font-weight="700" text-anchor="middle">Informe del Trabajo Final</text>
+  <text x="255.8" y="301.7288" font-size="14.4019" font-weight="400" text-anchor="middle">Docente</text>
+  <text x="255.8" y="314.5305" font-size="11.2015" font-weight="700" text-anchor="middle">Ivan Robles Fernández</text>
+  <text x="255.8" y="331.3328" font-size="14.4019" font-weight="400" text-anchor="middle">Equipo</text>
+  <text x="255.8" y="344.1345" font-size="11.2015" font-weight="700" text-anchor="middle">NeuroSync</text>
+  <text x="255.8" y="360.9368" font-size="14.4019" font-weight="400" text-anchor="middle">Proyecto</text>
+  <text x="255.8" y="373.7385" font-size="11.2015" font-weight="700" text-anchor="middle">Kinemo</text>
+  <text x="255.8" y="390.5408" font-size="14.4019" font-weight="700" text-anchor="middle">Integrantes</text>
+  <text x="76.4079" y="403.3425" font-size="9.6013" font-weight="700" text-anchor="start">Código</text>
+  <text x="126" y="403.3425" font-size="9.6013" font-weight="700" text-anchor="start">Apellidos y Nombres</text>
+  <text x="76.4079" y="415.3441" font-size="8.8012" font-weight="400" text-anchor="start">u20241b932</text>
+  <text x="126" y="415.3441" font-size="8.8012" font-weight="400" text-anchor="start">Huamanchumo Chicchon, Felipe Marcelo</text>
+  <text x="76.4079" y="427.3457" font-size="8.8012" font-weight="400" text-anchor="start">u202416903</text>
+  <text x="126" y="427.3457" font-size="8.8012" font-weight="400" text-anchor="start">Vilchez Vite, Gabriel Alejandro</text>
+  <text x="76.4079" y="439.3473" font-size="8.8012" font-weight="400" text-anchor="start">u202212327</text>
+  <text x="126" y="439.3473" font-size="8.8012" font-weight="400" text-anchor="start">Flores Chavez, Fabricio</text>
+  <text x="76.4079" y="451.3489" font-size="8.8012" font-weight="400" text-anchor="start">u202419311</text>
+  <text x="126" y="451.3489" font-size="8.8012" font-weight="400" text-anchor="start">Okuhama Diaz, Matthew Shinko</text>
+  <text x="76.4079" y="463.3505" font-size="8.8012" font-weight="400" text-anchor="start">u202318865</text>
+  <text x="126" y="463.3505" font-size="8.8012" font-weight="400" text-anchor="start">Trigoso Garrido, Cristian Joseph</text>
+  <text x="255.8" y="496.9551" font-size="14.4019" font-weight="700" text-anchor="middle">Período 202620</text>
+  <text x="255.8" y="513.7574" font-size="14.4019" font-weight="700" text-anchor="middle">Diciembre 2026</text>
+  </g>
+</svg>

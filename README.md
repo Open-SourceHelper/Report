@@ -1,45 +1,5 @@
 <p align="center">
-  <img src="NeuroSync/assets/cover/logo-upc.png" alt="Logo UPC" width="60">
-</p>
-
-<p align="center">
-  <strong>Universidad Peruana de Ciencias Aplicadas</strong><br>
-  <strong>Carrera de Ingeniería de Software</strong>
-</p>
-
-<p align="center">
-  <strong>1ASI0729</strong><br>
-  <strong>Desarrollo de Aplicaciones Open Source</strong><br>
-  NRC<br>
-  <strong>7793</strong>
-</p>
-
-<h1 align="center">Informe del Trabajo Final</h1>
-
-<p align="center">
-  Docente<br>
-  <strong>Ivan Robles Fernández</strong>
-</p>
-
-<p align="center">
-  Equipo<br>
-  <strong>NeuroSync</strong><br>
-  Proyecto<br>
-  <strong>Kinemo</strong>
-</p>
-
-<p align="center">
-  <strong>Integrantes</strong><br>
-  Huamanchumo Chicchon, Felipe Marcelo — u20241b932<br>
-  Vilchez Vite, Gabriel Alejandro — u202416903<br>
-  Flores Chavez, Fabricio — u202212327<br>
-  Okuhama Diaz, Matthew Shinko — u202419311<br>
-  Trigoso Garrido, Cristian Joseph — u202318865
-</p>
-
-<p align="center">
-  <strong>Período 202620</strong><br>
-  <strong>Diciembre de 2026</strong>
+  <img src="NeuroSync/assets/cover/cover-neurosync.svg" alt="Universidad Peruana de Ciencias Aplicadas. Carrera de Ingeniería de Software. 1ASI0729. Desarrollo de Aplicaciones Open Source. NRC 7793. Informe del Trabajo Final. Docente: Ivan Robles Fernández. Equipo: NeuroSync. Proyecto: Kinemo. Integrantes: u20241b932 Huamanchumo Chicchon, Felipe Marcelo; u202416903 Vilchez Vite, Gabriel Alejandro; u202212327 Flores Chavez, Fabricio; u202419311 Okuhama Diaz, Matthew Shinko; u202318865 Trigoso Garrido, Cristian Joseph. Período 202620. Diciembre 2026." width="595">
 </p>
 
 

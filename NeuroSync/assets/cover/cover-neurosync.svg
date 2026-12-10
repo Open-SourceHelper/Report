@@ -19,18 +19,18 @@
   <text x="255.8" y="360.9368" font-size="14.4019" font-weight="400" text-anchor="middle">Proyecto</text>
   <text x="255.8" y="373.7385" font-size="11.2015" font-weight="700" text-anchor="middle">Kinemo</text>
   <text x="255.8" y="390.5408" font-size="14.4019" font-weight="700" text-anchor="middle">Integrantes</text>
-  <text x="76.4079" y="403.3425" font-size="9.6013" font-weight="700" text-anchor="start">Código</text>
-  <text x="126" y="403.3425" font-size="9.6013" font-weight="700" text-anchor="start">Apellidos y Nombres</text>
-  <text x="76.4079" y="415.3441" font-size="8.8012" font-weight="400" text-anchor="start">u20241b932</text>
-  <text x="126" y="415.3441" font-size="8.8012" font-weight="400" text-anchor="start">Huamanchumo Chicchon, Felipe Marcelo</text>
-  <text x="76.4079" y="427.3457" font-size="8.8012" font-weight="400" text-anchor="start">u202416903</text>
-  <text x="126" y="427.3457" font-size="8.8012" font-weight="400" text-anchor="start">Vilchez Vite, Gabriel Alejandro</text>
-  <text x="76.4079" y="439.3473" font-size="8.8012" font-weight="400" text-anchor="start">u202212327</text>
-  <text x="126" y="439.3473" font-size="8.8012" font-weight="400" text-anchor="start">Flores Chavez, Fabricio</text>
-  <text x="76.4079" y="451.3489" font-size="8.8012" font-weight="400" text-anchor="start">u202419311</text>
-  <text x="126" y="451.3489" font-size="8.8012" font-weight="400" text-anchor="start">Okuhama Diaz, Matthew Shinko</text>
-  <text x="76.4079" y="463.3505" font-size="8.8012" font-weight="400" text-anchor="start">u202318865</text>
-  <text x="126" y="463.3505" font-size="8.8012" font-weight="400" text-anchor="start">Trigoso Garrido, Cristian Joseph</text>
+  <text x="164" y="403.3425" font-size="9.6013" font-weight="700" text-anchor="middle">Código</text>
+  <text x="282" y="403.3425" font-size="9.6013" font-weight="700" text-anchor="middle">Apellidos y Nombres</text>
+  <text x="164" y="415.3441" font-size="8.8012" font-weight="400" text-anchor="middle">u20241b932</text>
+  <text x="282" y="415.3441" font-size="8.8012" font-weight="400" text-anchor="middle">Huamanchumo Chicchon, Felipe Marcelo</text>
+  <text x="164" y="427.3457" font-size="8.8012" font-weight="400" text-anchor="middle">u202416903</text>
+  <text x="282" y="427.3457" font-size="8.8012" font-weight="400" text-anchor="middle">Vilchez Vite, Gabriel Alejandro</text>
+  <text x="164" y="439.3473" font-size="8.8012" font-weight="400" text-anchor="middle">u202212327</text>
+  <text x="282" y="439.3473" font-size="8.8012" font-weight="400" text-anchor="middle">Flores Chavez, Fabricio</text>
+  <text x="164" y="451.3489" font-size="8.8012" font-weight="400" text-anchor="middle">u202419311</text>
+  <text x="282" y="451.3489" font-size="8.8012" font-weight="400" text-anchor="middle">Okuhama Diaz, Matthew Shinko</text>
+  <text x="164" y="463.3505" font-size="8.8012" font-weight="400" text-anchor="middle">u202318865</text>
+  <text x="282" y="463.3505" font-size="8.8012" font-weight="400" text-anchor="middle">Trigoso Garrido, Cristian Joseph</text>
   <text x="255.8" y="496.9551" font-size="14.4019" font-weight="700" text-anchor="middle">Período 202620</text>
   <text x="255.8" y="513.7574" font-size="14.4019" font-weight="700" text-anchor="middle">Diciembre 2026</text>
   </g>
